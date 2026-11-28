@@ -1,0 +1,18 @@
+Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
+1,PinzaBase_V3A,Base con interfaz ISO 9409-1-31.5-4-M5,1,Impresa,,piezas/PinzaBase_V3A.STEP
+2,PinzaGuia_V3A,Guia: piso de las cremalleras,1,Impresa,,piezas/PinzaGuia_V3A.STEP
+3,PinzaRiel_V3A,Riel de retencion de la cremallera,2,Impresa,,piezas/PinzaRiel_V3A.STEP
+4,PinzaCremallera_V3A,Cremallera m1.25 con taco para el dedo,2,Impresa,,piezas/PinzaCremallera_V3A.STEP
+5,PinzaDedoA_V3A,Dedo del lado +X,1,Impresa,,piezas/PinzaDedoA_V3A.STEP
+6,PinzaDedoB_V3A,Dedo del lado -X,1,Impresa,,piezas/PinzaDedoB_V3A.STEP
+7,PinzaPinon_V3A,Pinon m1.25 z20,1,Impresa,,piezas/PinzaPinon_V3A.STEP
+8,PinzaCentrador_V3A,Disco centrador D19.9,1,Impresa,,piezas/PinzaCentrador_V3A.STEP
+9,Servo_MG996R,Servo MG996R con horn redondo (envolvente nominal),1,Comprada,,piezas/Servo_MG996R.STEP
+10,Screw_M5x16_ISO4762,Tornillo Allen cabeza cilindrica M5x16,4,Comprada,ISO 4762,piezas/Screw_M5x16_ISO4762.STEP
+11,Nut_M5_ISO4032,Tuerca hexagonal M5,4,Comprada,ISO 4032,piezas/Nut_M5_ISO4032.STEP
+12,Screw_M3x10_ISO4762,Tornillo Allen cabeza cilindrica M3x10,4,Comprada,ISO 4762,piezas/Screw_M3x10_ISO4762.STEP
+13,Screw_M3x12_ISO4762,Tornillo Allen cabeza cilindrica M3x12,1,Comprada,ISO 4762,piezas/Screw_M3x12_ISO4762.STEP
+14,Screw_M3x16_ISO4762,Tornillo Allen cabeza cilindrica M3x16,4,Comprada,ISO 4762,piezas/Screw_M3x16_ISO4762.STEP
+15,Screw_M3x35_ISO4762,Tornillo Allen cabeza cilindrica M3x35,4,Comprada,ISO 4762,piezas/Screw_M3x35_ISO4762.STEP
+16,Nut_M3_ISO4032,Tuerca hexagonal M3,12,Comprada,ISO 4032,piezas/Nut_M3_ISO4032.STEP
+17,Pin_5x10_ISO2338,Pasador cilindrico 5x10,1,Comprada,ISO 2338,piezas/Pin_5x10_ISO2338.STEP

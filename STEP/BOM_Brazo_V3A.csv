@@ -1,0 +1,47 @@
+Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
+1,Stator,Carcasa con 20 pines,2,Impresa,,piezas/Stator.STEP
+2,CycloidalGear,"Disco cicloidal, 19 lobulos",4,Impresa,,piezas/CycloidalGear.STEP
+3,ShaftCam_V3A,Leva con agujero en D,2,Impresa,,piezas/ShaftCam_V3A.STEP
+4,OutputCarrier_V3A,Porta-pines con cubo D29.9,2,Impresa,,piezas/OutputCarrier_V3A.STEP
+5,BearingHousing_V3A,Alojamiento de rodamientos de salida,2,Impresa,,piezas/BearingHousing_V3A.STEP
+6,BearingSpacer_V3A,Separador de aros interiores,2,Impresa,,piezas/BearingSpacer_V3A.STEP
+7,OutputFlange_V3A,Brida de salida D62,2,Impresa,,piezas/OutputFlange_V3A.STEP
+8,MotorAdapter_V3A,Adaptador NEMA 17 (PETG o ABS),2,Impresa,,piezas/MotorAdapter_V3A.STEP
+9,SoporteBanco_V3A,Soporte de banco en L,1,Impresa,,piezas/SoporteBanco_V3A.STEP
+10,Bicep_V3A,"Bicep, 200 mm entre ejes",1,Impresa,,piezas/Bicep_V3A.STEP
+11,Antebrazo_V3A,Antebrazo con placa de pinza ISO 9409-1-31.5-4-M5,1,Impresa,,piezas/Antebrazo_V3A.STEP
+12,PinzaBase_V3A,Base con interfaz ISO 9409-1-31.5-4-M5,1,Impresa,,piezas/PinzaBase_V3A.STEP
+13,PinzaGuia_V3A,Guia: piso de las cremalleras,1,Impresa,,piezas/PinzaGuia_V3A.STEP
+14,PinzaRiel_V3A,Riel de retencion de la cremallera,2,Impresa,,piezas/PinzaRiel_V3A.STEP
+15,PinzaCremallera_V3A,Cremallera m1.25 con taco para el dedo,2,Impresa,,piezas/PinzaCremallera_V3A.STEP
+16,PinzaDedoA_V3A,Dedo del lado +X,1,Impresa,,piezas/PinzaDedoA_V3A.STEP
+17,PinzaDedoB_V3A,Dedo del lado -X,1,Impresa,,piezas/PinzaDedoB_V3A.STEP
+18,PinzaPinon_V3A,Pinon m1.25 z20,1,Impresa,,piezas/PinzaPinon_V3A.STEP
+19,PinzaCentrador_V3A,Disco centrador D19.9,1,Impresa,,piezas/PinzaCentrador_V3A.STEP
+20,TapaMotor_V3A,Tapa de motor con abrazadera (PETG),2,Impresa,,piezas/TapaMotor_V3A.STEP
+21,CanalBicep_V3A,Tapa del canal de cables del bicep,1,Impresa,,piezas/CanalBicep_V3A.STEP
+22,CanalAntebrazo_V3A,Tapa del canal de cables del antebrazo,1,Impresa,,piezas/CanalAntebrazo_V3A.STEP
+23,Bearing26x10x8,Rodamiento 6000-2RS 10x26x8,4,Comprada,ISO 15,piezas/Bearing26x10x8.STEP
+24,Bearing14x8x4,Rodamiento MR148 8x14x4,2,Comprada,ISO 15,piezas/Bearing14x8x4.STEP
+25,Bearing6806_2RS,Rodamiento 6806-2RS 30x42x7 (envolvente),4,Comprada,ISO 15,piezas/Bearing6806_2RS.STEP
+26,Screw_M4x25_ISO4762,Tornillo Allen cabeza cilindrica M4x25,8,Comprada,ISO 4762,piezas/Screw_M4x25_ISO4762.STEP
+27,Nut_M4_ISO4032,Tuerca hexagonal M4,28,Comprada,ISO 4032,piezas/Nut_M4_ISO4032.STEP
+28,Screw_M3x8_ISO10642,Tornillo Allen cabeza avellanada M3x8,8,Comprada,ISO 10642,piezas/Screw_M3x8_ISO10642.STEP
+29,Screw_M4x50_ISO4762,Tornillo Allen cabeza cilindrica M4x50,8,Comprada,ISO 4762,piezas/Screw_M4x50_ISO4762.STEP
+30,Screw_M4x16_ISO4762,Tornillo Allen cabeza cilindrica M4x16,12,Comprada,ISO 4762,piezas/Screw_M4x16_ISO4762.STEP
+31,Servo_MG996R,Servo MG996R con horn redondo (envolvente nominal),1,Comprada,,piezas/Servo_MG996R.STEP
+32,Screw_M5x16_ISO4762,Tornillo Allen cabeza cilindrica M5x16,4,Comprada,ISO 4762,piezas/Screw_M5x16_ISO4762.STEP
+33,Nut_M5_ISO4032,Tuerca hexagonal M5,4,Comprada,ISO 4032,piezas/Nut_M5_ISO4032.STEP
+34,Screw_M3x10_ISO4762,Tornillo Allen cabeza cilindrica M3x10,4,Comprada,ISO 4762,piezas/Screw_M3x10_ISO4762.STEP
+35,Screw_M3x12_ISO4762,Tornillo Allen cabeza cilindrica M3x12,1,Comprada,ISO 4762,piezas/Screw_M3x12_ISO4762.STEP
+36,Screw_M3x16_ISO4762,Tornillo Allen cabeza cilindrica M3x16,4,Comprada,ISO 4762,piezas/Screw_M3x16_ISO4762.STEP
+37,Screw_M3x35_ISO4762,Tornillo Allen cabeza cilindrica M3x35,4,Comprada,ISO 4762,piezas/Screw_M3x35_ISO4762.STEP
+38,Nut_M3_ISO4032,Tuerca hexagonal M3,14,Comprada,ISO 4032,piezas/Nut_M3_ISO4032.STEP
+39,Pin_5x10_ISO2338,Pasador cilindrico 5x10,1,Comprada,ISO 2338,piezas/Pin_5x10_ISO2338.STEP
+40,Motor_NEMA17_40,"Motor paso a paso NEMA 17 de 40 mm, eje D5 con plano (envolvente nominal)",2,Comprada,NEMA ICS 16,piezas/Motor_NEMA17_40.STEP
+41,Screw_M3x20_ISO4762,Tornillo Allen cabeza cilindrica M3x20,2,Comprada,ISO 4762,piezas/Screw_M3x20_ISO4762.STEP
+42,Driver_TMC2209,Driver de motor paso a paso,2,Comprada (sin modelo),,
+43,Microcontrolador,ESP32 o Raspberry Pi Pico,1,Comprada (sin modelo),,
+44,Fuente_motores,Fuente de 12 a 24 V para los motores,1,Comprada (sin modelo),,
+45,Regulador_servo,Regulador (BEC) de 5 a 6 V y 3 A para el servo,1,Comprada (sin modelo),,
+46,Tornillo_M6_banco,Tornillo M6 con tuerca para fijar el soporte a la mesa,4,Comprada (sin modelo),ISO 4762 / ISO 4032,

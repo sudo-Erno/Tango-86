@@ -1,0 +1,16 @@
+Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
+1,Stator,Carcasa con 20 pines,1,Impresa,,piezas/Stator.STEP
+2,CycloidalGear,"Disco cicloidal, 19 lobulos",2,Impresa,,piezas/CycloidalGear.STEP
+3,ShaftCam_V3A,Leva con agujero en D,1,Impresa,,piezas/ShaftCam_V3A.STEP
+4,OutputCarrier_V3A,Porta-pines con cubo D29.9,1,Impresa,,piezas/OutputCarrier_V3A.STEP
+5,BearingHousing_V3A,Alojamiento de rodamientos de salida,1,Impresa,,piezas/BearingHousing_V3A.STEP
+6,BearingSpacer_V3A,Separador de aros interiores,1,Impresa,,piezas/BearingSpacer_V3A.STEP
+7,OutputFlange_V3A,Brida de salida D62,1,Impresa,,piezas/OutputFlange_V3A.STEP
+8,MotorAdapter_V3A,Adaptador NEMA 17 (PETG o ABS),1,Impresa,,piezas/MotorAdapter_V3A.STEP
+9,Bearing26x10x8,Rodamiento 6000-2RS 10x26x8,2,Comprada,ISO 15,piezas/Bearing26x10x8.STEP
+10,Bearing14x8x4,Rodamiento MR148 8x14x4,1,Comprada,ISO 15,piezas/Bearing14x8x4.STEP
+11,Bearing6806_2RS,Rodamiento 6806-2RS 30x42x7 (envolvente),2,Comprada,ISO 15,piezas/Bearing6806_2RS.STEP
+12,Screw_M4x25_ISO4762,Tornillo Allen cabeza cilindrica M4x25,4,Comprada,ISO 4762,piezas/Screw_M4x25_ISO4762.STEP
+13,Screw_M4x40_ISO4762,Tornillo Allen cabeza cilindrica M4x40,4,Comprada,ISO 4762,piezas/Screw_M4x40_ISO4762.STEP
+14,Nut_M4_ISO4032,Tuerca hexagonal M4,14,Comprada,ISO 4032,piezas/Nut_M4_ISO4032.STEP
+15,Screw_M3x8_ISO10642,Tornillo Allen cabeza avellanada M3x8,4,Comprada,ISO 10642,piezas/Screw_M3x8_ISO10642.STEP

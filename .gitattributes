@@ -1,0 +1,7 @@
+* text=auto
+# El editor VBA de SolidWorks importa .bas con CRLF
+*.bas text eol=crlf
+*.csv text eol=lf
+# STEP: texto pero enorme, sin diff
+*.STEP -diff linguist-generated
+*.step -diff linguist-generated

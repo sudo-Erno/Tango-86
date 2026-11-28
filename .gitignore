@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Archivos de SolidWorks generados por las macros
+STEP/ensamblaje_sw/piezas/
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.sldprt
+*.sldasm
+*.slddrw
+*.swp
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
