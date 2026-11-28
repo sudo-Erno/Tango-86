@@ -65,5 +65,8 @@ Orden de ejecución y detalle de cada script en [docs/guia-scripts-python-v3a.md
 | [guia-v3a-componentes-ensamble-ensayos.md](docs/guia-v3a-componentes-ensamble-ensayos.md) | Actuador V3A: componentes, ensamble y ensayos |
 | [guia-v3a30.md](docs/guia-v3a30.md) | Actuador V3A 30:1 |
 | [guia-brazo-v3a-armado.md](docs/guia-brazo-v3a-armado.md) | Brazo V3A: lista de materiales y armado |
+| [guia-v3a30e.md](guia-v3a30e.md) | Actuadores 30:1 con encoder (hombro y codo): diseño, armado y verificaciones |
+| [guia-impresion-compras-30e.md](docs/guia-impresion-compras-30e.md) | Actuadores 30E: piezas a imprimir y componentes a comprar |
+| [guia-brazo-6dof.md](docs/guia-brazo-6dof.md) | Cómo llevar el brazo a 6 DOF: cadena, actuadores, CAD por hacer y plan |
 | [guia-scripts-python-v3a.md](docs/guia-scripts-python-v3a.md) | Scripts Python y ensamblaje nativo de SolidWorks |
 | [codex-solidworks-integraciones.md](docs/codex-solidworks-integraciones.md) | Integraciones MCP con SolidWorks |
