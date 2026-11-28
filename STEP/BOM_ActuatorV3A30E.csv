@@ -1,11 +1,11 @@
 Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
 1,Stator30E_V3A,Carcasa 30:1 con ranura para el anillo de pines,1,Impresa,,piezas/Stator30E_V3A.STEP
-2,OutputCarrier30E_V3A,Porta-pines D51 para 6 pines de acero,1,Impresa,,piezas/OutputCarrier30E_V3A.STEP
-3,AnilloPines30E_V3A,Anillo inferior de los pines de salida,1,Impresa,,piezas/AnilloPines30E_V3A.STEP
+2,OutputCarrier30E_V3A,Porta-pines D51 para 6 pines de acero (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/OutputCarrier30E_V3A.STEP
+3,AnilloPines30E_V3A,Anillo inferior de los pines de salida (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/AnilloPines30E_V3A.STEP
 4,OutputFlange30E_V3A,Brida de salida D62 con 60 dientes m1,1,Impresa,,piezas/OutputFlange30E_V3A.STEP
 5,BearingHousing30E_V3A,Alojamiento de rodamientos con buje del encoder,1,Impresa,,piezas/BearingHousing30E_V3A.STEP
-6,EngranajeSensor_V3A,"Engranaje del encoder, 60 dientes m1",1,Impresa,,piezas/EngranajeSensor_V3A.STEP
-7,PortaIman_V3A,Porta-iman del encoder,1,Impresa,,piezas/PortaIman_V3A.STEP
+6,EngranajeSensor_V3A,"Engranaje del encoder, 60 dientes m1 (agujero D3.8: taladrar a 4.0)",1,Impresa,,piezas/EngranajeSensor_V3A.STEP
+7,PortaIman_V3A,Porta-iman del encoder (agujero D3.8: taladrar a 4.0),1,Impresa,,piezas/PortaIman_V3A.STEP
 8,SoporteSensor_V3A,Bandeja regulable de la placa del sensor,1,Impresa,,piezas/SoporteSensor_V3A.STEP
 9,CycloidalGear30_V3A,"Disco cicloidal, 30 lobulos",2,Impresa,,piezas/CycloidalGear30_V3A.STEP
 10,ShaftCam30_V3A,Leva con excentricidad 0.65 y agujero en D,1,Impresa,,piezas/ShaftCam30_V3A.STEP

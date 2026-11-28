@@ -42,6 +42,7 @@ El resto es igual al 30:1: los discos, la leva, los 31 pines del anillo, los rod
 | Archivo | Contenido |
 |---|---|
 | `STEP/actuator_v3a30e.py` | Genera y verifica todo lo de abajo. Tarda unos 5 minutos. |
+| `STEP/probeta_ajustes_v3a.py` | Probetas para calibrar los ajustes en tu impresora (ver Impresión) |
 | `STEP/piezas/*.STEP` | 11 piezas nuevas, cada una de un solo cuerpo |
 | `STEP/ActuadorHombro30E_V3A.STEP`, `STEP/ActuadorCodo30E_V3A.STEP` | Actuadores armados, 89 instancias cada uno |
 | `STEP/BOM_ActuatorV3A30E.csv` | Lista de materiales por actuador |
@@ -93,17 +94,35 @@ La macro arma `ensamblaje_sw\ActuadorHombro30E_V3A.SLDASM` y `ensamblaje_sw\Actu
 | `PortaIman_V3A` | Alojamiento del imán sobre la cama | |
 | `SoporteSensor_V3A` | Bandeja sobre la cama, pata hacia arriba | |
 
-**Agujeros a presión:** el plato, el anillo, el cubo del engranaje y el porta-imán tienen agujeros de Ø4,0 nominal. Impresos salen más chicos, así que el pasador entra a presión. Si no entra, repasá con una broca de 4 mm a mano. Si queda flojo, pegalo con Loctite 638 o cianoacrilato.
+**Agujeros de pasador: imprimir y taladrar.** El plato del porta-pines, el anillo, el cubo del engranaje del sensor y el porta-imán salen con agujeros piloto de **Ø3,8** (`PILOT_D`). Después de imprimir, pasales una **broca de 4,0 mm** a mano o en taladro de banco, a baja velocidad para no derretir el PLA. Así el agujero queda a medida sin importar cuánto achica tu impresora, y el pasador 4 m6 (+0,004 a +0,012) entra a presión. Las verificaciones de interferencia del script usan las piezas ya taladradas a Ø4,0. Si un pasador queda flojo, pegalo con Loctite 638 o cianoacrilato.
+
+### Antes de imprimir el actuador: probetas de ajuste
+
+`STEP/probeta_ajustes_v3a.py` genera dos probetas en `STEP/piezas/`. Imprimilas con el mismo material y los mismos ajustes que vas a usar en el actuador, planas sobre la cama y sin soportes. Cada agujero o cubo tiene grabado su diámetro.
+
+| Probeta | Qué prueba |
+|---|---|
+| `ProbetaAsientos42_V3A` (100 × 116 mm) | 4 asientos del 6806: Ø42,0 / 42,1 / 42,2 / 42,3 |
+| `ProbetaAjustes_V3A` (158 × 140 mm) | Cubos Ø30 (aro interior del 6806) y Ø8 (MR148) a −0,0/−0,1/−0,2/−0,3; asientos Ø26 (6000), Ø14 (MR148) y Ø9 (684) a +0,0/+0,1/+0,2/+0,3; pilotos Ø3,6 a Ø3,9 para taladrar a 4,0; Ø4,0 y Ø4,1 de referencia |
+
+Cómo leerlas:
+
+1. **Asientos:** el bueno es el que deja entrar el rodamiento a presión con el pulgar y no lo suelta boca abajo. `FIT` = ese diámetro − el nominal.
+2. **Cubos:** el aro interior tiene que entrar deslizando, sin juego.
+3. **Pilotos:** taladrá a 4,0 y meté un pasador. El piloto más grande que todavía deja el pasador firme es el `PILOT_D` que conviene usar.
+4. **Ø4,1:** es la ranura de los pines del anillo; el pasador tiene que girar libre.
+
+Si el `FIT` que da la probeta no es 0,1, cambialo en `actuator_v3a_salida.py` y regenerá todas las piezas, empezando por `exportar_piezas_v3a.py`. `PILOT_D` está en `actuator_v3a30e.py`.
 
 ## Armado (diferencias con el 30:1)
 
 1. **Anillo:** con la carcasa vacía y los 31 pasadores del anillo puestos, apoyá el anillo en la ranura de la base.
 2. **MR148, leva y discos:** igual que en el 30:1. El disco inferior va con la cara marcada hacia abajo y el superior dado vuelta.
-3. **Pines de salida:** metelos a presión en el plato del porta-pines, desde abajo, hasta que queden al ras de la cara superior.
+3. **Pines de salida:** taladrá a 4,0 los agujeros del plato y del anillo, y metelos a presión en el plato del porta-pines, desde abajo, hasta que queden al ras de la cara superior.
 4. **Porta-pines:** bajalo con los 6806 y el alojamiento como en el V3A. Girá el anillo con un destornillador fino por los agujeros de los discos hasta que los 6 pines entren en el anillo. Los pines no se pueden salir: arriba los frena el 6806 y abajo el fondo de la ranura.
 5. **Encoder, antes de poner la brida:**
    1. Mete un 684ZZ en cada lado del buje.
-   2. Metele el eje al engranaje a presión, al ras de la cara superior.
+   2. Taladrá a 4,0 el agujero del engranaje y el del porta-imán. Metele el eje al engranaje a presión, al ras de la cara superior.
    3. Pasá el eje desde arriba por los dos rodamientos.
    4. Desde abajo, mete el porta-imán a presión hasta que su cuello apoye en el aro interior.
    5. Pegá el imán en el porta-imán. La orientación no importa.
@@ -126,7 +145,7 @@ Todas salen de `actuator_v3a30e.py`, en las dos versiones:
 | Salida girada 17°, 120° y 233°, con la leva y los discos en la posición que corresponde | Ninguna |
 | Reductor con la leva en otras tres posiciones | Ninguna |
 | Engrane brida–sensor en un paso de diente, de a 0,5° | Sin choque |
-| Juego del engrane | 0,09° libres hacia cada lado desde la posición nominal |
+| Juego del engrane | 0,24° libres hacia cada lado desde la posición nominal (0,125 mm menos de espesor por diente) |
 | Hombro: soporte de banco fijo y bícep con su canal girando una vuelta de a 15° | Sin choque |
 | Codo: bícep y canal fijos, antebrazo con su canal girando una vuelta de a 15° | Sin choque |
 | Motor y tapa | Sin choque |
@@ -148,7 +167,7 @@ El pin de acero templado tiene margen de sobra. El punto débil pasa a ser el PL
 
 - **La placa del sensor no está modelada.** No encontré un plano con la posición de los agujeros ni la del chip de las placas comerciales; la de AS5600 de 23 × 23 mm solo publica el tamaño y el diámetro de los agujeros, 3,7 mm ([Tinytronics](https://www.tinytronics.nl/en/sensors/magnetic-field/as5600-magnetic-angle-sensor-encoder-module)). Por eso la bandeja es plana, admite placas de hasta 25 × 25 y tiene la altura regulable. Lo que importa es que el chip quede centrado bajo el imán.
 - **Entrehierro:** 1 mm es el valor nominal. Confirmá el rango en la hoja de datos de tu placa y ajustalo con las ranuras.
-- **Juego del engrane:** ±0,09° entran en la medición, sumados a la deformación del brazo del alojamiento. Esa deformación no está calculada. El engranaje del sensor tiene 3,4 mm de ancho de diente, y solo tiene que vencer el rozamiento de dos 684ZZ.
+- **Juego del engrane:** ±0,24° entran en la medición, sumados a la deformación del brazo del alojamiento. Esa deformación no está calculada. El engranaje del sensor tiene 3,4 mm de ancho de diente, y solo tiene que vencer el rozamiento de dos 684ZZ.
 - **684ZZ:** el cuello de apoyo de Ø5,2 sale del dato d_b máx. de NSK para el 684AZZ ([NSK](https://www.nsk.com/engineering/684azz1mc3p6-apn.html)). Confirmalo con la marca que compres.
 - **Base de la carcasa:** en la ranura queda de 1,5 mm. Está apoyada en toda su superficie sobre el adaptador del motor.
 - **El brazo armado (`Brazo_V3A`) todavía usa los actuadores 19:1.** Para cambiarlos por los 30E hay que adaptar `exportar_brazo_v3a.py`.

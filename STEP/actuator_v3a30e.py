@@ -30,6 +30,9 @@ Genera, junto a este archivo:
 Uso:
     python actuator_v3a30e.py ActuatorV3.STEP
 
+Agujeros de pasadores impresos a PILOT_D (3.8) y taladrados a REAM_D (4.0) al armar:
+las verificaciones usan las piezas taladradas.
+
 Verifica: interferencias del actuador en la pose de referencia y con la leva en
 otras tres posiciones, engrane brida-sensor en un paso completo de diente, y cada
 version contra su entorno en el brazo (soporte o bicep fijos, eslabon de salida
@@ -53,7 +56,8 @@ from exportar_ensamblaje_sw import array_data
 # --- Pines de salida: acero, apoyados en los dos extremos -------------------
 OUT_PIN_D = 4.0                # ISO 8734 4 m6 x 24, el mismo pasador del anillo
 OUT_PIN_L = 24.0
-OUT_PIN_HOLE_D = 4.0           # a presion en el plato y en el anillo (el agujero impreso sale chico)
+PILOT_D = 3.8                  # agujero impreso de los pines: se taladra a REAM_D despues de imprimir
+REAM_D = 4.0                   # broca 4.0: el pin m6 (+0.004 a +0.012) entra a presion
 PLATE_D = 51.0                 # libra los pines del anillo (r 26) por 0.5
 PLATE_T = 2.5                  # z 21 a 23.5; queda 0.5 bajo el alojamiento (z 24)
 OUT_PIN_Z0 = a.Z_PLATE_BOT + PLATE_T - OUT_PIN_L   # -0.5: la punta superior al ras del plato
@@ -68,7 +72,7 @@ GROOVE_Z0 = -1.5               # la base mide 3 mm; queda 1.5 sobre el adaptador
 GEAR_M = 1.0
 GEAR_Z = 60                    # diametro primitivo 60 = brida D62 en la punta del diente
 GEAR_PA = math.radians(20.0)
-GEAR_THIN = 0.05               # se le quita al espesor de cada diente: juego total 0.1 mm
+GEAR_THIN = 0.125              # se le quita al espesor de cada diente: juego total 0.25 mm (FDM)
 CENTER_D = GEAR_M * GEAR_Z     # distancia entre ejes
 FLANGE_TEETH_Z0 = 46.6         # sobre las tuercas cautivas del eslabon (z 43 a 46.4)
 SENSOR_GEAR_Z = (47.1, 50.5)   # 0.5 bajo el eslabon (z 51) y sobre la brida lisa
@@ -157,14 +161,14 @@ def box(x0, x1, y0, y1, z0, z1):
 
 
 # --- Piezas (sistema del actuador, sin el giro POSE_DEG) ----------------------------
-def make_carrier():
+def make_carrier(hole=PILOT_D):
     """Porta-pines: plato D51 con 6 agujeros para pines de acero, cubo igual al V3A."""
     z0, z1 = a.Z_PLATE_BOT, a.Z_PLATE_BOT + PLATE_T
     body = (cyl(PLATE_D, z0, z1)
             .union(cyl(a.SHOULDER_D, z1, a.Z_BRG_A))
             .union(cyl(a.BRG_d - a.FIT, a.Z_BRG_A, a.Z_HUB_TOP)))
     pin_holes = (cq.Workplane("XY").workplane(offset=z0).pushPoints(a.polar(a.PIN_R, a.PIN_N, 30.0))
-                 .circle(OUT_PIN_HOLE_D / 2).extrude(PLATE_T))
+                 .circle(hole / 2).extrude(PLATE_T))
     light = (cq.Workplane("XY").workplane(offset=z0).pushPoints(a.polar(a.PIN_R, a.PIN_N, 0.0))
              .circle(a.PLATE_HOLE_D / 2).extrude(PLATE_T))
     bolts = a.polar(a.HUB_BOLT_R, a.HUB_BOLT_N, 45.0)
@@ -175,11 +179,11 @@ def make_carrier():
             .cut(a.hex_pocket(bolts, z0, a.NUT_POCKET_DEPTH))).val()
 
 
-def make_ring():
+def make_ring(hole=PILOT_D):
     ring = cq.Workplane("XY").workplane(offset=RING_Z[0]).circle(RING_R[1]).circle(RING_R[0]).extrude(
         RING_Z[1] - RING_Z[0])
     holes = (cq.Workplane("XY").workplane(offset=RING_Z[0]).pushPoints(a.polar(a.PIN_R, a.PIN_N, 30.0))
-             .circle(OUT_PIN_HOLE_D / 2).extrude(RING_Z[1] - RING_Z[0]))
+             .circle(hole / 2).extrude(RING_Z[1] - RING_Z[0]))
     return ring.cut(holes).val()
 
 
@@ -227,19 +231,19 @@ def sensor_axis():
     return CENTER_D * math.cos(t), CENTER_D * math.sin(t)
 
 
-def make_sensor_gear():
+def make_sensor_gear(hole=PILOT_D):
     """Engranaje del sensor en su sistema local (eje en el origen, diente en +X)."""
     z0, z1 = SENSOR_GEAR_Z
     g = (gear_prism(z0, z1).union(cyl(SENSOR_HUB_D, z0, z1))
          .union(cyl(NECK_D, BOSS_TOP, z0)))
-    return g.cut(cyl(BRG_d, BOSS_TOP, z1)).val()
+    return g.cut(cyl(hole, BOSS_TOP, z1)).val()
 
 
-def make_holder():
+def make_holder(hole=PILOT_D):
     z_top = ARM_Z[0]
     body = cyl(HOLDER_D, HOLDER_Z0, z_top - NECK_H).union(cyl(NECK_D, z_top - NECK_H, z_top))
     shaft_bottom = SHAFT_TOP - SHAFT_L
-    cuts = (cyl(BRG_d, shaft_bottom, z_top)
+    cuts = (cyl(hole, shaft_bottom, z_top)
             .union(cyl(MAGNET_D + a.FIT, HOLDER_Z0, HOLDER_Z0 + MAGNET_H)))
     return body.cut(cuts).val()
 
@@ -317,13 +321,13 @@ def build(original_step):
     new = {
         "Stator30E_V3A": (make_stator(parts["Stator30_V3A"][0]), "Impresa",
                           "Carcasa 30:1 con ranura para el anillo de pines", ""),
-        "OutputCarrier30E_V3A": (make_carrier(), "Impresa", "Porta-pines D51 para 6 pines de acero", ""),
-        "AnilloPines30E_V3A": (make_ring(), "Impresa", "Anillo inferior de los pines de salida", ""),
+        "OutputCarrier30E_V3A": (make_carrier(), "Impresa", "Porta-pines D51 para 6 pines de acero (agujeros D3.8: taladrar a 4.0)", ""),
+        "AnilloPines30E_V3A": (make_ring(), "Impresa", "Anillo inferior de los pines de salida (agujeros D3.8: taladrar a 4.0)", ""),
         "OutputFlange30E_V3A": (make_flange(), "Impresa", "Brida de salida D62 con 60 dientes m1", ""),
         "BearingHousing30E_V3A": (make_housing(), "Impresa",
                                   "Alojamiento de rodamientos con buje del encoder", ""),
-        "EngranajeSensor_V3A": (make_sensor_gear(), "Impresa", "Engranaje del encoder, 60 dientes m1", ""),
-        "PortaIman_V3A": (make_holder(), "Impresa", "Porta-iman del encoder", ""),
+        "EngranajeSensor_V3A": (make_sensor_gear(), "Impresa", "Engranaje del encoder, 60 dientes m1 (agujero D3.8: taladrar a 4.0)", ""),
+        "PortaIman_V3A": (make_holder(), "Impresa", "Porta-iman del encoder (agujero D3.8: taladrar a 4.0)", ""),
         "SoporteSensor_V3A": (make_tray(), "Impresa", "Bandeja regulable de la placa del sensor", ""),
         "Bearing684ZZ": (ring_shape(BRG_D, BRG_d, BRG_B), "Comprada",
                          "Rodamiento 684ZZ 4x9x4 (envolvente)", "ISO 15"),
@@ -501,21 +505,29 @@ def main(original_step):
     report_loads()
     print()
 
+    # las verificaciones usan las piezas ya taladradas a REAM_D (como quedan armadas);
+    # los STEP llevan el agujero piloto que se imprime
+    drilled = {"OutputCarrier30E_V3A": make_carrier, "AnilloPines30E_V3A": make_ring,
+               "EngranajeSensor_V3A": make_sensor_gear, "PortaIman_V3A": make_holder}
+    checked = dict(parts)
+    for name, make in drilled.items():
+        checked[name] = (make(REAM_D),) + parts[name][1:]
+
     ok = True
     for asm, cfg in VERSIONS.items():
         inst = version(base, cfg)
         print(f"== {asm}")
-        check_mesh_gears(parts, inst, cfg["turn"])
-        ok &= v.check_assembly(parts, inst, "pose de referencia")
+        check_mesh_gears(checked, inst, cfg["turn"])
+        ok &= v.check_assembly(checked, inst, "pose de referencia")
         for deg in (17.0, 120.0, 233.0):
             moved = at_cam_angle(inst, v.CAM_LOWER_DEG - v.N_LOBES * deg, cfg["turn"])
-            ok &= v.check_assembly(parts, moved, f"salida a {deg:.0f} grados")
+            ok &= v.check_assembly(checked, moved, f"salida a {deg:.0f} grados")
         reducer = [i for i in inst if i[1] in ("Stator30E_V3A", "Pin_4x24_ISO8734", "CycloidalGear30_V3A",
                                                "ShaftCam30_V3A", "Bearing26x10x8", "Bearing14x8x4",
                                                "OutputCarrier30E_V3A", "AnilloPines30E_V3A")]
         for th in (v.CAM_LOWER_DEG + 37.0, v.CAM_LOWER_DEG + 151.0, v.CAM_LOWER_DEG + 263.0):
-            ok &= v.check_assembly(parts, at_cam_angle(reducer, th), f"reductor con la leva a {th:.0f} grados")
-        ok &= check_surroundings(parts, inst, cfg["joint"])
+            ok &= v.check_assembly(checked, at_cam_angle(reducer, th), f"reductor con la leva a {th:.0f} grados")
+        ok &= check_surroundings(checked, inst, cfg["joint"])
         VERSIONS[asm]["inst"] = inst
     if not ok:
         raise SystemExit("hay interferencias: no se escriben archivos")
