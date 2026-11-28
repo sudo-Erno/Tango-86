@@ -34,6 +34,11 @@ Sub main()
 
     Dim rows As Collection, asmNames As Collection, r As Variant, a As Variant
     Set rows = ReadRows(outDir & "colocaciones.csv")
+    If rows.Count = 0 Then
+        MsgBox "No hay filas en " & outDir & "colocaciones.csv" & vbCrLf & _
+               "Corre de nuevo el script de Python que lo genera.", vbExclamation
+        Exit Sub
+    End If
     Set asmNames = New Collection
     Dim seen As Object: Set seen = CreateObject("Scripting.Dictionary")
     For Each r In rows
@@ -100,17 +105,20 @@ Sub main()
 End Sub
 
 Function ReadRows(path As String) As Collection
-    Dim f As Integer, txt As String, first As Boolean
+    ' Lee el archivo entero y corta por LF: Line Input no reconoce LF solo y
+    ' leeria todo el CSV (guardado con LF por git) como una unica linea.
+    Dim f As Integer, txt As String, lines() As String, i As Long
     Set ReadRows = New Collection
     f = FreeFile
-    first = True
-    Open path For Input As #f
-    Do While Not EOF(f)
-        Line Input #f, txt
-        If Not first And Len(Trim(txt)) > 0 Then ReadRows.Add Split(txt, ",")
-        first = False
-    Loop
+    Open path For Binary Access Read As #f
+    txt = Space$(LOF(f))
+    Get #f, , txt
     Close #f
+    txt = Replace(txt, vbCr, "")
+    lines = Split(txt, vbLf)
+    For i = 1 To UBound(lines)
+        If Len(Trim(lines(i))) > 0 Then ReadRows.Add Split(lines(i), ",")
+    Next
 End Function
 
 Function BaseName(fileName As String) As String
