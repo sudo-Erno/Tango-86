@@ -2,7 +2,7 @@
 
 Hoy el brazo tiene **2 DOF** (hombro pitch y codo, los dos con actuadores 30E) y una pinza con MG996R. Esta guía explica qué hay que agregar para llegar a 6 DOF, qué actuador va en cada articulación y en qué orden conviene hacerlo.
 
-**Estado:** es una propuesta de diseño. Las piezas nuevas (soporte del hombro, antebrazo con muñeca) **todavía no están modeladas**. Los torques salen de `STEP/presupuesto_6dof.py`, con masas calculadas desde los STEP y supuestos que hay que confirmar en el banco (ver la sección 8).
+**Estado:** es una propuesta de diseño. Las piezas nuevas (soporte del hombro, antebrazo con muñeca) **todavía no están modeladas**. Los torques salen de `STEP/scripts/presupuesto_6dof.py`, con masas calculadas desde los STEP y supuestos que hay que confirmar en el banco (ver la sección 8).
 
 ## 1. Qué cadena de 6 DOF
 
@@ -24,7 +24,7 @@ Dos reglas de geometría que conviene respetar desde el CAD:
 
 **Alternativa de banco:** cambiar J2 por un **giro de base** (yaw, eje vertical, debajo de J1). Es el esquema de los brazos industriales y es más fácil, porque el yaw no carga gravedad y solo J1 tiene que levantar el brazo. Para un humanoide, el roll del hombro es más fiel. Esta guía sigue la cadena humana. Si preferís la de banco, todo vale igual salvo J2, que pasa a necesitar muy poco torque.
 
-**¿Por qué no 7?** El séptimo eje (giro del húmero) da redundancia: permite mover el codo sin mover la mano. Si más adelante lo querés, va entre J2 y J3. Con un 30E alcanza (ver el presupuesto de 7 DOF en `STEP/presupuesto_7dof.py`).
+**¿Por qué no 7?** El séptimo eje (giro del húmero) da redundancia: permite mover el codo sin mover la mano. Si más adelante lo querés, va entre J2 y J3. Con un 30E alcanza (ver el presupuesto de 7 DOF en `STEP/scripts/presupuesto_7dof.py`).
 
 ## 2. Torque requerido
 
@@ -141,4 +141,4 @@ Cuando el brazo crezca o se monte en el torso, conviene pasar a **nodos distribu
 - **STS3215:** el par continuo de 0,95 N·m a 12 V es aproximadamente un tercio del de bloqueo. Confirmalo con la hoja de datos de la versión que compres.
 - **Pose:** solo se evaluó la peor pose estática con una aceleración fija. No incluye impactos.
 
-Todos los largos, masas y cargas se editan al principio de `STEP/presupuesto_6dof.py` y `STEP/presupuesto_7dof.py`.
+Todos los largos, masas y cargas se editan al principio de `STEP/scripts/presupuesto_6dof.py` y `STEP/scripts/presupuesto_7dof.py`.

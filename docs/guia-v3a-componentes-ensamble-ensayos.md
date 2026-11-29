@@ -1,6 +1,6 @@
 # Actuador V3A: componentes, ensamble y ensayos
 
-Guía para armar y probar el actuador V3 corregido (V3A) y las piezas del brazo generadas el 14 de noviembre de 2026. Los archivos están en `STEP/`.
+Guía para armar y probar el actuador V3 corregido (V3A) y las piezas del brazo generadas el 14 de noviembre de 2026. Las piezas están en `STEP/piezas/`, una por archivo.
 
 **Estado del diseño:** las piezas se verificaron sin interferencias en el modelo, pero todavía no se imprimieron ni se ensayaron. Tratá las medidas de ajuste y los torques como punto de partida.
 
@@ -12,16 +12,16 @@ Guía para armar y probar el actuador V3 corregido (V3A) y las piezas del brazo 
 | --- | --- | --- |
 | `Stator` (con sus 20 pines) | Tu modelo de SolidWorks | Sin cambios |
 | `CycloidalGear` × 2 | Tu modelo de SolidWorks | Sin cambios |
-| `ShaftCam_V3A` | `STEP/ShaftCam_V3A.STEP` | Tu leva con agujero en D: hay que reimprimirla |
-| `OutputCarrier_V3A` | `STEP/ActuatorV3A_Salida.STEP` | Nueva; reemplaza a `Output` |
-| `BearingHousing_V3A` | `STEP/ActuatorV3A_Salida.STEP` | Nueva; reemplaza a `TopStator` |
-| `BearingSpacer_V3A` | `STEP/ActuatorV3A_Salida.STEP` | Nueva |
-| `OutputFlange_V3A` | `STEP/ActuatorV3A_Salida.STEP` | Nueva |
-| `MotorAdapter_V3A` | `STEP/ActuatorV3A_Salida.STEP` | Nueva |
+| `ShaftCam_V3A` | `STEP/piezas/ShaftCam_V3A.STEP` | Tu leva con agujero en D: hay que reimprimirla |
+| `OutputCarrier_V3A` | `STEP/piezas/OutputCarrier_V3A.STEP` | Nueva; reemplaza a `Output` |
+| `BearingHousing_V3A` | `STEP/piezas/BearingHousing_V3A.STEP` | Nueva; reemplaza a `TopStator` |
+| `BearingSpacer_V3A` | `STEP/piezas/BearingSpacer_V3A.STEP` | Nueva |
+| `OutputFlange_V3A` | `STEP/piezas/OutputFlange_V3A.STEP` | Nueva |
+| `MotorAdapter_V3A` | `STEP/piezas/MotorAdapter_V3A.STEP` | Nueva |
 
 Ya no se usan `Output`, `TopStator` ni el rodamiento 14×8×4 de arriba.
 
-El actuador armado completo está en `STEP/ActuatorV3A_Completo.STEP`, para usarlo de referencia mientras armás.
+El actuador armado completo está en `STEP/brazo/ActuatorV3A_Completo.STEP`, para usarlo de referencia mientras armás.
 
 **Material del adaptador de motor:** la cara de un paso a paso puede superar los 50 °C y el PLA se ablanda cerca de los 60 °C. Imprimí `MotorAdapter_V3A` en PETG o ABS si podés; si lo hacés en PLA, vigilá su temperatura en los ensayos.
 
@@ -29,10 +29,10 @@ El actuador armado completo está en `STEP/ActuatorV3A_Completo.STEP`, para usar
 
 | Pieza | Archivo | Uso |
 | --- | --- | --- |
-| Soporte de banco | `STEP/SoporteBanco_V3A.STEP` | Sostiene un actuador con el eje horizontal |
-| Eslabón de prueba | `STEP/Eslabon_V3A.STEP` | Palanca de 200 mm para colgar pesas |
-| Bícep | `STEP/Bicep_V3A.STEP` | Une la brida del hombro con el actuador del codo |
-| Antebrazo | `STEP/Antebrazo_V3A.STEP` | Une la brida del codo con la pinza |
+| Soporte de banco | `STEP/piezas/SoporteBanco_V3A.STEP` | Sostiene un actuador con el eje horizontal |
+| Eslabón de prueba | `STEP/legado/V3A_salida/Eslabon_V3A.STEP` | Palanca de 200 mm para colgar pesas |
+| Bícep | `STEP/piezas/Bicep_V3A.STEP` | Une la brida del hombro con el actuador del codo |
+| Antebrazo | `STEP/piezas/Antebrazo_V3A.STEP` | Une la brida del codo con la pinza |
 
 ## 2. Componentes comprados
 

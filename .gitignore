@@ -4,7 +4,7 @@ __pycache__/
 .venv/
 
 # Archivos de SolidWorks generados por las macros
-STEP/ensamblaje_sw/piezas/
+ensamblaje_sw/piezas/
 *.SLDPRT
 *.SLDASM
 *.SLDDRW

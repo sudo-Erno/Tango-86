@@ -20,28 +20,28 @@ Reemplazo directo del reductor 19:1. Cambian la carcasa, los discos y la leva; e
 
 | Archivo | Contenido |
 |---|---|
-| `STEP/actuator_v3a30.py` | Genera y verifica todo lo de abajo |
+| `STEP/scripts/actuator_v3a30.py` | Genera y verifica todo lo de abajo |
 | `STEP/piezas/Stator30_V3A.STEP` | Carcasa con 31 ranuras |
 | `STEP/piezas/CycloidalGear30_V3A.STEP` | Disco de 30 lóbulos (se imprimen 2) |
 | `STEP/piezas/ShaftCam30_V3A.STEP` | Leva con excentricidad 0,65 y agujero en D |
 | `STEP/piezas/Pin_4x24_ISO8734.STEP` | Pasador del anillo |
-| `STEP/ActuatorV3A30_Completo.STEP` | Actuador armado, 71 instancias |
-| `STEP/BOM_ActuatorV3A30.csv` | Lista de materiales |
-| `STEP/ensamblaje_sw/colocaciones_v3a30.csv` | Colocaciones para la macro |
-| `STEP/ArmarActuador_V3A30.bas` | Macro de SolidWorks: crea los SLDPRT y `ActuadorV3A30.SLDASM` |
+| `STEP/legado/30/ActuatorV3A30_Completo.STEP` | Actuador armado, 71 instancias |
+| `STEP/legado/30/BOM_ActuatorV3A30.csv` | Lista de materiales |
+| `STEP/legado/30/ensamblaje_sw/colocaciones_v3a30.csv` | Colocaciones para la macro |
+| `STEP/legado/30/ArmarActuador_V3A30.bas` | Macro de SolidWorks: crea los SLDPRT y `ActuadorV3A30.SLDASM` |
 
-Para regenerar los archivos, desde `STEP/`:
+Para regenerar los archivos:
 
 ```bash
-python actuator_v3a30.py ActuatorV3.STEP
+python STEP/scripts/actuator_v3a30.py     # lee STEP/fuente/ActuatorV3.STEP
 ```
 
 El script necesita que ya existan los `piezas/*.STEP` del V3A (los genera `exportar_piezas_v3a.py`).
 
 ## SolidWorks
 
-1. Copiá a la máquina con Windows la carpeta `STEP/` completa, incluida `ensamblaje_sw/`.
-2. Abrí Herramientas > Macro > Nueva y guardala como `STEP\ArmarActuador_V3A30.swp`.
+1. Copiá a la máquina con Windows la carpeta `STEP/legado/30/` completa (trae su `piezas/` y `ensamblaje_sw/`).
+2. Abrí Herramientas > Macro > Nueva y guardala como `STEP\legado\30\ArmarActuador_V3A30.swp`.
 3. En el editor VBA: Archivo > Importar archivo > `ArmarActuador_V3A30.bas`. Borrá el módulo vacío y ejecutá `main`.
 
 La macro solo convierte los STEP que todavía no tienen su SLDPRT, así que las piezas compartidas con el brazo usan el mismo SLDPRT. El ensamblaje se guarda como `ensamblaje_sw\ActuadorV3A30.SLDASM`.

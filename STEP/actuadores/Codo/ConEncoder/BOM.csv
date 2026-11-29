@@ -1,0 +1,29 @@
+Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
+1,AnilloPines30E_V3A,Anillo inferior de los pines de salida (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/AnilloPines30E_V3A.STEP
+2,BearingHousing30M_V3A,Alojamiento de rodamientos con bolsillo del Hall de cero,1,Impresa,,piezas/BearingHousing30M_V3A.STEP
+3,BearingSpacer_V3A,Separador de aros interiores,1,Impresa,,piezas/BearingSpacer_V3A.STEP
+4,CycloidalGear30_V3A,"Disco cicloidal, 30 lobulos",2,Impresa,,piezas/CycloidalGear30_V3A.STEP
+5,MotorAdapter_V3A,Adaptador NEMA 17 (PETG o ABS),1,Impresa,,piezas/MotorAdapter_V3A.STEP
+6,OutputCarrier30E_V3A,Porta-pines D51 para 6 pines de acero (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/OutputCarrier30E_V3A.STEP
+7,OutputFlange30M_V3A,Brida de salida D62 con iman del cero,1,Impresa,,piezas/OutputFlange30M_V3A.STEP
+8,PortaImanMotor_V3A,Buje del iman sobre el eje trasero (PETG),1,Impresa,,piezas/PortaImanMotor_V3A.STEP
+9,ShaftCam30_V3A,Leva con excentricidad 0.65 y agujero en D,1,Impresa,,piezas/ShaftCam30_V3A.STEP
+10,Stator30E_V3A,Carcasa 30:1 con ranura para el anillo de pines,1,Impresa,,piezas/Stator30E_V3A.STEP
+11,TapaMotorEncoder_V3A,Tapa de motor con alojamiento de la placa MT6701 (PETG),1,Impresa,,piezas/TapaMotorEncoder_V3A.STEP
+12,Bearing14x8x4,Rodamiento MR148 8x14x4,1,Comprada,ISO 15,piezas/Bearing14x8x4.STEP
+13,Bearing26x10x8,Rodamiento 6000-2RS 10x26x8,2,Comprada,ISO 15,piezas/Bearing26x10x8.STEP
+14,Bearing6806_2RS,Rodamiento 6806-2RS 30x42x7 (envolvente),2,Comprada,ISO 15,piezas/Bearing6806_2RS.STEP
+15,Hall_A3144_UA,Sensor Hall unipolar A3144 (UA) o equivalente,1,Comprada,,piezas/Hall_A3144_UA.STEP
+16,Iman_D3x2_axial,Iman de neodimio D3 x 2 magnetizado axialmente (cero),1,Comprada,,piezas/Iman_D3x2_axial.STEP
+17,Iman_D8x2_5,Iman de neodimio D8 x 2.5 magnetizado diametralmente,1,Comprada,,piezas/Iman_D8x2_5.STEP
+18,Motor_NEMA17_40D,"Motor paso a paso NEMA 17 de 40 mm, doble eje D5 (envolvente nominal)",1,Comprada,NEMA ICS 16,piezas/Motor_NEMA17_40D.STEP
+19,Nut_M3_ISO4032,Tuerca hexagonal M3,1,Comprada,ISO 4032,piezas/Nut_M3_ISO4032.STEP
+20,Nut_M4_ISO4032,Tuerca hexagonal M4,14,Comprada,ISO 4032,piezas/Nut_M4_ISO4032.STEP
+21,Pin_4x24_ISO8734,Pasador cilindrico templado 4 m6 x 24 (anillo y salida),37,Comprada,ISO 8734,piezas/Pin_4x24_ISO8734.STEP
+22,Screw_M3x20_ISO4762,Tornillo Allen cabeza cilindrica M3x20,1,Comprada,ISO 4762,piezas/Screw_M3x20_ISO4762.STEP
+23,Screw_M3x8_ISO10642,Tornillo Allen cabeza avellanada M3x8,4,Comprada,ISO 10642,piezas/Screw_M3x8_ISO10642.STEP
+24,Screw_M4x25_ISO4762,Tornillo Allen cabeza cilindrica M4x25,4,Comprada,ISO 4762,piezas/Screw_M4x25_ISO4762.STEP
+25,Screw_M4x50_ISO4762,Tornillo Allen cabeza cilindrica M4x50,4,Comprada,ISO 4762,piezas/Screw_M4x50_ISO4762.STEP
+26,GalgaIman_V3A,Galga para pegar el iman del motor,1,Impresa (herramienta),,piezas/GalgaIman_V3A.STEP
+27,CentradorChip_V3A,Centrador del chip de la placa,1,Impresa (herramienta),,piezas/CentradorChip_V3A.STEP
+28,Sensor_MT6701,Placa MT6701 de hasta 24 x 24 mm,1,Comprada (sin modelo),,

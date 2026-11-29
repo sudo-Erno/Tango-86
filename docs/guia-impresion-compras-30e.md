@@ -1,6 +1,8 @@
 # Actuadores 30E: qué imprimir y qué comprar
 
-Lista completa para armar los **dos actuadores V3A 30:1 con encoder**: `ActuadorHombro30E_V3A` (hombro, sobre el soporte de banco) y `ActuadorCodo30E_V3A` (codo, sobre el bícep). Las dos versiones usan **las mismas piezas**, así que todo se imprime y se compra por duplicado. El diseño, las verificaciones y las cargas están en [guia-v3a30e.md](../guia-v3a30e.md).
+> **Reemplazado por el 30M.** El encoder lateral del 30E se cambió por uno en la cola del motor ([guia-v3a30m.md](guia-v3a30m.md)). Las listas actualizadas de qué imprimir y comprar están en el `LEEME.md` de cada carpeta de `STEP/actuadores/` (hombro y codo, con y sin encoder). Esta guía queda como referencia del 30E; las probetas, la configuración de impresión y la tornillería del reductor siguen valiendo.
+
+Lista completa para armar los **dos actuadores V3A 30:1 con encoder**: `ActuadorHombro30E_V3A` (hombro, sobre el soporte de banco) y `ActuadorCodo30E_V3A` (codo, sobre el bícep). Las dos versiones usan **las mismas piezas**, así que todo se imprime y se compra por duplicado. El diseño, las verificaciones y las cargas están en [guia-v3a30e.md](guia-v3a30e.md).
 
 **Estado:** las piezas no tienen interferencias en el modelo, pero todavía no se imprimieron ni se ensayaron. Tratá los ajustes como punto de partida y empezá por las probetas.
 
@@ -13,7 +15,7 @@ Cada impresora deja los agujeros más chicos y los ejes más grandes en distinta
 | `ProbetaAsientos42_V3A.STEP` | 100 × 116 × 7 mm | Qué asiento sostiene bien el 6806 (Ø42,0 a 42,3) |
 | `ProbetaAjustes_V3A.STEP` | 158 × 140 × 7 mm | Asientos del 6000, MR148 y 684; cubos para el aro interior del 6806 y del MR148; agujeros piloto para los pasadores |
 
-Cómo leerlas y qué parámetro cambiar: [guia-v3a30e.md, sección Impresión](../guia-v3a30e.md#antes-de-imprimir-el-actuador-probetas-de-ajuste). Si todo calza con +0,1 mm (el valor del modelo), seguí. Si no, ajustá `FIT` y regenerá los STEP antes de imprimir.
+Cómo leerlas y qué parámetro cambiar: [guia-v3a30e.md, sección Impresión](guia-v3a30e.md#antes-de-imprimir-el-actuador-probetas-de-ajuste). Si todo calza con +0,1 mm (el valor del modelo), seguí. Si no, ajustá `FIT` y regenerá los STEP antes de imprimir.
 
 ## 2. Piezas a imprimir
 
@@ -106,7 +108,7 @@ El soporte de banco y el bícep **se calzan durante el armado del actuador**, an
 ## 4. Orden sugerido
 
 1. Imprimí las probetas y ajustá `FIT` y `PILOT_D` si hace falta.
-2. Imprimí **un** actuador completo y armalo siguiendo [guia-v3a30e.md](../guia-v3a30e.md#armado-diferencias-con-el-301).
+2. Imprimí **un** actuador completo y armalo siguiendo [guia-v3a30e.md](guia-v3a30e.md#armado-diferencias-con-el-301).
 3. Hacé los ensayos de la [guía del V3A](guia-v3a-componentes-ensamble-ensayos.md) en el soporte de banco: juego, torque sin perder pasos, temperatura. Leé el encoder mientras tanto.
 4. Si todo anda, imprimí el segundo actuador y las piezas del brazo.
 

@@ -1,0 +1,22 @@
+Item,Pieza,Descripcion,Cantidad,Tipo,Norma,Archivo
+1,AnilloPines30E_V3A,Anillo inferior de los pines de salida (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/AnilloPines30E_V3A.STEP
+2,BearingHousing_V3A,Alojamiento de rodamientos de salida,1,Impresa,,piezas/BearingHousing_V3A.STEP
+3,BearingSpacer_V3A,Separador de aros interiores,1,Impresa,,piezas/BearingSpacer_V3A.STEP
+4,CycloidalGear30_V3A,"Disco cicloidal, 30 lobulos",2,Impresa,,piezas/CycloidalGear30_V3A.STEP
+5,MotorAdapter_V3A,Adaptador NEMA 17 (PETG o ABS),1,Impresa,,piezas/MotorAdapter_V3A.STEP
+6,OutputCarrier30E_V3A,Porta-pines D51 para 6 pines de acero (agujeros D3.8: taladrar a 4.0),1,Impresa,,piezas/OutputCarrier30E_V3A.STEP
+7,OutputFlange_V3A,Brida de salida D62,1,Impresa,,piezas/OutputFlange_V3A.STEP
+8,ShaftCam30_V3A,Leva con excentricidad 0.65 y agujero en D,1,Impresa,,piezas/ShaftCam30_V3A.STEP
+9,Stator30E_V3A,Carcasa 30:1 con ranura para el anillo de pines,1,Impresa,,piezas/Stator30E_V3A.STEP
+10,TapaMotor_V3A,Tapa de motor con abrazadera (PETG),1,Impresa,,piezas/TapaMotor_V3A.STEP
+11,Bearing14x8x4,Rodamiento MR148 8x14x4,1,Comprada,ISO 15,piezas/Bearing14x8x4.STEP
+12,Bearing26x10x8,Rodamiento 6000-2RS 10x26x8,2,Comprada,ISO 15,piezas/Bearing26x10x8.STEP
+13,Bearing6806_2RS,Rodamiento 6806-2RS 30x42x7 (envolvente),2,Comprada,ISO 15,piezas/Bearing6806_2RS.STEP
+14,Motor_NEMA17_40S,"Motor paso a paso NEMA 17 de 40 mm, eje D5 con plano (envolvente nominal)",1,Comprada,NEMA ICS 16,piezas/Motor_NEMA17_40S.STEP
+15,Nut_M3_ISO4032,Tuerca hexagonal M3,1,Comprada,ISO 4032,piezas/Nut_M3_ISO4032.STEP
+16,Nut_M4_ISO4032,Tuerca hexagonal M4,14,Comprada,ISO 4032,piezas/Nut_M4_ISO4032.STEP
+17,Pin_4x24_ISO8734,Pasador cilindrico templado 4 m6 x 24 (anillo y salida),37,Comprada,ISO 8734,piezas/Pin_4x24_ISO8734.STEP
+18,Screw_M3x20_ISO4762,Tornillo Allen cabeza cilindrica M3x20,1,Comprada,ISO 4762,piezas/Screw_M3x20_ISO4762.STEP
+19,Screw_M3x8_ISO10642,Tornillo Allen cabeza avellanada M3x8,4,Comprada,ISO 10642,piezas/Screw_M3x8_ISO10642.STEP
+20,Screw_M4x25_ISO4762,Tornillo Allen cabeza cilindrica M4x25,4,Comprada,ISO 4762,piezas/Screw_M4x25_ISO4762.STEP
+21,Screw_M4x50_ISO4762,Tornillo Allen cabeza cilindrica M4x50,4,Comprada,ISO 4762,piezas/Screw_M4x50_ISO4762.STEP

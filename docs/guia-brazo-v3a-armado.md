@@ -2,13 +2,14 @@
 
 Brazo de 2 articulaciones (hombro y codo) con pinza paralela. Cada articulación es un actuador cicloidal ActuatorV3A (19:1) con motor NEMA 17; la pinza usa un servo MG996R.
 
-Archivos de referencia, todos en `STEP/`:
+Archivos de referencia, en `STEP/brazo/` (las piezas sueltas también están en la biblioteca `STEP/piezas/`):
 
 | Archivo | Contenido |
 |---|---|
 | `Brazo_V3A.STEP` | Brazo completo armado: 41 piezas distintas, 150 instancias |
 | `BOM_Brazo_V3A.csv` | Esta lista de materiales en formato de planilla |
 | `piezas/` | Un STEP por pieza |
+| `ArmarBrazo_V3A.bas` | Macro de SolidWorks que arma el brazo con SLDPRT y SLDASM nativos |
 | `ActuatorV3A_Completo.STEP` | Un actuador solo |
 | `Pinza_V3A.STEP` | La pinza sola |
 
@@ -137,7 +138,7 @@ Con esto los dos motores quedan del mismo lado del brazo y la otra cara queda li
 | Base a punta del eje | 42,9 mm | Junto con el horn, ±1,5 mm |
 | Entre agujeros de las orejas | 49,5 × 10 mm | ±0,7 mm |
 
-Si alguna queda fuera de tolerancia, hay que cambiar el valor en `STEP/pinza_v3a.py` y regenerar antes de imprimir.
+Si alguna queda fuera de tolerancia, hay que cambiar el valor en `STEP/scripts/pinza_v3a.py` y regenerar antes de imprimir.
 
 ### Paso 1: actuador de hombro con soporte de banco
 
@@ -255,10 +256,11 @@ Hacé primero los ensayos de cada actuador por separado, según la guía del act
 
 ## 7. Regenerar los archivos
 
-Desde `STEP/`, con Python y CadQuery instalados:
+Desde `STEP/scripts/`, con Python y CadQuery instalados (leen `STEP/fuente/ActuatorV3.STEP`):
 
 ```bash
-python exportar_piezas_v3a.py ActuatorV3.STEP    # actuador y sus piezas
-python pinza_v3a.py                              # pinza y sus piezas
-python exportar_brazo_v3a.py ActuatorV3.STEP     # brazo completo y BOM (incluye tapas y canal)
+python exportar_piezas_v3a.py      # actuador y sus piezas
+python pinza_v3a.py                # pinza y sus piezas
+python exportar_brazo_v3a.py       # brazo completo y BOM (incluye tapas y canal)
+python exportar_ensamblaje_sw.py   # colocaciones y piezas para la macro
 ```
