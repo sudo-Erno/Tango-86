@@ -1,0 +1,1360 @@
+{
+  "comando": [
+    "cad",
+    "stl",
+    "dfm",
+    "/home/erno/humanoid/STL/actuadores/Hombro/ConEncoder/ShaftCam30_V3A.stl",
+    "--technology",
+    "fdm",
+    "--material",
+    "pla",
+    "--build-volume",
+    "220x220x250",
+    "--nozzle",
+    "0.4",
+    "--layer-height",
+    "0.2",
+    "--json"
+  ],
+  "codigo_salida": 1,
+  "resultado": {
+    "ok": false,
+    "path": "/home/erno/humanoid/STL/actuadores/Hombro/ConEncoder/ShaftCam30_V3A.stl",
+    "findings": [
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.7002 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "-2.2708, 1.1601, 0.0002",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.700217277,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "-3.7546, -4.492, 13.5",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "-1.2236, -3.8114, 5",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "64.27 mm2 (5.1% of the surface) faces down at under 45 deg from horizontal, off the plate, 1490 triangles: printing.overhang_angle judges each",
+        "location": "-5.78, -0.01, 13.5",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "mesh_at_limit",
+        "message": "at the limit within the mesh's accuracy, not judged: 9.58 mm2 of down-facing surface reads under the 45 deg limit by less than the mesh's chords turn from the surface there (up to 1.3643 deg)",
+        "location": "mesh",
+        "hint": "check the exact model (its STEP), or export a finer mesh",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ],
+    "summary": "FAILED STL/actuadores/Hombro/ConEncoder/ShaftCam30_V3A.stl: 1 error(s), 2 warning(s); printing fdm: 1242.8 mm3, 1 body(ies); overhangs under 45 deg 64.27 mm2; walls min 0.7, p05 1, median 2.298 mm; support ~788.7 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them); failed: printing.wall_supported x1",
+    "measurements": {
+      "process": "printing",
+      "source": {
+        "type": "stl",
+        "measured_as": "mesh"
+      },
+      "technology": "fdm",
+      "mesh": {
+        "bbox_mm": [
+          13.0,
+          13.0,
+          23.0
+        ],
+        "surface_area_mm2": 1253.0,
+        "triangle_count": 15144,
+        "watertight": true,
+        "volume_mm3": 1242.8,
+        "euler_number": 0,
+        "body_count": 1
+      },
+      "scale": {
+        "bbox_diagonal_mm": 29.4447,
+        "units_suspect": false,
+        "note": "read as mm, it is 29.44 mm across: a plausible size"
+      },
+      "overhangs": {
+        "items": [
+          {
+            "xyz": [
+              -3.7546,
+              -4.492,
+              13.5
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 54.19,
+            "area_below_limit_mm2": 54.19,
+            "height_mm": 13.5,
+            "max_height_mm": 13.5,
+            "kind": "cantilever",
+            "flat": true,
+            "length_mm": 2.14998755,
+            "reach_mm": 2.15,
+            "supporting_edges": 419,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -1.2236,
+              -3.8114,
+              5.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 10.08,
+            "area_below_limit_mm2": 10.08,
+            "height_mm": 5.0,
+            "max_height_mm": 5.062,
+            "kind": "slope",
+            "flat": false,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 382,
+            "counted": true
+          },
+          {
+            "xyz": [
+              2.0574,
+              -0.4953,
+              7.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 1.033,
+            "area_below_limit_mm2": 1.033,
+            "height_mm": 7.0,
+            "max_height_mm": 7.0,
+            "kind": "bridge",
+            "flat": true,
+            "length_mm": 0.999972589,
+            "reach_mm": 0.5,
+            "supporting_edges": 86,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -3.7635,
+              -1.363,
+              5.3693
+            ],
+            "angle_deg": 44.75816568,
+            "area_mm2": 0.0,
+            "area_below_limit_mm2": 0.0,
+            "height_mm": 5.369,
+            "max_height_mm": 5.369,
+            "kind": "slope",
+            "flat": false,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 2,
+            "counted": false
+          },
+          {
+            "xyz": [
+              -2.4121,
+              -3.1975,
+              5.1773
+            ],
+            "angle_deg": 44.878580581,
+            "area_mm2": 0.001,
+            "area_below_limit_mm2": 0.001,
+            "height_mm": 5.177,
+            "max_height_mm": 5.177,
+            "kind": "slope",
+            "flat": false,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 2,
+            "counted": false
+          }
+        ],
+        "count": 5,
+        "angle_limit_used_deg": 45.0,
+        "supported_area_excluded_mm2": 1.03,
+        "down_facing_area_below_limit_mm2": 64.27,
+        "down_facing_area_below_limit_pct": 5.1,
+        "face_count_below_limit": 1490,
+        "down_facing_angle_histogram_mm2": {
+          "0-10deg": 64.22,
+          "40-50deg": 47.74,
+          "80-90deg": 214.6
+        },
+        "largest_faces_below_limit": [
+          {
+            "location_xyz": [
+              -5.78,
+              -0.01,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              0.08,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              -0.08,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              -0.17,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              0.17,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              0.26,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.78,
+              -0.26,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          },
+          {
+            "location_xyz": [
+              -5.77,
+              -0.35,
+              13.5
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.1
+          }
+        ],
+        "area_floor_mm2": 1.0,
+        "reach_floor_mm": 0.4,
+        "at_limit_area_mm2": 9.58,
+        "at_limit_tolerance_deg": 1.3643,
+        "method": "regions of down-facing triangles under the angle limit off the plate (but a region none of whose triangles is under it by more than the mesh's chords turn from the surface there: at the limit), those within 3 down-facing triangles of each other one region; one under area_floor_mm2, or a cantilever reaching under reach_floor_mm (the nozzle given, else one bead), is listed with counted false and judged by no rule: cad's own floors, no guide states them; the down-facing area counts the regions that need support (bridges and plate-edge rounds aside), as on exact geometry"
+      },
+      "wall_thickness": {
+        "samples_valid": 1873,
+        "min_mm": 0.7,
+        "p05_mm": 1.0,
+        "p25_mm": 1.805,
+        "median_mm": 2.298,
+        "max_mm": 23.0,
+        "thinnest_samples": [
+          {
+            "location_xyz": [
+              0.89,
+              2.39,
+              0.02
+            ],
+            "thickness_mm": 0.723
+          },
+          {
+            "location_xyz": [
+              -2.29,
+              -1.12,
+              0.03
+            ],
+            "thickness_mm": 0.73
+          },
+          {
+            "location_xyz": [
+              -1.79,
+              1.82,
+              0.04
+            ],
+            "thickness_mm": 0.737
+          },
+          {
+            "location_xyz": [
+              -0.09,
+              2.55,
+              0.1
+            ],
+            "thickness_mm": 0.803
+          },
+          {
+            "location_xyz": [
+              1.59,
+              -1.99,
+              0.15
+            ],
+            "thickness_mm": 0.854
+          },
+          {
+            "location_xyz": [
+              2.02,
+              1.56,
+              0.17
+            ],
+            "thickness_mm": 0.871
+          },
+          {
+            "location_xyz": [
+              0.4,
+              -2.52,
+              0.17
+            ],
+            "thickness_mm": 0.873
+          },
+          {
+            "location_xyz": [
+              -0.83,
+              2.41,
+              0.19
+            ],
+            "thickness_mm": 0.886
+          }
+        ],
+        "items": [
+          {
+            "xyz": [
+              -2.2708,
+              1.1601,
+              0.0002
+            ],
+            "thickness_mm": 0.700217277,
+            "samples": 495,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 1.9e-05,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.4172,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              3.2692,
+              -5.2571,
+              13.5001
+            ],
+            "thickness_mm": 1.0,
+            "samples": 84,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              0.2332,
+              -3.9931,
+              4.9999
+            ],
+            "thickness_mm": 1.449904079,
+            "samples": 160,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 9.3e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -4.3495,
+              0.0572,
+              6.5388
+            ],
+            "thickness_mm": 1.799983669,
+            "samples": 373,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.1e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              3.7195,
+              2.4302,
+              17.7616
+            ],
+            "thickness_mm": 1.904945038,
+            "samples": 388,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.7e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -4.169,
+              0.8662,
+              5.6464
+            ],
+            "thickness_mm": 2.416016331,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 1e-06,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -4.7681,
+              1.4701,
+              22.8769
+            ],
+            "thickness_mm": 3.453372419,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000239,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -3.2324,
+              -5.639,
+              14.496
+            ],
+            "thickness_mm": 3.949843957,
+            "samples": 73,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000152,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              4.4713,
+              -1.7166,
+              5.0001
+            ],
+            "thickness_mm": 9.5,
+            "samples": 15,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -4.4917,
+              -1.0817,
+              22.9999
+            ],
+            "thickness_mm": 9.5,
+            "samples": 59,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              2.4693,
+              -0.3629,
+              7.0001
+            ],
+            "thickness_mm": 16.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -2.4706,
+              1.9482,
+              0.0001
+            ],
+            "thickness_mm": 23.0,
+            "samples": 17,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          }
+        ],
+        "cover": false,
+        "method": "2000 rays into the material from points drawn at random over the surface; no ray from every triangle (the mesh has more than 5000 triangles), per body: each ray's length to a face turned toward it (within 45 deg); none within a knife edge's thin depth that starts or lands on its flanks"
+      },
+      "gaps": {
+        "items": [],
+        "count": 0,
+        "reported_below_mm": 3.0,
+        "min_mm": null,
+        "overlap": null,
+        "defect_below_mm": 0.05,
+        "method": "a ray out of the material from every triangle to a wall of the same body that looks back (within 45 deg), not a face beside its own, one item a slot: the faces its rays join, its narrowest refined to the least about it; a gap whose rays cross a round hole is a hole (holes), no gap; under 0.05 mm, faces lying on faces: the mesh's defect (overlap), no gap"
+      },
+      "clearances": {
+        "items": [],
+        "count": 0,
+        "body_count": 1,
+        "reported_below_mm": 5.0,
+        "min_mm": null,
+        "budget": {
+          "distances_per_pair": 3000000,
+          "exact_below_mm": 1.5
+        },
+        "method": "each body's corners and points across its triangles; a point's nearest of the other body's points bounds its distance to that body, and the points that could hold the least are measured against the triangles near them exactly (where the bodies may come within exact_below_mm; distances_per_pair at most each way: past it exact is false and uncertainty_mm says how much less the distance may be); bodies that pass through each other, or one inside another, are overlap"
+      },
+      "build_volume": {
+        "largest_volume_mm": null,
+        "largest_fill_ratio": null,
+        "fits_largest": null,
+        "volume_mm": [
+          220.0,
+          220.0,
+          250.0
+        ],
+        "volume_origin": "given",
+        "bbox_mm": [
+          12.9998,
+          12.9999,
+          23.0
+        ],
+        "tight_box_mm": [
+          23.0,
+          12.9999,
+          12.9998
+        ],
+        "fill_ratio": 0.090652981,
+        "fits": true,
+        "as_placed_fill_ratio": 0.092,
+        "upright": "a side of its hull",
+        "turn_deg": 55.9544,
+        "volume_upright": "x",
+        "max_dimension_mm": 23.0,
+        "location": "build_volume",
+        "xyz": [
+          0.0001,
+          0.0,
+          11.5
+        ]
+      },
+      "bed": {
+        "items": [
+          {
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 12.754,
+            "length_mm": 6.5
+          }
+        ],
+        "count": 1,
+        "contact_area_mm2": 12.754,
+        "footprint_mm": [
+          12.9998,
+          12.9999
+        ],
+        "footprint_area_mm2": 168.996,
+        "contact_ratio": 0.0755,
+        "contact_length_mm": 6.5,
+        "holes_on_plate": null
+      },
+      "knife_edges": {
+        "items": [],
+        "count": 0,
+        "knife_below_deg": 45.0,
+        "min_wall_mm": 0.8,
+        "fold_below_deg": 2.0,
+        "length_mm": 0.0,
+        "at_limit_count": 0,
+        "at_limit_length_mm": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "convex creases between triangles of material under 60 deg, chained by shared corners, a chain a knife where its angle (its creases' median by length) is under knife_below_deg, however short; a crease under fold_below_deg is a fold of the tessellation, no knife"
+      },
+      "stair_stepping": {
+        "items": [],
+        "count": 0,
+        "layer_height_mm": 0.2,
+        "shallow_below_deg": 20.0,
+        "area_by_angle_mm2": {
+          "0.5-5deg": 0.0,
+          "5-10deg": 0.0,
+          "10-15deg": 0.0,
+          "15-20deg": 0.0
+        },
+        "area_mm2": 0.0
+      },
+      "support_volume": {
+        "angle_limit_used_deg": 45.0,
+        "estimated_support_volume_mm3": 788.7,
+        "part_volume_mm3": 1242.8,
+        "support_to_part_ratio_pct": 63.5,
+        "support_contact_mm2": 65.67,
+        "pitch_mm": 0.0433,
+        "method": "column fill under every down-facing surface under the angle limit, down to the part or the plate, from a raster of the mesh along Z"
+      },
+      "bridges": {
+        "items": [
+          {
+            "xyz": [
+              -3.7546,
+              -4.492,
+              13.5
+            ],
+            "kind": "cantilever",
+            "length_mm": 2.14998755,
+            "reach_mm": 2.15,
+            "supporting_edges": 419,
+            "area_mm2": 54.19,
+            "height_mm": 13.5,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              2.0574,
+              -0.4953,
+              7.0
+            ],
+            "kind": "bridge",
+            "length_mm": 0.999972589,
+            "reach_mm": 0.5,
+            "supporting_edges": 86,
+            "area_mm2": 1.033,
+            "height_mm": 7.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "count": 2,
+        "flat_within_deg": 5.0,
+        "bridge_count": 1,
+        "longest_bridge_mm": 0.999972589,
+        "method": "regions of down-facing triangles under the angle limit; carried where the triangle across their edge descends (a wall below); span from the region's points to those edges"
+      },
+      "holes": {
+        "items": [],
+        "count": 0,
+        "read_below_mm": 3.0,
+        "method": "the gaps whose rays cross a round hole: all as long (within 5 %), from all round one axis (no arc of 110 deg without one) and meeting on it; the diameter the rays', with the sag of the hole's chords given back. Holes over read_below_mm across are not read as holes: their crowns are overhangs and bridges"
+      },
+      "trapped_volumes": {
+        "items": [],
+        "count": 0,
+        "sealed_count": 0,
+        "trapped_volume_mm3": 0.0,
+        "pitch_mm": 0.2167,
+        "ball_radius_mm": 2.6,
+        "method": "sealed voids exactly, from their own shells; from a voxel field, air wider than its way out (a ball fits in it that cannot leave), whatever its shape; each opening's throat measured on the surface (exact: true), or read off the voxels to two voxels"
+      },
+      "sections": {
+        "items": [
+          {
+            "xyz": [
+              3.7917,
+              -0.1084,
+              8.3415
+            ],
+            "thickness_mm": 3.683281589,
+            "at_least": false,
+            "pitch_mm": 0.2167
+          }
+        ],
+        "count": 1,
+        "max_thickness_mm": 3.683281589,
+        "measured_up_to_mm": 12.0,
+        "method": "the largest ball the material holds, from the voxel field (to a voxel)",
+        "max_cross_section_mm2": 113.84,
+        "max_cross_section_z_mm": 13.5415,
+        "largest_section_change_mm2": 54.45
+      },
+      "not_measured": {
+        "pins": "a mesh holds no axis or face to read them by",
+        "details": "a mesh holds no axis or face to read them by"
+      },
+      "partial": false,
+      "rules": {
+        "title": "cad general rules",
+        "version": "2026-11-10",
+        "note": "general practice: per technology the first published design guide's figure (Hubs, then Protolabs, then Xometry); the build volume the printer's given, else a typical machine (Hubs's: a desktop FDM or SLA printer), assumed; no printer's or shop's own limits",
+        "context": {
+          "technology": "fdm",
+          "nozzle": 0.4,
+          "nozzle_given": true,
+          "material": "pla",
+          "beyond_largest": false,
+          "largest": null,
+          "material_class": "plastic",
+          "angle_limit": 45.0,
+          "angle_given": false,
+          "layer_height": 0.2,
+          "machine_given": true,
+          "machine": "220 x 220 x 250",
+          "machine_said": "the 220 x 220 x 250 mm machine given"
+        },
+        "evaluated": 13,
+        "none_found": [
+          "printing.wall_unsupported",
+          "printing.hole_diameter",
+          "printing.horizontal_hole",
+          "printing.clearance",
+          "printing.gap",
+          "printing.knife_edge"
+        ],
+        "partial": [],
+        "failed": [
+          "printing.wall_supported",
+          "printing.overhang_angle"
+        ],
+        "failing": {
+          "error": {
+            "printing.wall_supported": 1
+          },
+          "warning": {
+            "printing.overhang_angle": 2
+          }
+        },
+        "not_measured": {
+          "pins": [
+            "printing.pin_diameter"
+          ],
+          "details": [
+            "printing.emboss_height"
+          ]
+        },
+        "absent": {},
+        "outcomes": [
+          {
+            "rule": "printing.wall_supported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "failed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.700217277,
+                "location": "-2.2708, 1.1601, 0.0002",
+                "xyz": [
+                  -2.2708,
+                  1.1601,
+                  0.0002
+                ],
+                "item": 0
+              }
+            ],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "failed",
+                "failed": 1
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.wall_unsupported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.wall",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 6,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.skin_layer",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.2,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 5,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.skin_layers",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.4,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 5,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.pin_diameter",
+            "family": "pins",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm-tips",
+            "status": "not_evaluated",
+            "reason": "pins was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.pin_aspect",
+            "family": "pins",
+            "field": "aspect_ratio",
+            "op": "max",
+            "unit": "ratio",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.overhang_angle",
+            "family": "overhangs",
+            "field": "angle_deg",
+            "op": "min",
+            "limit": 45.0,
+            "unit": "deg",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "failed",
+            "evaluated": 2,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "value": 0.0,
+                "location": "-3.7546, -4.492, 13.5",
+                "xyz": [
+                  -3.7546,
+                  -4.492,
+                  13.5
+                ],
+                "item": 0
+              },
+              {
+                "value": 0.0,
+                "location": "-1.2236, -3.8114, 5",
+                "xyz": [
+                  -1.2236,
+                  -3.8114,
+                  5.0
+                ],
+                "item": 1
+              }
+            ]
+          },
+          {
+            "rule": "printing.bridge_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "limit": 5.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.cantilever_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "limit": 10.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.clearance",
+            "family": "clearances",
+            "field": "distance_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.gap",
+            "family": "gaps",
+            "field": "gap_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.escape_holes",
+            "family": "trapped_volumes",
+            "field": "escape_holes",
+            "op": "min",
+            "unit": "count",
+            "severity": "error",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.escape_hole_diameter",
+            "family": "trapped_volumes",
+            "field": "min_escape_hole_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.hollow_wall",
+            "family": "trapped_volumes",
+            "field": "min_wall_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.build_volume",
+            "family": "build_volume",
+            "field": "fill_ratio",
+            "op": "max",
+            "limit": 1.0,
+            "unit": "ratio",
+            "severity": "error",
+            "source": "hubs-geometry",
+            "status": "passed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.emboss_height",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "not_evaluated",
+            "reason": "details was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.engrave_depth",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.engrave_width",
+            "family": "details",
+            "field": "width_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.warp_length",
+            "family": "build_volume",
+            "field": "max_dimension_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-7mistakes",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.knife_edge",
+            "family": "knife_edges",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.section_thickness",
+            "family": "sections",
+            "field": "thickness_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          }
+        ],
+        "sources": [
+          {
+            "id": "cad",
+            "publisher": "cad",
+            "title": "its own figure: no published guide states one",
+            "url": "https://github.com/earthtojake/text-to-cad",
+            "accessed": ""
+          },
+          {
+            "id": "hubs-fdm",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for FDM 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-geometry",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "3D printing geometry restrictions",
+            "url": "https://www.hubs.com/knowledge-base/3d-printing-geometry-restrictions/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-metal",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "Metal 3D printing design guide",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-metal-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-mjf",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for MJF 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-to-design-parts-for-mjf/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sla",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLA 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sla-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLS 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sls-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-thin-walls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "DFM tips for 3D printed parts with thin walls",
+            "url": "https://www.hubs.com/knowledge-base/dfm-tips-for-3d-printed-parts-with-thin-walls/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-7mistakes",
+            "publisher": "Protolabs",
+            "title": "7 mistakes to avoid when designing 3D-printed parts",
+            "url": "https://www.protolabs.com/resources/design-tips/7-mistakes-to-avoid-when-designing-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-metal",
+            "publisher": "Protolabs",
+            "title": "Getting started with metal additive manufacturing",
+            "url": "https://www.protolabs.com/resources/design-tips/how-to-design-and-manufacture-metal-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-toolkit",
+            "publisher": "Protolabs",
+            "title": "Design for 3D printing toolkit",
+            "url": "https://www.protolabs.com/resources/design-for-3d-printing-toolkit/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-3dp",
+            "publisher": "Xometry",
+            "title": "3D printing service: general guidelines",
+            "url": "https://www.xometry.com/capabilities/3d-printing-service/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm",
+            "publisher": "Xometry",
+            "title": "FDM 3D printing mini guide",
+            "url": "https://www.xometry.com/resources/3d-printing/mini-guide-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm-tips",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "FDM 3D printing design tips: best practices and techniques for stronger prints",
+            "url": "https://xometry.pro/en/articles/fdm-design-tips/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-sla",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "Quick design reference for SLA",
+            "url": "https://xometry.pro/en/3d-printing-design-guide/quick-guide/stereolithography/",
+            "accessed": "2026-11-10"
+          }
+        ]
+      }
+    },
+    "status": "failed",
+    "reason": null
+  }
+}

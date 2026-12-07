@@ -1,0 +1,999 @@
+{
+  "unidades": "mm",
+  "volumen_impresion_mm": [
+    220.0,
+    220.0,
+    250.0
+  ],
+  "tolerancia_lineal_configurada": 0.01,
+  "modo_tolerancia": "absoluta en mm; relativa en CycloidalGear30_V3A",
+  "tolerancia_angular_grados": 1.7188733853924696,
+  "archivos": {
+    "actuadores/Hombro/ConEncoder/AnilloPines30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/AnilloPines30E_V3A.STEP",
+      "sha256_step": "ec6bf7aeb0526a558e940cf81948e6647208d246eff227110cb37ea498635def",
+      "sha256_stl": "87532263636acb3aaec94156d3f95c89024ed486edf6d43e8300fb42564ae38e",
+      "dimensiones_mm": [
+        44.999,
+        45.0,
+        2.7
+      ],
+      "triangulos": 13432,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 2564.539,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/BearingHousing30M_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/BearingHousing30M_V3A.STEP",
+      "sha256_step": "690914b6985dc60806f75c1b82606fec661691ce68df6f8e4822962448a0fd55",
+      "sha256_stl": "3543d415da6879b41703bfd0486ad0ce82e8d8ae282fca8d1a425a3dad75faa6",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        18.0
+      ],
+      "triangulos": 19426,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22720.652,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.04e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/BearingSpacer_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/BearingSpacer_V3A.STEP",
+      "sha256_step": "79e1cf98bb93c448f1fec7abcb7cfac8ec2f4a9efb9b3dadbb5985ad33052ed1",
+      "sha256_stl": "a122e488582eb47792e67585977076d6d85f65fa1ce249788d801cbda2f98500",
+      "dimensiones_mm": [
+        33.0,
+        33.0,
+        3.0
+      ],
+      "triangulos": 3352,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 431.16,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/CycloidalGear30_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/CycloidalGear30_V3A.STEP",
+      "sha256_step": "ff8b96539a526869831c8a084b0f05d07fea62daae16ea980e423fbe54c55ca7",
+      "sha256_stl": "6580f836f864ece09a1084510ffa70ea255c053e2f014cec63392257553ee585",
+      "dimensiones_mm": [
+        52.722,
+        52.889,
+        8.0
+      ],
+      "triangulos": 625292,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 10575.805,
+      "tolerancia_lineal_relativa": true,
+      "error_volumen_relativo": 8.59e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/MotorAdapter_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/MotorAdapter_V3A.STEP",
+      "sha256_step": "3c209629195d7074e9602b441e2279edfedca839dc40ff32353c1b125335c9c1",
+      "sha256_stl": "fc4f246b4d2b332a2acda1bfdb8dcaf60035402dddd7b095538f4b2e0834f346",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        5.0
+      ],
+      "triangulos": 39652,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 16399.872,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 2.92e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/OutputCarrier30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/OutputCarrier30E_V3A.STEP",
+      "sha256_step": "c3eedcff3c0cec224e762b2e94dcd5a2ffed94b5f81e632a9d5e10662af308be",
+      "sha256_stl": "60fbb7c2c54681b3b6a8756eccfed5a045fac7a94baccc6cd2618a7b78ad43ae",
+      "dimensiones_mm": [
+        50.999,
+        51.0,
+        20.5
+      ],
+      "triangulos": 33676,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 15611.017,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.85e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/OutputFlange30M_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/OutputFlange30M_V3A.STEP",
+      "sha256_step": "6b5d9cf20eb11a93adec99d461275a210c6f69b995d840cfddbb8487747e46dc",
+      "sha256_stl": "4d8d07a18bf71dc9add31044d86666b2568ee85ffd715a5764a8139c795d9433",
+      "dimensiones_mm": [
+        61.999,
+        62.0,
+        9.0
+      ],
+      "triangulos": 28672,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22378.177,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.9e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/PortaImanMotor_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/PortaImanMotor_V3A.STEP",
+      "sha256_step": "89fc2a68cf55b1528ad274adb556df359a803ac4e07cfda091584f0ce602d02f",
+      "sha256_stl": "f33b1061b1e2c56bfad7f1fac6dac1e625404b9d4a49a99fbc3316339780b1a4",
+      "dimensiones_mm": [
+        12.0,
+        12.0,
+        18.5
+      ],
+      "triangulos": 5024,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1657.053,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/ShaftCam30_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/ShaftCam30_V3A.STEP",
+      "sha256_step": "c906ee8812542fe1049652d74ccba62128ee1805353eba7167c3e079033cabb9",
+      "sha256_stl": "e6ed62aa2c0f069f234d2f005297849133faf736191f1b468755dba43a3ef7c5",
+      "dimensiones_mm": [
+        13.0,
+        13.0,
+        23.0
+      ],
+      "triangulos": 15144,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1242.901,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.83e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/Stator30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/Stator30E_V3A.STEP",
+      "sha256_step": "a2402931021102d91367e903879c1c96e715dd1bf74ffa5535d8e33d19602806",
+      "sha256_stl": "67b7d1c92b71af9160fe7e9107f3c92b1b48bb92bbe26b948761f51f858364ac",
+      "dimensiones_mm": [
+        77.114,
+        77.114,
+        27.0
+      ],
+      "triangulos": 80210,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 29305.81,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.93e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/TapaMotorEncoder_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/TapaMotorEncoder_V3A.STEP",
+      "sha256_step": "530cd3ebbd444e1b61e3c64527aec6b7771d14395204a53f2abb3ff57981a84c",
+      "sha256_stl": "7cb0d6c9750b24537a5369a1c7a5ecddcdd84f7e1a20e5ceab1c0859f9704082",
+      "dimensiones_mm": [
+        75.5,
+        67.0,
+        68.85
+      ],
+      "triangulos": 16586,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 51978.904,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 5.8e-06,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/GalgaIman_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/GalgaIman_V3A.STEP",
+      "sha256_step": "4f8108c87c6173a605d99130c13e787aff0c84ba00c361d8553d0a70db873e6b",
+      "sha256_stl": "11b8c73fcef408a9122ef5cd515e8c48005ceda33fa1353ff5322264370d994f",
+      "dimensiones_mm": [
+        35.999,
+        36.0,
+        23.0
+      ],
+      "triangulos": 5024,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 19809.564,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/ConEncoder/CentradorChip_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/ConEncoder/piezas/CentradorChip_V3A.STEP",
+      "sha256_step": "602a02d47da2f7253066138558ee311e42581e83f0986bbe8399b4c0670e7d80",
+      "sha256_stl": "de260db5a13d4e58fbbe8c0371e1b657f7397d7a620324f9f4a29615aa69abf6",
+      "dimensiones_mm": [
+        30.0,
+        30.0,
+        26.45
+      ],
+      "triangulos": 5060,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 11951.692,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.69e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/AnilloPines30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/AnilloPines30E_V3A.STEP",
+      "sha256_step": "58aa15ff2388e6e1c94d23dfbab84e34935533626a2c60fc52a8a7b864b38244",
+      "sha256_stl": "87532263636acb3aaec94156d3f95c89024ed486edf6d43e8300fb42564ae38e",
+      "dimensiones_mm": [
+        44.999,
+        45.0,
+        2.7
+      ],
+      "triangulos": 13432,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 2564.539,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/BearingHousing_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/BearingHousing_V3A.STEP",
+      "sha256_step": "6ccf0954f6e7d003c70936793b0a501a7582205df0b770d3ee5085910ddce7aa",
+      "sha256_stl": "1ba14319a64b79581da5f8cbd636be148c7d8ec6becf229a971cc13c9627d399",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        18.0
+      ],
+      "triangulos": 19392,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22765.825,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.34e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/BearingSpacer_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/BearingSpacer_V3A.STEP",
+      "sha256_step": "d53b24030a631c94a19939846db042c5ccad7a5ea8e61f3b1b1d509178fc9d74",
+      "sha256_stl": "a122e488582eb47792e67585977076d6d85f65fa1ce249788d801cbda2f98500",
+      "dimensiones_mm": [
+        33.0,
+        33.0,
+        3.0
+      ],
+      "triangulos": 3352,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 431.16,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/CycloidalGear30_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/CycloidalGear30_V3A.STEP",
+      "sha256_step": "844dea0d9bff7714f5e3021c3f428124af40f7ea74c6f66cca3b834efa4f6c56",
+      "sha256_stl": "6580f836f864ece09a1084510ffa70ea255c053e2f014cec63392257553ee585",
+      "dimensiones_mm": [
+        52.722,
+        52.889,
+        8.0
+      ],
+      "triangulos": 625292,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 10575.805,
+      "tolerancia_lineal_relativa": true,
+      "error_volumen_relativo": 8.59e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/MotorAdapter_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/MotorAdapter_V3A.STEP",
+      "sha256_step": "8beec0ba44ceccea5baf4ae2433a364e8dab3b2b19f969ce2baebd2e96770c26",
+      "sha256_stl": "fc4f246b4d2b332a2acda1bfdb8dcaf60035402dddd7b095538f4b2e0834f346",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        5.0
+      ],
+      "triangulos": 39652,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 16399.872,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 2.92e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/OutputCarrier30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/OutputCarrier30E_V3A.STEP",
+      "sha256_step": "712a808932b1d1a90695de729126e81eaa0a3350d90186ab9cdc276300c70b79",
+      "sha256_stl": "60fbb7c2c54681b3b6a8756eccfed5a045fac7a94baccc6cd2618a7b78ad43ae",
+      "dimensiones_mm": [
+        50.999,
+        51.0,
+        20.5
+      ],
+      "triangulos": 33676,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 15611.017,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.85e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/OutputFlange_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/OutputFlange_V3A.STEP",
+      "sha256_step": "f86f2f7bec496adf2ce7350a4b5525c20078381e54beba6ae3b9886e70a9a946",
+      "sha256_stl": "85a4b8727490b624fa11000a61ccac7bbcdc9ebeb7b551f9e607fab30d304883",
+      "dimensiones_mm": [
+        61.999,
+        62.0,
+        9.0
+      ],
+      "triangulos": 26996,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22393.272,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.9e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/ShaftCam30_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/ShaftCam30_V3A.STEP",
+      "sha256_step": "1cf6d910c47bb59d5f35120a30b3e8ae9d3351eddc1048ff9118f343aa9b71fe",
+      "sha256_stl": "e6ed62aa2c0f069f234d2f005297849133faf736191f1b468755dba43a3ef7c5",
+      "dimensiones_mm": [
+        13.0,
+        13.0,
+        23.0
+      ],
+      "triangulos": 15144,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1242.901,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.83e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/Stator30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/Stator30E_V3A.STEP",
+      "sha256_step": "acb398b39b7d3f55d8a8e0b0bcdb8fd904c0fbd79dd18441a4ca6295312adb0e",
+      "sha256_stl": "67b7d1c92b71af9160fe7e9107f3c92b1b48bb92bbe26b948761f51f858364ac",
+      "dimensiones_mm": [
+        77.114,
+        77.114,
+        27.0
+      ],
+      "triangulos": 80210,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 29305.81,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.93e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Hombro/SinEncoder/TapaMotor_V3A.stl": {
+      "fuente": "STEP/actuadores/Hombro/SinEncoder/piezas/TapaMotor_V3A.STEP",
+      "sha256_step": "c53bade82247656fad72547887d5bbf3630e877de4616cbbac804dbac022177a",
+      "sha256_stl": "2895a4c85f8b05c080576c22580b0a8f94a75597138a8d5bae677adf81d41590",
+      "dimensiones_mm": [
+        75.5,
+        67.0,
+        47.7
+      ],
+      "triangulos": 9102,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 34202.481,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 8.5e-06,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/AnilloPines30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/AnilloPines30E_V3A.STEP",
+      "sha256_step": "06370f37b37adc526e3b89e909c8321a2fd3d8b279ae5e5281ceaf509c57fb30",
+      "sha256_stl": "87532263636acb3aaec94156d3f95c89024ed486edf6d43e8300fb42564ae38e",
+      "dimensiones_mm": [
+        44.999,
+        45.0,
+        2.7
+      ],
+      "triangulos": 13432,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 2564.539,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/BearingHousing30M_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/BearingHousing30M_V3A.STEP",
+      "sha256_step": "a15da833fc62348df377b2e69a403f3e9b39f3bcaf951544141186cd80549169",
+      "sha256_stl": "3543d415da6879b41703bfd0486ad0ce82e8d8ae282fca8d1a425a3dad75faa6",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        18.0
+      ],
+      "triangulos": 19426,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22720.652,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.04e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/BearingSpacer_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/BearingSpacer_V3A.STEP",
+      "sha256_step": "356cdd7c245e7b59265e95f530d3c4828c5b582f5ee0c2412f8d95e3f47f4e9d",
+      "sha256_stl": "a122e488582eb47792e67585977076d6d85f65fa1ce249788d801cbda2f98500",
+      "dimensiones_mm": [
+        33.0,
+        33.0,
+        3.0
+      ],
+      "triangulos": 3352,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 431.16,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/CycloidalGear30_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/CycloidalGear30_V3A.STEP",
+      "sha256_step": "844dea0d9bff7714f5e3021c3f428124af40f7ea74c6f66cca3b834efa4f6c56",
+      "sha256_stl": "6580f836f864ece09a1084510ffa70ea255c053e2f014cec63392257553ee585",
+      "dimensiones_mm": [
+        52.722,
+        52.889,
+        8.0
+      ],
+      "triangulos": 625292,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 10575.805,
+      "tolerancia_lineal_relativa": true,
+      "error_volumen_relativo": 8.59e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/MotorAdapter_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/MotorAdapter_V3A.STEP",
+      "sha256_step": "b45158d330dbeb86204233be8b1eed4592bad1f603bd0a736389c040f4634ba4",
+      "sha256_stl": "fc4f246b4d2b332a2acda1bfdb8dcaf60035402dddd7b095538f4b2e0834f346",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        5.0
+      ],
+      "triangulos": 39652,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 16399.872,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 2.92e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/OutputCarrier30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/OutputCarrier30E_V3A.STEP",
+      "sha256_step": "1b5c1a1f28f5d9ca95fe58c851b062838cb84f53ae1849729a5bcf42e66e4b8d",
+      "sha256_stl": "60fbb7c2c54681b3b6a8756eccfed5a045fac7a94baccc6cd2618a7b78ad43ae",
+      "dimensiones_mm": [
+        50.999,
+        51.0,
+        20.5
+      ],
+      "triangulos": 33676,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 15611.017,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.85e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/OutputFlange30M_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/OutputFlange30M_V3A.STEP",
+      "sha256_step": "da602353138a49231de49ea8347b7e8b326a0b3754a1883ebdd25baac9e42d76",
+      "sha256_stl": "4d8d07a18bf71dc9add31044d86666b2568ee85ffd715a5764a8139c795d9433",
+      "dimensiones_mm": [
+        61.999,
+        62.0,
+        9.0
+      ],
+      "triangulos": 28672,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22378.177,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.9e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/PortaImanMotor_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/PortaImanMotor_V3A.STEP",
+      "sha256_step": "65081e8ca70725a3b6566ec8e522c8522c948901002cc03cb766b068b95e5696",
+      "sha256_stl": "f33b1061b1e2c56bfad7f1fac6dac1e625404b9d4a49a99fbc3316339780b1a4",
+      "dimensiones_mm": [
+        12.0,
+        12.0,
+        18.5
+      ],
+      "triangulos": 5024,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1657.053,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/ShaftCam30_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/ShaftCam30_V3A.STEP",
+      "sha256_step": "3aa5b07fcf27431ee6e8cc0854dcce9fce54a034eceededb4f27ae521029aa9c",
+      "sha256_stl": "e6ed62aa2c0f069f234d2f005297849133faf736191f1b468755dba43a3ef7c5",
+      "dimensiones_mm": [
+        13.0,
+        13.0,
+        23.0
+      ],
+      "triangulos": 15144,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1242.901,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.83e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/Stator30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/Stator30E_V3A.STEP",
+      "sha256_step": "acb398b39b7d3f55d8a8e0b0bcdb8fd904c0fbd79dd18441a4ca6295312adb0e",
+      "sha256_stl": "67b7d1c92b71af9160fe7e9107f3c92b1b48bb92bbe26b948761f51f858364ac",
+      "dimensiones_mm": [
+        77.114,
+        77.114,
+        27.0
+      ],
+      "triangulos": 80210,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 29305.81,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.93e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/TapaMotorEncoder_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/TapaMotorEncoder_V3A.STEP",
+      "sha256_step": "838de8214b079f122a85a6d3191a5c9cf8269190fec21db1573ad7a738d20977",
+      "sha256_stl": "7cb0d6c9750b24537a5369a1c7a5ecddcdd84f7e1a20e5ceab1c0859f9704082",
+      "dimensiones_mm": [
+        75.5,
+        67.0,
+        68.85
+      ],
+      "triangulos": 16586,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 51978.904,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 5.8e-06,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/GalgaIman_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/GalgaIman_V3A.STEP",
+      "sha256_step": "a56da931feab18309d35b6f3768d18d89f7329b265f2dc4bbb478e96a85d624c",
+      "sha256_stl": "11b8c73fcef408a9122ef5cd515e8c48005ceda33fa1353ff5322264370d994f",
+      "dimensiones_mm": [
+        35.999,
+        36.0,
+        23.0
+      ],
+      "triangulos": 5024,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 19809.564,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/ConEncoder/CentradorChip_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/ConEncoder/piezas/CentradorChip_V3A.STEP",
+      "sha256_step": "bd88c13d1abbe9e365fe5796b73938850cca9c80c84d0e11e5665eb0009e8262",
+      "sha256_stl": "de260db5a13d4e58fbbe8c0371e1b657f7397d7a620324f9f4a29615aa69abf6",
+      "dimensiones_mm": [
+        30.0,
+        30.0,
+        26.45
+      ],
+      "triangulos": 5060,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 11951.692,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.69e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/AnilloPines30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/AnilloPines30E_V3A.STEP",
+      "sha256_step": "06370f37b37adc526e3b89e909c8321a2fd3d8b279ae5e5281ceaf509c57fb30",
+      "sha256_stl": "87532263636acb3aaec94156d3f95c89024ed486edf6d43e8300fb42564ae38e",
+      "dimensiones_mm": [
+        44.999,
+        45.0,
+        2.7
+      ],
+      "triangulos": 13432,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 2564.539,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/BearingHousing_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/BearingHousing_V3A.STEP",
+      "sha256_step": "c0f33ce099ba09fd0bb2e93bc902706774bab8583fc3cbff2f599d4e203abf5e",
+      "sha256_stl": "1ba14319a64b79581da5f8cbd636be148c7d8ec6becf229a971cc13c9627d399",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        18.0
+      ],
+      "triangulos": 19392,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22765.825,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.34e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/BearingSpacer_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/BearingSpacer_V3A.STEP",
+      "sha256_step": "356cdd7c245e7b59265e95f530d3c4828c5b582f5ee0c2412f8d95e3f47f4e9d",
+      "sha256_stl": "a122e488582eb47792e67585977076d6d85f65fa1ce249788d801cbda2f98500",
+      "dimensiones_mm": [
+        33.0,
+        33.0,
+        3.0
+      ],
+      "triangulos": 3352,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 431.16,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.75e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/CycloidalGear30_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/CycloidalGear30_V3A.STEP",
+      "sha256_step": "ece5f8307c66c443fc4a603712f949e64d16c9a20af2dc127eecff0cb4730ac1",
+      "sha256_stl": "6580f836f864ece09a1084510ffa70ea255c053e2f014cec63392257553ee585",
+      "dimensiones_mm": [
+        52.722,
+        52.889,
+        8.0
+      ],
+      "triangulos": 625292,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 10575.805,
+      "tolerancia_lineal_relativa": true,
+      "error_volumen_relativo": 8.59e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/MotorAdapter_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/MotorAdapter_V3A.STEP",
+      "sha256_step": "b45158d330dbeb86204233be8b1eed4592bad1f603bd0a736389c040f4634ba4",
+      "sha256_stl": "fc4f246b4d2b332a2acda1bfdb8dcaf60035402dddd7b095538f4b2e0834f346",
+      "dimensiones_mm": [
+        82.12,
+        82.12,
+        5.0
+      ],
+      "triangulos": 39652,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 16399.872,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 2.92e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/OutputCarrier30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/OutputCarrier30E_V3A.STEP",
+      "sha256_step": "1b5c1a1f28f5d9ca95fe58c851b062838cb84f53ae1849729a5bcf42e66e4b8d",
+      "sha256_stl": "60fbb7c2c54681b3b6a8756eccfed5a045fac7a94baccc6cd2618a7b78ad43ae",
+      "dimensiones_mm": [
+        50.999,
+        51.0,
+        20.5
+      ],
+      "triangulos": 33676,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 15611.017,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.85e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/OutputFlange_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/OutputFlange_V3A.STEP",
+      "sha256_step": "3d691e2f3d7fadf7171351d65d2ea0e66b891da9ce8abba03703ee3974902fe7",
+      "sha256_stl": "85a4b8727490b624fa11000a61ccac7bbcdc9ebeb7b551f9e607fab30d304883",
+      "dimensiones_mm": [
+        61.999,
+        62.0,
+        9.0
+      ],
+      "triangulos": 26996,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 22393.272,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 3.9e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/ShaftCam30_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/ShaftCam30_V3A.STEP",
+      "sha256_step": "3aa5b07fcf27431ee6e8cc0854dcce9fce54a034eceededb4f27ae521029aa9c",
+      "sha256_stl": "e6ed62aa2c0f069f234d2f005297849133faf736191f1b468755dba43a3ef7c5",
+      "dimensiones_mm": [
+        13.0,
+        13.0,
+        23.0
+      ],
+      "triangulos": 15144,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 1242.901,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.83e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/Stator30E_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/Stator30E_V3A.STEP",
+      "sha256_step": "9d60f868de69d035f057cf25cd1668f1995d412d247a43d344c285da45638e2b",
+      "sha256_stl": "67b7d1c92b71af9160fe7e9107f3c92b1b48bb92bbe26b948761f51f858364ac",
+      "dimensiones_mm": [
+        77.114,
+        77.114,
+        27.0
+      ],
+      "triangulos": 80210,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 29305.81,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 4.93e-05,
+      "entra_en_220x220x250": true
+    },
+    "actuadores/Codo/SinEncoder/TapaMotor_V3A.stl": {
+      "fuente": "STEP/actuadores/Codo/SinEncoder/piezas/TapaMotor_V3A.STEP",
+      "sha256_step": "b71b48612e2ddadbc33869bb3fb97a653cdf87de679dc20960f889953051b869",
+      "sha256_stl": "2895a4c85f8b05c080576c22580b0a8f94a75597138a8d5bae677adf81d41590",
+      "dimensiones_mm": [
+        75.5,
+        67.0,
+        47.7
+      ],
+      "triangulos": 9102,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 34202.481,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 8.5e-06,
+      "entra_en_220x220x250": true
+    },
+    "probetas/ProbetaAsientos42_V3A.stl": {
+      "fuente": "STEP/piezas/ProbetaAsientos42_V3A.STEP",
+      "sha256_step": "c34778ef3e99699a3d429ee89b4548cdbd1f789239ac3088187d51283da41900",
+      "sha256_stl": "0b3ee74fe9551151ddb06bec742139c04dcaf4736555a0ac7bab9fc870101d04",
+      "dimensiones_mm": [
+        100.249,
+        116.0,
+        7.0
+      ],
+      "triangulos": 107522,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 23552.934,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 8.2e-06,
+      "entra_en_220x220x250": true
+    },
+    "probetas/ProbetaAjustes_V3A.stl": {
+      "fuente": "STEP/piezas/ProbetaAjustes_V3A.STEP",
+      "sha256_step": "d11c8f857c6f3126d50a2e87f86556eba441d62ccffc2a0fb4e42c550c931d6a",
+      "sha256_stl": "e4f00fd638086e1b6dea5e7326444f349faee2cb2af8ab59152a0d5d558f330b",
+      "dimensiones_mm": [
+        158.0,
+        140.0,
+        7.0
+      ],
+      "triangulos": 1070892,
+      "triangulos_degenerados_eliminados": 0,
+      "malla_cerrada": true,
+      "normales_coherentes": true,
+      "cuerpos": 1,
+      "volumen_step_mm3": 60663.893,
+      "tolerancia_lineal_relativa": false,
+      "error_volumen_relativo": 1e-05,
+      "entra_en_220x220x250": true
+    }
+  },
+  "resumen_fdm": [
+    {
+      "pieza": "AnilloPines30E_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "BearingHousing30M_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "BearingHousing_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "BearingSpacer_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "CentradorChip_V3A",
+      "codigo_salida": 1
+    },
+    {
+      "pieza": "CycloidalGear30_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "GalgaIman_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "MotorAdapter_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "OutputCarrier30E_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "OutputFlange30M_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "OutputFlange_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "PortaImanMotor_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "ProbetaAjustes_V3A",
+      "codigo_salida": 1
+    },
+    {
+      "pieza": "ProbetaAsientos42_V3A",
+      "codigo_salida": 0
+    },
+    {
+      "pieza": "ShaftCam30_V3A",
+      "codigo_salida": 1
+    },
+    {
+      "pieza": "Stator30E_V3A",
+      "codigo_salida": 1
+    },
+    {
+      "pieza": "TapaMotorEncoder_V3A",
+      "codigo_salida": 1
+    },
+    {
+      "pieza": "TapaMotor_V3A",
+      "codigo_salida": 1
+    }
+  ]
+}

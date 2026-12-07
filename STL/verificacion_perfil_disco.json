@@ -1,0 +1,8 @@
+{
+  "pieza": "CycloidalGear30_V3A",
+  "metodo": "Distancia de Hausdorff 2D entre el contorno exterior del STEP discretizado con GCPnts_QuasiUniformDeflection y la sección del STL a z=4 mm",
+  "deflexion_muestreo_step_mm": 0.001,
+  "distancia_hausdorff_mm": 0.007063635929441488,
+  "error_volumen_relativo": 8.59e-05,
+  "limitacion": "Comparación numérica de contornos muestreados; no mide ajuste físico ni resistencia."
+}

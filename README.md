@@ -9,6 +9,7 @@ convierten esos STEP en piezas `.SLDPRT` y ensamblajes `.SLDASM` nativos.
 ```
 README.md · requirements.txt
 docs/                     guías de diseño, armado y ensayos
+STL/                      piezas para imprimir de los actuadores 30:1, con y sin encoder
 STEP/
 ├─ actuadores/            actuadores 30:1 vigentes: Hombro/ y Codo/, cada uno ConEncoder/ y SinEncoder/
 ├─ brazo/                 brazo V3A completo (actuadores 19:1 y pinza)
@@ -30,6 +31,12 @@ Cada carpeta de ensamblaje (`actuadores/<Articulación>/<Variante>/`, `brazo/`, 
 ```
 
 No muevas la macro fuera de su carpeta: busca `piezas\` y `ensamblaje_sw\` al lado de ella.
+
+Los archivos para impresión están en [STL/](STL/README.md), separados por hombro/codo
+y con/sin encoder, con cantidades por actuador, probetas de ajuste y verificaciones
+de malla. Se exportan con `STEP/scripts/exportar_stl_actuadores.py` a partir de los
+STEP vigentes; la guía incluye los comandos y las consideraciones para una Ender-3
+de 220 × 220 × 250 mm.
 
 ## Generar SLDPRT y SLDASM en SolidWorks
 

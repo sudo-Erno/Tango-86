@@ -1,0 +1,3061 @@
+{
+  "comando": [
+    "cad",
+    "stl",
+    "dfm",
+    "/home/erno/humanoid/STL/actuadores/Hombro/ConEncoder/Stator30E_V3A.stl",
+    "--technology",
+    "fdm",
+    "--material",
+    "pla",
+    "--build-volume",
+    "220x220x250",
+    "--nozzle",
+    "0.4",
+    "--layer-height",
+    "0.2",
+    "--json"
+  ],
+  "codigo_salida": 1,
+  "resultado": {
+    "ok": false,
+    "path": "/home/erno/humanoid/STL/actuadores/Hombro/ConEncoder/Stator30E_V3A.stl",
+    "findings": [
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.5 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "-0.0071, -38.557, 19.3017",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.500012935,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.5 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "36.0512, -2.5, 24.3579",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.500020305,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.5 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "2, 36.0589, 20.8445",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.50002793,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.5001 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "-38.557, 0.0116, 21.4483",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.50005722,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "33.7655, -3.2664, 17",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "-1.8443, -37.903, 17",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "-3.2664, 33.7655, 17",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "-37.9013, -1.846, 17",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "76.22 mm2 (0.4% of the surface) faces down at under 45 deg from horizontal, off the plate, 3540 triangles: printing.overhang_angle judges each",
+        "location": "-33.95, 2.24, 17",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ],
+    "summary": "FAILED STL/actuadores/Hombro/ConEncoder/Stator30E_V3A.stl: 4 error(s), 4 warning(s); printing fdm: 29304.4 mm3, 1 body(ies); overhangs under 45 deg 76.22 mm2; walls min 0.5, p05 1.5, median 3.848 mm; support ~1309.7 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them); failed: printing.wall_supported x4",
+    "measurements": {
+      "process": "printing",
+      "source": {
+        "type": "stl",
+        "measured_as": "mesh"
+      },
+      "technology": "fdm",
+      "mesh": {
+        "bbox_mm": [
+          77.11,
+          77.11,
+          27.0
+        ],
+        "surface_area_mm2": 20710.2,
+        "triangle_count": 80210,
+        "watertight": true,
+        "volume_mm3": 29304.4,
+        "euler_number": -14,
+        "body_count": 1
+      },
+      "scale": {
+        "bbox_diagonal_mm": 112.3483,
+        "units_suspect": false,
+        "note": "read as mm, it is 112.3 mm across: a plausible size"
+      },
+      "overhangs": {
+        "items": [
+          {
+            "xyz": [
+              33.7655,
+              -3.2664,
+              17.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 19.055,
+            "area_below_limit_mm2": 19.055,
+            "height_mm": 17.0,
+            "max_height_mm": 17.0,
+            "kind": "cantilever",
+            "flat": true,
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -1.8443,
+              -37.903,
+              17.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 19.055,
+            "area_below_limit_mm2": 19.055,
+            "height_mm": 17.0,
+            "max_height_mm": 17.0,
+            "kind": "cantilever",
+            "flat": true,
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -3.2664,
+              33.7655,
+              17.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 19.055,
+            "area_below_limit_mm2": 19.055,
+            "height_mm": 17.0,
+            "max_height_mm": 17.0,
+            "kind": "cantilever",
+            "flat": true,
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -37.9013,
+              -1.846,
+              17.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 19.055,
+            "area_below_limit_mm2": 19.055,
+            "height_mm": 17.0,
+            "max_height_mm": 17.0,
+            "kind": "cantilever",
+            "flat": true,
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -33.4143,
+              -4.0127,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              -33.7546,
+              3.2827,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              -3.8257,
+              -33.4681,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              -4.0701,
+              33.4036,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              3.2827,
+              -33.7546,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              3.2243,
+              33.5102,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              33.5393,
+              3.2477,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          },
+          {
+            "xyz": [
+              33.4433,
+              -3.8995,
+              3.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 0.116,
+            "area_below_limit_mm2": 0.116,
+            "height_mm": 3.0,
+            "max_height_mm": 3.0,
+            "kind": "ceiling",
+            "flat": true,
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "counted": false
+          }
+        ],
+        "count": 12,
+        "angle_limit_used_deg": 45.0,
+        "supported_area_excluded_mm2": 0.0,
+        "down_facing_area_below_limit_mm2": 76.22,
+        "down_facing_area_below_limit_pct": 0.4,
+        "face_count_below_limit": 3540,
+        "down_facing_angle_histogram_mm2": {
+          "0-10deg": 77.15,
+          "80-90deg": 4985.32
+        },
+        "largest_faces_below_limit": [
+          {
+            "location_xyz": [
+              -33.95,
+              2.24,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.99
+          },
+          {
+            "location_xyz": [
+              -33.95,
+              -2.24,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.99
+          },
+          {
+            "location_xyz": [
+              -2.24,
+              -33.95,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          },
+          {
+            "location_xyz": [
+              -2.24,
+              33.95,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          },
+          {
+            "location_xyz": [
+              33.95,
+              2.24,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          },
+          {
+            "location_xyz": [
+              33.95,
+              -2.24,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          },
+          {
+            "location_xyz": [
+              2.24,
+              33.96,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          },
+          {
+            "location_xyz": [
+              2.24,
+              -33.96,
+              17.0
+            ],
+            "surface_angle_deg": 0.0,
+            "area_mm2": 0.98
+          }
+        ],
+        "area_floor_mm2": 1.0,
+        "reach_floor_mm": 0.4,
+        "at_limit_area_mm2": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "regions of down-facing triangles under the angle limit off the plate (but a region none of whose triangles is under it by more than the mesh's chords turn from the surface there: at the limit), those within 3 down-facing triangles of each other one region; one under area_floor_mm2, or a cantilever reaching under reach_floor_mm (the nozzle given, else one bead), is listed with counted false and judged by no rule: cad's own floors, no guide states them; the down-facing area counts the regions that need support (bridges and plate-edge rounds aside), as on exact geometry"
+      },
+      "wall_thickness": {
+        "samples_valid": 1721,
+        "min_mm": 0.5,
+        "p05_mm": 1.5,
+        "p25_mm": 3.0,
+        "median_mm": 3.848,
+        "max_mm": 27.955,
+        "thinnest_samples": [
+          {
+            "location_xyz": [
+              36.14,
+              -2.5,
+              24.27
+            ],
+            "thickness_mm": 0.502
+          },
+          {
+            "location_xyz": [
+              2.5,
+              -36.14,
+              24.98
+            ],
+            "thickness_mm": 0.502
+          },
+          {
+            "location_xyz": [
+              38.56,
+              0.11,
+              22.37
+            ],
+            "thickness_mm": 0.503
+          },
+          {
+            "location_xyz": [
+              38.56,
+              0.13,
+              23.26
+            ],
+            "thickness_mm": 0.504
+          },
+          {
+            "location_xyz": [
+              -35.91,
+              -2.5,
+              19.91
+            ],
+            "thickness_mm": 0.505
+          },
+          {
+            "location_xyz": [
+              -0.2,
+              38.56,
+              26.99
+            ],
+            "thickness_mm": 0.51
+          },
+          {
+            "location_xyz": [
+              -0.22,
+              -38.56,
+              21.2
+            ],
+            "thickness_mm": 0.512
+          },
+          {
+            "location_xyz": [
+              1.99,
+              36.25,
+              21.04
+            ],
+            "thickness_mm": 0.512
+          }
+        ],
+        "items": [
+          {
+            "xyz": [
+              -0.0071,
+              -38.557,
+              19.3017
+            ],
+            "thickness_mm": 0.500012935,
+            "samples": 6,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 3.5e-05,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.2308,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              36.0512,
+              -2.5,
+              24.3579
+            ],
+            "thickness_mm": 0.500020305,
+            "samples": 460,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 2.4e-05,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.2308,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              2.0,
+              36.0589,
+              20.8445
+            ],
+            "thickness_mm": 0.50002793,
+            "samples": 13,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 1.3e-05,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.2308,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -38.557,
+              0.0116,
+              21.4483
+            ],
+            "thickness_mm": 0.50005722,
+            "samples": 14,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 2.3e-05,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.2308,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.6843,
+              -6.5054,
+              1.4999
+            ],
+            "thickness_mm": 1.5,
+            "samples": 65,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -21.1003,
+              18.2114,
+              26.4309
+            ],
+            "thickness_mm": 1.565465075,
+            "samples": 16,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 1.5e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.733,
+              -2.746,
+              13.4921
+            ],
+            "thickness_mm": 1.565466719,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 4.7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -1.3378,
+              27.8333,
+              18.7005
+            ],
+            "thickness_mm": 1.565483893,
+            "samples": 19,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -17.0015,
+              22.0848,
+              17.4655
+            ],
+            "thickness_mm": 1.565495144,
+            "samples": 21,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 3.9e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              16.1067,
+              22.7432,
+              25.0285
+            ],
+            "thickness_mm": 1.565501699,
+            "samples": 17,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.6e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              26.922,
+              -7.2054,
+              19.129
+            ],
+            "thickness_mm": 1.5655027,
+            "samples": 18,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 4.9e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              22.8321,
+              -15.9815,
+              6.3749
+            ],
+            "thickness_mm": 1.565505336,
+            "samples": 8,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.6e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              13.326,
+              -24.4772,
+              9.8159
+            ],
+            "thickness_mm": 1.56550767,
+            "samples": 11,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.4e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              19.1464,
+              -20.249,
+              10.3531
+            ],
+            "thickness_mm": 1.565514195,
+            "samples": 16,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.4e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.8232,
+              -1.6386,
+              12.64
+            ],
+            "thickness_mm": 1.565523547,
+            "samples": 22,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.5e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -6.9139,
+              26.9974,
+              3.2857
+            ],
+            "thickness_mm": 1.565536181,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.6421,
+              10.9235,
+              10.8032
+            ],
+            "thickness_mm": 1.565543049,
+            "samples": 22,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -26.0503,
+              9.8905,
+              23.6841
+            ],
+            "thickness_mm": 1.565560618,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 9.3e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.7104,
+              2.8917,
+              14.6379
+            ],
+            "thickness_mm": 1.565575833,
+            "samples": 11,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              11.2012,
+              25.5258,
+              8.9157
+            ],
+            "thickness_mm": 1.565580366,
+            "samples": 8,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              5.8304,
+              27.2404,
+              17.3699
+            ],
+            "thickness_mm": 1.565638266,
+            "samples": 14,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.7e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -25.1261,
+              -12.0719,
+              19.0543
+            ],
+            "thickness_mm": 1.565644577,
+            "samples": 17,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.5e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.728,
+              -24.2652,
+              12.5617
+            ],
+            "thickness_mm": 1.565763111,
+            "samples": 20,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 3.8e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -22.192,
+              -16.8908,
+              22.2904
+            ],
+            "thickness_mm": 1.566019945,
+            "samples": 14,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.2e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              2.5961,
+              -27.7735,
+              8.4021
+            ],
+            "thickness_mm": 1.566144088,
+            "samples": 14,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 3.5e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -7.1017,
+              -27.1465,
+              25.5433
+            ],
+            "thickness_mm": 1.613099152,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.5e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.5324,
+              5.5884,
+              15.7572
+            ],
+            "thickness_mm": 1.629494651,
+            "samples": 16,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              23.114,
+              16.0069,
+              12.261
+            ],
+            "thickness_mm": 1.638837696,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 3.4e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -18.011,
+              21.2794,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -11.6012,
+              -24.763,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -23.594,
+              15.7023,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -29.147,
+              6.647,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              17.1569,
+              20.4761,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              28.5907,
+              2.3774,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.9232,
+              -2.8885,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.4241,
+              -10.7931,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              14.5171,
+              -22.2865,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.7741,
+              -23.1405,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.0592,
+              -10.0709,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -9.0652,
+              28.0602,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -3.0016,
+              27.6524,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              9.6502,
+              27.4137,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.0236,
+              8.4716,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              19.3986,
+              -17.7423,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -1.0686,
+              -28.8159,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -19.5921,
+              -20.7115,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.9705,
+              -0.2809,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -25.992,
+              10.6145,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.1305,
+              23.8424,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              1.7307,
+              26.1921,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -22.6574,
+              -15.8703,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -26.2636,
+              -5.746,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              21.1223,
+              16.8812,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              0.0778,
+              -32.0577,
+              8.3896
+            ],
+            "thickness_mm": 2.060400082,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.4e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              32.1459,
+              0.8387,
+              15.4631
+            ],
+            "thickness_mm": 2.323605883,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000131,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -22.9864,
+              0.7805,
+              2.1967
+            ],
+            "thickness_mm": 2.951878666,
+            "samples": 24,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0004,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -5.6092,
+              22.5316,
+              2.9999
+            ],
+            "thickness_mm": 3.0,
+            "samples": 50,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              1.0098,
+              7.11,
+              2.9999
+            ],
+            "thickness_mm": 3.0,
+            "samples": 31,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -1.0824,
+              32.2062,
+              9.5458
+            ],
+            "thickness_mm": 3.092419795,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.5e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -32.7138,
+              -2.1961,
+              11.4987
+            ],
+            "thickness_mm": 3.766035867,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00011,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -0.1138,
+              27.2994,
+              4.817
+            ],
+            "thickness_mm": 4.760614913,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00046,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.2986,
+              -0.256,
+              9.3368
+            ],
+            "thickness_mm": 4.768577803,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000222,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              9.2723,
+              7.6168,
+              2.5882
+            ],
+            "thickness_mm": 4.949764188,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000237,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -3.5497,
+              6.0912,
+              2.6109
+            ],
+            "thickness_mm": 4.94982051,
+            "samples": 11,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000217,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -4.5275,
+              -11.1127,
+              1.8712
+            ],
+            "thickness_mm": 4.949870807,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.9e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -1.689,
+              -27.2477,
+              16.7899
+            ],
+            "thickness_mm": 5.347351837,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000129,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              5.763,
+              11.6523,
+              1.7702
+            ],
+            "thickness_mm": 5.949826642,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000189,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.9865,
+              -0.5832,
+              2.7921
+            ],
+            "thickness_mm": 5.949892695,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000125,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              9.6435,
+              -8.7175,
+              2.2495
+            ],
+            "thickness_mm": 5.949979172,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000159,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.9011,
+              -24.0593,
+              26.4908
+            ],
+            "thickness_mm": 6.349378915,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000702,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              8.5197,
+              -25.9366,
+              21.4257
+            ],
+            "thickness_mm": 6.349483955,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000665,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -6.4825,
+              26.519,
+              20.9859
+            ],
+            "thickness_mm": 6.349575871,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000541,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -7.169,
+              -26.3419,
+              17.6595
+            ],
+            "thickness_mm": 6.349615443,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00052,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              18.0764,
+              -20.4581,
+              10.0283
+            ],
+            "thickness_mm": 6.349620484,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000564,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -23.2151,
+              14.3644,
+              21.2779
+            ],
+            "thickness_mm": 6.349624632,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000498,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -20.0488,
+              18.5293,
+              19.758
+            ],
+            "thickness_mm": 6.349626337,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00053,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -11.7472,
+              24.6433,
+              5.3596
+            ],
+            "thickness_mm": 6.349639431,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000514,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              15.0226,
+              22.795,
+              16.1726
+            ],
+            "thickness_mm": 6.349656545,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000516,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -24.0741,
+              -12.8728,
+              26.0658
+            ],
+            "thickness_mm": 6.349706737,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000336,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.45,
+              9.8781,
+              4.4599
+            ],
+            "thickness_mm": 6.349734272,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00035,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -15.6141,
+              22.3941,
+              25.2126
+            ],
+            "thickness_mm": 6.349748062,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000374,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              14.1311,
+              -23.3579,
+              5.5804
+            ],
+            "thickness_mm": 6.349760428,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000365,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              21.8,
+              -16.4332,
+              19.4814
+            ],
+            "thickness_mm": 6.349776008,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000402,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -17.6268,
+              -20.8461,
+              22.5903
+            ],
+            "thickness_mm": 6.349776569,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000355,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              10.561,
+              25.174,
+              7.0438
+            ],
+            "thickness_mm": 6.349836416,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000181,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -26.358,
+              -7.1084,
+              9.5504
+            ],
+            "thickness_mm": 6.34983649,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000296,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.0088,
+              3.9734,
+              4.821
+            ],
+            "thickness_mm": 6.349839254,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000465,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              4.8175,
+              26.8715,
+              7.3175
+            ],
+            "thickness_mm": 6.349881086,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000212,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -20.9662,
+              -17.4842,
+              11.6241
+            ],
+            "thickness_mm": 6.349894141,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000216,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              22.6385,
+              15.2569,
+              11.2807
+            ],
+            "thickness_mm": 6.349910176,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000179,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              3.8859,
+              -27.0218,
+              15.2976
+            ],
+            "thickness_mm": 6.349932392,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000321,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              19.3629,
+              19.2445,
+              22.7132
+            ],
+            "thickness_mm": 6.349959257,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000185,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              24.7922,
+              -11.4292,
+              10.3922
+            ],
+            "thickness_mm": 6.349985713,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000149,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -25.9077,
+              8.6057,
+              11.8409
+            ],
+            "thickness_mm": 6.35004463,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000141,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              26.3731,
+              -7.052,
+              13.3492
+            ],
+            "thickness_mm": 6.350075347,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000327,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.1367,
+              2.9779,
+              20.9195
+            ],
+            "thickness_mm": 6.447629661,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000291,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              34.4309,
+              1.8018,
+              26.9999
+            ],
+            "thickness_mm": 10.0,
+            "samples": 87,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              1.636,
+              38.3063,
+              17.0001
+            ],
+            "thickness_mm": 10.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          }
+        ],
+        "cover": false,
+        "method": "2000 rays into the material from points drawn at random over the surface; no ray from every triangle (the mesh has more than 5000 triangles), per body: each ray's length to a face turned toward it (within 45 deg); none within a knife edge's thin depth that starts or lands on its flanks"
+      },
+      "gaps": {
+        "items": [],
+        "count": 0,
+        "reported_below_mm": 3.0,
+        "min_mm": null,
+        "overlap": null,
+        "defect_below_mm": 0.05,
+        "method": "a ray out of the material from every triangle to a wall of the same body that looks back (within 45 deg), not a face beside its own, one item a slot: the faces its rays join, its narrowest refined to the least about it; a gap whose rays cross a round hole is a hole (holes), no gap; under 0.05 mm, faces lying on faces: the mesh's defect (overlap), no gap"
+      },
+      "clearances": {
+        "items": [],
+        "count": 0,
+        "body_count": 1,
+        "reported_below_mm": 5.0,
+        "min_mm": null,
+        "budget": {
+          "distances_per_pair": 3000000,
+          "exact_below_mm": 1.5
+        },
+        "method": "each body's corners and points across its triangles; a point's nearest of the other body's points bounds its distance to that body, and the points that could hold the least are measured against the triangles near them exactly (where the bodies may come within exact_below_mm; distances_per_pair at most each way: past it exact is false and uncertainty_mm says how much less the distance may be); bodies that pass through each other, or one inside another, are overlap"
+      },
+      "build_volume": {
+        "largest_volume_mm": null,
+        "largest_fill_ratio": null,
+        "fits_largest": null,
+        "volume_mm": [
+          220.0,
+          220.0,
+          250.0
+        ],
+        "volume_origin": "given",
+        "bbox_mm": [
+          77.114,
+          77.114,
+          27.0
+        ],
+        "tight_box_mm": [
+          67.2994,
+          67.2994,
+          27.0
+        ],
+        "fill_ratio": 0.30308978,
+        "fits": true,
+        "as_placed_fill_ratio": 0.3505,
+        "upright": "a side of its hull",
+        "turn_deg": 44.9994,
+        "volume_upright": "z",
+        "max_dimension_mm": 67.299413299,
+        "location": "build_volume",
+        "xyz": [
+          0.0,
+          0.0,
+          13.5
+        ]
+      },
+      "bed": {
+        "items": [
+          {
+            "xyz": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "area_mm2": 2789.319,
+            "length_mm": 67.0169
+          }
+        ],
+        "count": 1,
+        "contact_area_mm2": 2789.319,
+        "footprint_mm": [
+          77.114,
+          77.114
+        ],
+        "footprint_area_mm2": 5946.57,
+        "contact_ratio": 0.4691,
+        "contact_length_mm": 67.0169,
+        "holes_on_plate": null
+      },
+      "knife_edges": {
+        "items": [],
+        "count": 0,
+        "knife_below_deg": 45.0,
+        "min_wall_mm": 0.8,
+        "fold_below_deg": 2.0,
+        "length_mm": 0.0,
+        "at_limit_count": 0,
+        "at_limit_length_mm": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "convex creases between triangles of material under 60 deg, chained by shared corners, a chain a knife where its angle (its creases' median by length) is under knife_below_deg, however short; a crease under fold_below_deg is a fold of the tessellation, no knife"
+      },
+      "stair_stepping": {
+        "items": [],
+        "count": 0,
+        "layer_height_mm": 0.2,
+        "shallow_below_deg": 20.0,
+        "area_by_angle_mm2": {
+          "0.5-5deg": 0.0,
+          "5-10deg": 0.0,
+          "10-15deg": 0.0,
+          "15-20deg": 0.0
+        },
+        "area_mm2": 0.0
+      },
+      "support_volume": {
+        "angle_limit_used_deg": 45.0,
+        "estimated_support_volume_mm3": 1309.7,
+        "part_volume_mm3": 29304.4,
+        "support_to_part_ratio_pct": 4.5,
+        "support_contact_mm2": 77.97,
+        "pitch_mm": 0.257,
+        "method": "column fill under every down-facing surface under the angle limit, down to the part or the plate, from a raster of the mesh along Z"
+      },
+      "bridges": {
+        "items": [
+          {
+            "xyz": [
+              33.7655,
+              -3.2664,
+              17.0
+            ],
+            "kind": "cantilever",
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "area_mm2": 19.055,
+            "height_mm": 17.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -1.8443,
+              -37.903,
+              17.0
+            ],
+            "kind": "cantilever",
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "area_mm2": 19.055,
+            "height_mm": 17.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -3.2664,
+              33.7655,
+              17.0
+            ],
+            "kind": "cantilever",
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "area_mm2": 19.055,
+            "height_mm": 17.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -37.9013,
+              -1.846,
+              17.0
+            ],
+            "kind": "cantilever",
+            "length_mm": 5.801425187,
+            "reach_mm": 5.8014,
+            "supporting_edges": 129,
+            "area_mm2": 19.055,
+            "height_mm": 17.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -33.4143,
+              -4.0127,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -33.7546,
+              3.2827,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -3.8257,
+              -33.4681,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -4.0701,
+              33.4036,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              3.2827,
+              -33.7546,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              3.2243,
+              33.5102,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              33.5393,
+              3.2477,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              33.4433,
+              -3.8995,
+              3.0
+            ],
+            "kind": "ceiling",
+            "length_mm": null,
+            "reach_mm": null,
+            "supporting_edges": 3,
+            "area_mm2": 0.116,
+            "height_mm": 3.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "count": 12,
+        "flat_within_deg": 5.0,
+        "bridge_count": 0,
+        "longest_bridge_mm": null,
+        "method": "regions of down-facing triangles under the angle limit; carried where the triangle across their edge descends (a wall below); span from the region's points to those edges"
+      },
+      "holes": {
+        "items": [],
+        "count": 0,
+        "read_below_mm": 3.0,
+        "method": "the gaps whose rays cross a round hole: all as long (within 5 %), from all round one axis (no arc of 110 deg without one) and meeting on it; the diameter the rays', with the sag of the hole's chords given back. Holes over read_below_mm across are not read as holes: their crowns are overhangs and bridges"
+      },
+      "trapped_volumes": {
+        "items": [],
+        "count": 0,
+        "sealed_count": 0,
+        "trapped_volume_mm3": 0.0,
+        "pitch_mm": 0.4748,
+        "ball_radius_mm": 5.4,
+        "method": "sealed voids exactly, from their own shells; from a voxel field, air wider than its way out (a ball fits in it that cannot leave), whatever its shape; each opening's throat measured on the surface (exact: true), or read off the voxels to two voxels"
+      },
+      "sections": {
+        "items": [
+          {
+            "xyz": [
+              -31.6724,
+              -1.7598,
+              19.7043
+            ],
+            "thickness_mm": 5.222827678,
+            "at_least": false,
+            "pitch_mm": 0.4748
+          }
+        ],
+        "count": 1,
+        "max_thickness_mm": 5.222827678,
+        "measured_up_to_mm": 12.0,
+        "method": "the largest ball the material holds, from the voxel field (to a voxel)",
+        "max_cross_section_mm2": 2788.66,
+        "max_cross_section_z_mm": 0.2374,
+        "largest_section_change_mm2": 886.65
+      },
+      "not_measured": {
+        "pins": "a mesh holds no axis or face to read them by",
+        "details": "a mesh holds no axis or face to read them by"
+      },
+      "partial": false,
+      "rules": {
+        "title": "cad general rules",
+        "version": "2026-11-10",
+        "note": "general practice: per technology the first published design guide's figure (Hubs, then Protolabs, then Xometry); the build volume the printer's given, else a typical machine (Hubs's: a desktop FDM or SLA printer), assumed; no printer's or shop's own limits",
+        "context": {
+          "technology": "fdm",
+          "nozzle": 0.4,
+          "nozzle_given": true,
+          "material": "pla",
+          "beyond_largest": false,
+          "largest": null,
+          "material_class": "plastic",
+          "angle_limit": 45.0,
+          "angle_given": false,
+          "layer_height": 0.2,
+          "machine_given": true,
+          "machine": "220 x 220 x 250",
+          "machine_said": "the 220 x 220 x 250 mm machine given"
+        },
+        "evaluated": 13,
+        "none_found": [
+          "printing.wall_unsupported",
+          "printing.hole_diameter",
+          "printing.bridge_length",
+          "printing.horizontal_hole",
+          "printing.clearance",
+          "printing.gap",
+          "printing.knife_edge"
+        ],
+        "partial": [],
+        "failed": [
+          "printing.wall_supported",
+          "printing.overhang_angle"
+        ],
+        "failing": {
+          "error": {
+            "printing.wall_supported": 4
+          },
+          "warning": {
+            "printing.overhang_angle": 4
+          }
+        },
+        "not_measured": {
+          "pins": [
+            "printing.pin_diameter"
+          ],
+          "details": [
+            "printing.emboss_height"
+          ]
+        },
+        "absent": {},
+        "outcomes": [
+          {
+            "rule": "printing.wall_supported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "failed",
+            "evaluated": 4,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.500012935,
+                "location": "-0.0071, -38.557, 19.3017",
+                "xyz": [
+                  -0.0071,
+                  -38.557,
+                  19.3017
+                ],
+                "item": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.500020305,
+                "location": "36.0512, -2.5, 24.3579",
+                "xyz": [
+                  36.0512,
+                  -2.5,
+                  24.3579
+                ],
+                "item": 1
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.50002793,
+                "location": "2, 36.0589, 20.8445",
+                "xyz": [
+                  2.0,
+                  36.0589,
+                  20.8445
+                ],
+                "item": 2
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.50005722,
+                "location": "-38.557, 0.0116, 21.4483",
+                "xyz": [
+                  -38.557,
+                  0.0116,
+                  21.4483
+                ],
+                "item": 3
+              }
+            ],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "failed",
+                "failed": 4
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.wall_unsupported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.wall",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 64,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.skin_layer",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.2,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 30,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.skin_layers",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.4,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 30,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.pin_diameter",
+            "family": "pins",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm-tips",
+            "status": "not_evaluated",
+            "reason": "pins was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.pin_aspect",
+            "family": "pins",
+            "field": "aspect_ratio",
+            "op": "max",
+            "unit": "ratio",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.overhang_angle",
+            "family": "overhangs",
+            "field": "angle_deg",
+            "op": "min",
+            "limit": 45.0,
+            "unit": "deg",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "failed",
+            "evaluated": 4,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "value": 0.0,
+                "location": "33.7655, -3.2664, 17",
+                "xyz": [
+                  33.7655,
+                  -3.2664,
+                  17.0
+                ],
+                "item": 0
+              },
+              {
+                "value": 0.0,
+                "location": "-1.8443, -37.903, 17",
+                "xyz": [
+                  -1.8443,
+                  -37.903,
+                  17.0
+                ],
+                "item": 1
+              },
+              {
+                "value": 0.0,
+                "location": "-3.2664, 33.7655, 17",
+                "xyz": [
+                  -3.2664,
+                  33.7655,
+                  17.0
+                ],
+                "item": 2
+              },
+              {
+                "value": 0.0,
+                "location": "-37.9013, -1.846, 17",
+                "xyz": [
+                  -37.9013,
+                  -1.846,
+                  17.0
+                ],
+                "item": 3
+              }
+            ]
+          },
+          {
+            "rule": "printing.bridge_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "limit": 5.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.cantilever_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "limit": 10.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.clearance",
+            "family": "clearances",
+            "field": "distance_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.gap",
+            "family": "gaps",
+            "field": "gap_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.escape_holes",
+            "family": "trapped_volumes",
+            "field": "escape_holes",
+            "op": "min",
+            "unit": "count",
+            "severity": "error",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.escape_hole_diameter",
+            "family": "trapped_volumes",
+            "field": "min_escape_hole_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.hollow_wall",
+            "family": "trapped_volumes",
+            "field": "min_wall_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.build_volume",
+            "family": "build_volume",
+            "field": "fill_ratio",
+            "op": "max",
+            "limit": 1.0,
+            "unit": "ratio",
+            "severity": "error",
+            "source": "hubs-geometry",
+            "status": "passed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.emboss_height",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "not_evaluated",
+            "reason": "details was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.engrave_depth",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.engrave_width",
+            "family": "details",
+            "field": "width_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.warp_length",
+            "family": "build_volume",
+            "field": "max_dimension_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-7mistakes",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.knife_edge",
+            "family": "knife_edges",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.section_thickness",
+            "family": "sections",
+            "field": "thickness_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          }
+        ],
+        "sources": [
+          {
+            "id": "cad",
+            "publisher": "cad",
+            "title": "its own figure: no published guide states one",
+            "url": "https://github.com/earthtojake/text-to-cad",
+            "accessed": ""
+          },
+          {
+            "id": "hubs-fdm",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for FDM 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-geometry",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "3D printing geometry restrictions",
+            "url": "https://www.hubs.com/knowledge-base/3d-printing-geometry-restrictions/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-metal",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "Metal 3D printing design guide",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-metal-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-mjf",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for MJF 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-to-design-parts-for-mjf/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sla",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLA 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sla-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLS 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sls-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-thin-walls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "DFM tips for 3D printed parts with thin walls",
+            "url": "https://www.hubs.com/knowledge-base/dfm-tips-for-3d-printed-parts-with-thin-walls/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-7mistakes",
+            "publisher": "Protolabs",
+            "title": "7 mistakes to avoid when designing 3D-printed parts",
+            "url": "https://www.protolabs.com/resources/design-tips/7-mistakes-to-avoid-when-designing-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-metal",
+            "publisher": "Protolabs",
+            "title": "Getting started with metal additive manufacturing",
+            "url": "https://www.protolabs.com/resources/design-tips/how-to-design-and-manufacture-metal-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-toolkit",
+            "publisher": "Protolabs",
+            "title": "Design for 3D printing toolkit",
+            "url": "https://www.protolabs.com/resources/design-for-3d-printing-toolkit/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-3dp",
+            "publisher": "Xometry",
+            "title": "3D printing service: general guidelines",
+            "url": "https://www.xometry.com/capabilities/3d-printing-service/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm",
+            "publisher": "Xometry",
+            "title": "FDM 3D printing mini guide",
+            "url": "https://www.xometry.com/resources/3d-printing/mini-guide-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm-tips",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "FDM 3D printing design tips: best practices and techniques for stronger prints",
+            "url": "https://xometry.pro/en/articles/fdm-design-tips/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-sla",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "Quick design reference for SLA",
+            "url": "https://xometry.pro/en/3d-printing-design-guide/quick-guide/stereolithography/",
+            "accessed": "2026-11-10"
+          }
+        ]
+      }
+    },
+    "status": "failed",
+    "reason": null
+  }
+}

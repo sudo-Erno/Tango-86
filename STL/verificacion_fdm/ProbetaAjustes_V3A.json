@@ -1,0 +1,5116 @@
+{
+  "comando": [
+    "cad",
+    "stl",
+    "dfm",
+    "/home/erno/humanoid/STL/probetas/ProbetaAjustes_V3A.stl",
+    "--technology",
+    "fdm",
+    "--material",
+    "pla",
+    "--build-volume",
+    "220x220x250",
+    "--nozzle",
+    "0.4",
+    "--layer-height",
+    "0.2",
+    "--json"
+  ],
+  "codigo_salida": 1,
+  "resultado": {
+    "ok": false,
+    "path": "/home/erno/humanoid/STL/probetas/ProbetaAjustes_V3A.stl",
+    "findings": [
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.7246 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "21.2011, 13.3608, 1.4938",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.724609375,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.7504 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "29.7041, 64.1093, 1.8442",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.750410564,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "error",
+        "code": "printing.wall_supported",
+        "message": "supported wall thickness 0.7804 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given)",
+        "location": "-20.6163, 14.8302, 1.8606",
+        "hint": "thicken it to at least 0.8 mm",
+        "items": [],
+        "rule": "printing.wall_supported",
+        "value": 0.78044828,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2311 mm is under the 0.762 mm recommended minimum",
+        "location": "53.5126, 40.668, 1.8876",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.231107597,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2361 mm is under the 0.762 mm recommended minimum",
+        "location": "14.8433, 65.4015, 1.4001",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.23608503,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2362 mm is under the 0.762 mm recommended minimum",
+        "location": "1.8419, 65.4008, 1.6125",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.236155809,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.241 mm is under the 0.762 mm recommended minimum",
+        "location": "40.9426, 65.1875, 1.9251",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.241024803,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2651 mm is under the 0.762 mm recommended minimum",
+        "location": "18.7524, -26.3877, 1.8627",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.265076107,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2651 mm is under the 0.762 mm recommended minimum",
+        "location": "-13.5201, 67.6122, 1.9106",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.265078165,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2651 mm is under the 0.762 mm recommended minimum",
+        "location": "-31.5202, 67.6121, 1.5939",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.265083868,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "gap between faces 0.2654 mm is under the 0.762 mm recommended minimum",
+        "location": "-19.0371, -26.5488, 1.5742",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [],
+        "rule": "printing.gap",
+        "value": 0.265351742,
+        "limit": 0.762,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.gap",
+        "message": "63 more of the same (measurements.rules lists every one)",
+        "location": "measurements.rules",
+        "hint": "open the gap to at least 0.762 mm or close it",
+        "items": [
+          {
+            "location": "-49.3096, 67.4511, 1.8006",
+            "value": 0.265357579,
+            "refs": []
+          },
+          {
+            "location": "56.9628, -26.549, 1.8902",
+            "value": 0.265362573,
+            "refs": []
+          },
+          {
+            "location": "-15.2208, -26.549, 1.6736",
+            "value": 0.265364219,
+            "refs": []
+          },
+          {
+            "location": "-58.2362, 14.6916, 1.725",
+            "value": 0.266847724,
+            "refs": []
+          },
+          {
+            "location": "0.3734, 44.8384, 1.4301",
+            "value": 0.275177854,
+            "refs": []
+          },
+          {
+            "location": "53.6009, 66.3384, 1.7246",
+            "value": 0.275178158,
+            "refs": []
+          },
+          {
+            "location": "66.6009, 66.3384, 1.5246",
+            "value": 0.275178158,
+            "refs": []
+          },
+          {
+            "location": "-43.3965, 44.6874, 1.4492",
+            "value": 0.275195993,
+            "refs": []
+          },
+          {
+            "location": "57.441, 66.5831, 1.7287",
+            "value": 0.312213553,
+            "refs": []
+          },
+          {
+            "location": "-53.7866, -24.9169, 1.7405",
+            "value": 0.312215588,
+            "refs": []
+          },
+          {
+            "location": "-61.854, 45.0831, 1.6746",
+            "value": 0.312218268,
+            "refs": []
+          },
+          {
+            "location": "21.8738, 42.0831, 1.6778",
+            "value": 0.312219024,
+            "refs": []
+          },
+          {
+            "location": "-53.8538, 16.0831, 1.7652",
+            "value": 0.312220397,
+            "refs": []
+          },
+          {
+            "location": "-57.6702, -24.9169, 1.8066",
+            "value": 0.312220662,
+            "refs": []
+          },
+          {
+            "location": "-64.1179, 68.771, 1.6001",
+            "value": 0.312224553,
+            "refs": []
+          },
+          {
+            "location": "56.379, 13.3718, 1.4412",
+            "value": 0.312241659,
+            "refs": []
+          },
+          {
+            "location": "-19.5963, 13.0588, 1.6792",
+            "value": 0.312386881,
+            "refs": []
+          },
+          {
+            "location": "18.4036, 13.0588, 1.7387",
+            "value": 0.312386966,
+            "refs": []
+          },
+          {
+            "location": "44.369, 66.5837, 1.7143",
+            "value": 0.312386976,
+            "refs": []
+          },
+          {
+            "location": "-67.9559, 68.7715, 1.6426",
+            "value": 0.312387348,
+            "refs": []
+          },
+          {
+            "location": "5.4477, 63.5588, 1.8084",
+            "value": 0.312387352,
+            "refs": []
+          },
+          {
+            "location": "18.1255, 39.3717, 1.6121",
+            "value": 0.312403081,
+            "refs": []
+          },
+          {
+            "location": "22.2164, -24.9167, 1.6361",
+            "value": 0.312406141,
+            "refs": []
+          },
+          {
+            "location": "31.4439, 66.5834, 1.7375",
+            "value": 0.312408396,
+            "refs": []
+          },
+          {
+            "location": "59.8301, 14.5118, 1.8",
+            "value": 0.32421875,
+            "refs": []
+          },
+          {
+            "location": "-60.8063, -27.893, 1.7343",
+            "value": 0.327778792,
+            "refs": []
+          },
+          {
+            "location": "3.6215, 42.428, 1.619",
+            "value": 0.327787407,
+            "refs": []
+          },
+          {
+            "location": "-64.7266, 42.8028, 1.6",
+            "value": 0.328125,
+            "refs": []
+          },
+          {
+            "location": "67.3623, 64.3028, 1.8",
+            "value": 0.328125,
+            "refs": []
+          },
+          {
+            "location": "27.1802, 66.5594, 1.8501",
+            "value": 0.32837644,
+            "refs": []
+          },
+          {
+            "location": "-10.4631, 68.7335, 1.5154",
+            "value": 0.328379866,
+            "refs": []
+          },
+          {
+            "location": "-60.499, 15.7359, 1.669",
+            "value": 0.331524254,
+            "refs": []
+          },
+          {
+            "location": "15.7173, -25.2484, 1.4206",
+            "value": 0.33171819,
+            "refs": []
+          },
+          {
+            "location": "-46.7422, 42.4472, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "-39.4759, 42.1153, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "-17.5645, 42.1153, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "33.6143, 41.6993, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "49.7725, 42.0311, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "66.3975, 42.0311, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "70.2139, 42.0311, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "70.7516, 63.6153, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "54.0742, -27.8847, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "60.1699, -25.3007, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "-21.7676, 13.4472, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "-16.166, 13.4472, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "16.2324, 13.4472, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "22.4355, 13.1153, 1.6",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "53.457, 13.1153, 1.8",
+            "value": 0.33203125,
+            "refs": []
+          },
+          {
+            "location": "-27.9319, 67.1288, 1.4002",
+            "value": 0.335901332,
+            "refs": []
+          },
+          {
+            "location": "-22.261, -26.6364, 1.4011",
+            "value": 0.33590322,
+            "refs": []
+          },
+          {
+            "location": "-24.9442, 44.5452, 1.4115",
+            "value": 0.352358599,
+            "refs": []
+          },
+          {
+            "location": "-68.9442, 44.5452, 1.6115",
+            "value": 0.352358599,
+            "refs": []
+          },
+          {
+            "location": "18.8642, 66.1991, 1.8",
+            "value": 0.383910124,
+            "refs": []
+          },
+          {
+            "location": "-45.8331, 68.1699, 1.6",
+            "value": 0.390625,
+            "refs": []
+          },
+          {
+            "location": "54.2235, 63.8444, 1.8",
+            "value": 0.392578125,
+            "refs": []
+          },
+          {
+            "location": "0.996, 42.3444, 1.8",
+            "value": 0.392578125,
+            "refs": []
+          },
+          {
+            "location": "-21.004, 43.7643, 1.8",
+            "value": 0.392578125,
+            "refs": []
+          },
+          {
+            "location": "-65.796, 66.2806, 1.8",
+            "value": 0.412109375,
+            "refs": []
+          },
+          {
+            "location": "68.204, 39.2806, 1.8",
+            "value": 0.412109375,
+            "refs": []
+          },
+          {
+            "location": "-12.2079, 66.2806, 1.6",
+            "value": 0.412109375,
+            "refs": []
+          },
+          {
+            "location": "16.4294, 63.6153, 1.8",
+            "value": 0.49609375,
+            "refs": []
+          },
+          {
+            "location": "-17.7982, 13.1153, 1.8",
+            "value": 0.49609375,
+            "refs": []
+          },
+          {
+            "location": "58.2018, 13.6112, 1.6",
+            "value": 0.49609375,
+            "refs": []
+          }
+        ],
+        "rule": "printing.gap",
+        "value": null,
+        "limit": null,
+        "unit": "mm",
+        "op": "min",
+        "source": "Xometry, 3D printing service: general guidelines",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "14.9424, 65.1875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "27.9424, 65.1875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "40.9424, 65.1875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "-9.7412, 67.6875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "1.9424, 65.1875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "-59.8301, -26.3125, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "60.5312, 14.6875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)",
+        "location": "4.5312, 43.6875, 1.7",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [],
+        "rule": "printing.knife_edge",
+        "value": 0.0,
+        "limit": 0.8,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "warning",
+        "code": "printing.knife_edge",
+        "message": "29 more of the same (measurements.rules lists every one)",
+        "location": "measurements.rules",
+        "hint": "blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more",
+        "items": [
+          {
+            "location": "53.5127, 40.668, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "31.0127, 65.168, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "21.7852, -26.332, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "17.6963, 40.668, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "54.3037, 40.668, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "31.8037, 65.168, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "22.5762, -26.332, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "18.4873, 40.668, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-67.3096, 67.4512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "38.5068, 40.4512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-19.0371, -26.5488, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-15.2207, -26.5488, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "18.9629, -26.5488, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "56.9629, -26.5488, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "45.0068, 64.9512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-49.3096, 67.4512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-31.3096, 67.4512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-13.3096, 67.4512, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "4.8076, 65.1914, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "55.7637, 14.6914, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-58.2363, 14.6914, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-20.2363, 14.6914, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "17.7637, 14.6914, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-65.3965, 44.6875, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-43.3965, 44.6875, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "-21.3965, 44.6875, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "0.6035, 44.6875, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "53.8311, 66.1875, 1.7",
+            "value": 0.0,
+            "refs": []
+          },
+          {
+            "location": "66.8311, 66.1875, 1.7",
+            "value": 0.0,
+            "refs": []
+          }
+        ],
+        "rule": "printing.knife_edge",
+        "value": null,
+        "limit": null,
+        "unit": "mm",
+        "op": "min",
+        "source": "cad, its own figure: no published guide states one",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ],
+    "summary": "FAILED STL/probetas/ProbetaAjustes_V3A.stl: 3 error(s), 108 warning(s); printing fdm: 60663.3 mm3, 1 body(ies); overhangs under 45 deg 0 mm2; walls min 0.725, p05 2, median 2 mm; support ~0 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them); failed: printing.wall_supported x3",
+    "measurements": {
+      "process": "printing",
+      "source": {
+        "type": "stl",
+        "measured_as": "mesh"
+      },
+      "technology": "fdm",
+      "mesh": {
+        "bbox_mm": [
+          158.0,
+          140.0,
+          7.0
+        ],
+        "surface_area_mm2": 48695.2,
+        "triangle_count": 1070892,
+        "watertight": true,
+        "volume_mm3": 60663.3,
+        "euler_number": -34,
+        "body_count": 1
+      },
+      "scale": {
+        "bbox_diagonal_mm": 211.2179,
+        "units_suspect": false,
+        "note": "read as mm, it is 211.2 mm across: a plausible size"
+      },
+      "overhangs": {
+        "items": [],
+        "count": 0,
+        "angle_limit_used_deg": 45.0,
+        "supported_area_excluded_mm2": 0.0,
+        "down_facing_area_below_limit_mm2": 0.0,
+        "down_facing_area_below_limit_pct": 0.0,
+        "face_count_below_limit": 0,
+        "down_facing_angle_histogram_mm2": {
+          "80-90deg": 122.72
+        },
+        "largest_faces_below_limit": [],
+        "area_floor_mm2": 1.0,
+        "reach_floor_mm": 0.4,
+        "at_limit_area_mm2": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "regions of down-facing triangles under the angle limit off the plate (but a region none of whose triangles is under it by more than the mesh's chords turn from the surface there: at the limit), those within 3 down-facing triangles of each other one region; one under area_floor_mm2, or a cantilever reaching under reach_floor_mm (the nozzle given, else one bead), is listed with counted false and judged by no rule: cad's own floors, no guide states them; the down-facing area counts the regions that need support (bridges and plate-edge rounds aside), as on exact geometry"
+      },
+      "wall_thickness": {
+        "samples_valid": 1957,
+        "min_mm": 0.725,
+        "p05_mm": 2.0,
+        "p25_mm": 2.0,
+        "median_mm": 2.0,
+        "max_mm": 158.0,
+        "thinnest_samples": [
+          {
+            "location_xyz": [
+              21.2,
+              13.36,
+              1.49
+            ],
+            "thickness_mm": 0.725
+          },
+          {
+            "location_xyz": [
+              -20.62,
+              14.79,
+              1.93
+            ],
+            "thickness_mm": 0.799
+          },
+          {
+            "location_xyz": [
+              54.44,
+              41.19,
+              1.48
+            ],
+            "thickness_mm": 1.082
+          },
+          {
+            "location_xyz": [
+              31.9,
+              65.57,
+              1.79
+            ],
+            "thickness_mm": 1.086
+          },
+          {
+            "location_xyz": [
+              -21.96,
+              13.15,
+              0.0
+            ],
+            "thickness_mm": 1.4
+          },
+          {
+            "location_xyz": [
+              41.36,
+              65.81,
+              1.4
+            ],
+            "thickness_mm": 1.4
+          },
+          {
+            "location_xyz": [
+              28.03,
+              63.76,
+              1.4
+            ],
+            "thickness_mm": 1.4
+          },
+          {
+            "location_xyz": [
+              -27.67,
+              68.73,
+              1.4
+            ],
+            "thickness_mm": 1.4
+          }
+        ],
+        "items": [
+          {
+            "xyz": [
+              21.2011,
+              13.3608,
+              1.4938
+            ],
+            "thickness_mm": 0.724609375,
+            "samples": 1,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "joined_sides": 2,
+            "free_fraction": 0.1667,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              29.7041,
+              64.1093,
+              1.8442
+            ],
+            "thickness_mm": 0.750410564,
+            "samples": 1,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 7e-06,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.1111,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -20.6163,
+              14.8302,
+              1.8606
+            ],
+            "thickness_mm": 0.78044828,
+            "samples": 1,
+            "supported": true,
+            "sampled": true,
+            "chord_mm": 0.000101,
+            "refined": true,
+            "joined_sides": 2,
+            "free_fraction": 0.3571,
+            "lying": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.9555,
+              70.0,
+              1.5119
+            ],
+            "thickness_mm": 0.91603103,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 1.6e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              54.4477,
+              41.3183,
+              1.6985
+            ],
+            "thickness_mm": 1.079637554,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.6e-05,
+            "refined": true,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -21.9578,
+              13.1483,
+              0.0001
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 768,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              28.0331,
+              63.7554,
+              1.3999
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              41.3607,
+              65.8085,
+              1.3999
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -66.2514,
+              43.5532,
+              1.3999
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.6706,
+              68.7341,
+              1.3999
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              70.8428,
+              63.6763,
+              1.3999
+            ],
+            "thickness_mm": 1.399999976,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -54.8279,
+              14.5568,
+              1.9632
+            ],
+            "thickness_mm": 1.871696677,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000297,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              42.9757,
+              -37.5772,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 549,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -43.4372,
+              44.4491,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -19.7949,
+              -26.2283,
+              1.9999
+            ],
+            "thickness_mm": 2.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              30.483,
+              64.7792,
+              1.7483
+            ],
+            "thickness_mm": 2.246330149,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000196,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -70.4287,
+              34.4193,
+              4.7016
+            ],
+            "thickness_mm": 2.999911469,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000107,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              69.2835,
+              -15.4847,
+              3.2593
+            ],
+            "thickness_mm": 2.999912091,
+            "samples": 16,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000122,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -35.633,
+              51.3985,
+              2.2225
+            ],
+            "thickness_mm": 2.999912794,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.8e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -47.1352,
+              60.9672,
+              4.4126
+            ],
+            "thickness_mm": 2.999913611,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 9.1e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -42.2815,
+              37.0134,
+              3.3686
+            ],
+            "thickness_mm": 2.999913745,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 9.6e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -62.2739,
+              53.9769,
+              2.32
+            ],
+            "thickness_mm": 2.999913911,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000101,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              34.0827,
+              -10.6311,
+              3.3604
+            ],
+            "thickness_mm": 2.999913941,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 8.8e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -22.7933,
+              39.9392,
+              2.3558
+            ],
+            "thickness_mm": 2.999914172,
+            "samples": 10,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000115,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -0.0581,
+              59.7214,
+              4.5361
+            ],
+            "thickness_mm": 2.999914248,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.8e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              28.455,
+              54.9132,
+              2.0241
+            ],
+            "thickness_mm": 2.999914385,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000101,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -65.169,
+              8.7568,
+              4.8829
+            ],
+            "thickness_mm": 2.999914508,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7.9e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              7.2166,
+              33.532,
+              2.6549
+            ],
+            "thickness_mm": 2.999914578,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 9.8e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -16.1689,
+              54.44,
+              2.1454
+            ],
+            "thickness_mm": 2.999914677,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000106,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -33.1391,
+              -12.5941,
+              3.8331
+            ],
+            "thickness_mm": 2.999914756,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              11.7715,
+              55.4223,
+              3.0149
+            ],
+            "thickness_mm": 2.999915348,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.3e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              52.3876,
+              52.5871,
+              2.7663
+            ],
+            "thickness_mm": 2.999915375,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.4e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              43.7794,
+              55.0282,
+              4.9561
+            ],
+            "thickness_mm": 2.999915806,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000112,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              70.512,
+              56.8933,
+              4.591
+            ],
+            "thickness_mm": 2.999916641,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 8.7e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              53.0271,
+              41.0544,
+              1.5984
+            ],
+            "thickness_mm": 3.043632577,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.002832,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              4.8712,
+              69.9999,
+              1.7253
+            ],
+            "thickness_mm": 3.690346545,
+            "samples": 14,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000192,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -70.6073,
+              55.902,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -28.9874,
+              4.347,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 11,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -69.3158,
+              1.8954,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -5.0157,
+              59.0847,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              21.4981,
+              9.7523,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -70.7144,
+              34.17,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              60.011,
+              9.0833,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              15.8478,
+              52.1015,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              51.8361,
+              59.5115,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              28.1117,
+              58.8791,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              44.8405,
+              54.167,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -34.2189,
+              33.3113,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -14.5673,
+              33.3645,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -43.2159,
+              55.2556,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -29.2737,
+              50.0146,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -7.3552,
+              33.5984,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              3.5068,
+              54.3109,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              70.5141,
+              57.0002,
+              4.9999
+            ],
+            "thickness_mm": 5.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -43.7792,
+              42.8026,
+              1.4026
+            ],
+            "thickness_mm": 5.796020648,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.7e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              56.4716,
+              -49.7368,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 28,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -52.837,
+              -47.797,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 26,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              36.4951,
+              33.7448,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              54.238,
+              28.609,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.3247,
+              -36.2733,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 26,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              17.1882,
+              -48.1211,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 34,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              70.3216,
+              28.9138,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              17.3735,
+              31.4604,
+              6.9999
+            ],
+            "thickness_mm": 7.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              60.0565,
+              -24.9687,
+              1.977
+            ],
+            "thickness_mm": 7.179051144,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000139,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -78.9999,
+              32.5159,
+              1.9896
+            ],
+            "thickness_mm": 7.467784621,
+            "samples": 11,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7e-06,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              68.7929,
+              26.2327,
+              2.5336
+            ],
+            "thickness_mm": 7.699711651,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000124,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              55.5652,
+              31.5806,
+              3.1952
+            ],
+            "thickness_mm": 7.799745617,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000148,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              35.3331,
+              26.1068,
+              4.6094
+            ],
+            "thickness_mm": 7.899694197,
+            "samples": 8,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000102,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              16.0013,
+              30.0959,
+              2.728
+            ],
+            "thickness_mm": 7.99970607,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000155,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              78.9999,
+              -6.4185,
+              1.348
+            ],
+            "thickness_mm": 8.926977818,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000243,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              16.9174,
+              58.3024,
+              0.7927
+            ],
+            "thickness_mm": 12.010569332,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 4.5e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -38.9159,
+              42.2388,
+              1.7622
+            ],
+            "thickness_mm": 13.958984375,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              42.4118,
+              -50.7754,
+              3.5073
+            ],
+            "thickness_mm": 29.698809027,
+            "samples": 19,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000465,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.6304,
+              -61.3433,
+              2.3309
+            ],
+            "thickness_mm": 29.798749995,
+            "samples": 16,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000406,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -29.5345,
+              -58.6075,
+              6.5965
+            ],
+            "thickness_mm": 29.898918021,
+            "samples": 15,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000541,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -46.6616,
+              -58.8679,
+              4.7905
+            ],
+            "thickness_mm": 29.998802567,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000336,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              49.2794,
+              41.6991,
+              1.6219
+            ],
+            "thickness_mm": 36.054700078,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000346,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              21.8228,
+              -27.9033,
+              1.4564
+            ],
+            "thickness_mm": 43.305161986,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000331,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              49.5761,
+              39.1785,
+              1.8288
+            ],
+            "thickness_mm": 47.470264686,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 2.4e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -16.3634,
+              -26.7954,
+              1.6645
+            ],
+            "thickness_mm": 47.948629014,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000152,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              56.3588,
+              -69.9999,
+              1.1368
+            ],
+            "thickness_mm": 51.865647243,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 4e-06,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          }
+        ],
+        "cover": false,
+        "method": "2000 rays into the material from points drawn at random over the surface; no ray from every triangle (the mesh has more than 5000 triangles), per body: each ray's length to a face turned toward it (within 45 deg); none within a knife edge's thin depth that starts or lands on its flanks"
+      },
+      "gaps": {
+        "items": [
+          {
+            "xyz": [
+              53.5126,
+              40.668,
+              1.8876
+            ],
+            "gap_mm": 0.231107597,
+            "samples": 8
+          },
+          {
+            "xyz": [
+              14.8433,
+              65.4015,
+              1.4001
+            ],
+            "gap_mm": 0.23608503,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              1.8419,
+              65.4008,
+              1.6125
+            ],
+            "gap_mm": 0.236155809,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              40.9426,
+              65.1875,
+              1.9251
+            ],
+            "gap_mm": 0.241024803,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              18.7524,
+              -26.3877,
+              1.8627
+            ],
+            "gap_mm": 0.265076107,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -13.5201,
+              67.6122,
+              1.9106
+            ],
+            "gap_mm": 0.265078165,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              -31.5202,
+              67.6121,
+              1.5939
+            ],
+            "gap_mm": 0.265083868,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -19.0371,
+              -26.5488,
+              1.5742
+            ],
+            "gap_mm": 0.265351742,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              -49.3096,
+              67.4511,
+              1.8006
+            ],
+            "gap_mm": 0.265357579,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              56.9628,
+              -26.549,
+              1.8902
+            ],
+            "gap_mm": 0.265362573,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -15.2208,
+              -26.549,
+              1.6736
+            ],
+            "gap_mm": 0.265364219,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -58.2362,
+              14.6916,
+              1.725
+            ],
+            "gap_mm": 0.266847724,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              0.3734,
+              44.8384,
+              1.4301
+            ],
+            "gap_mm": 0.275177854,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              53.6009,
+              66.3384,
+              1.7246
+            ],
+            "gap_mm": 0.275178158,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              66.6009,
+              66.3384,
+              1.5246
+            ],
+            "gap_mm": 0.275178158,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              -43.3965,
+              44.6874,
+              1.4492
+            ],
+            "gap_mm": 0.275195993,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              57.441,
+              66.5831,
+              1.7287
+            ],
+            "gap_mm": 0.312213553,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -53.7866,
+              -24.9169,
+              1.7405
+            ],
+            "gap_mm": 0.312215588,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              -61.854,
+              45.0831,
+              1.6746
+            ],
+            "gap_mm": 0.312218268,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              21.8738,
+              42.0831,
+              1.6778
+            ],
+            "gap_mm": 0.312219024,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -53.8538,
+              16.0831,
+              1.7652
+            ],
+            "gap_mm": 0.312220397,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              -57.6702,
+              -24.9169,
+              1.8066
+            ],
+            "gap_mm": 0.312220662,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              -64.1179,
+              68.771,
+              1.6001
+            ],
+            "gap_mm": 0.312224553,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              56.379,
+              13.3718,
+              1.4412
+            ],
+            "gap_mm": 0.312241659,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -19.5963,
+              13.0588,
+              1.6792
+            ],
+            "gap_mm": 0.312386881,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              18.4036,
+              13.0588,
+              1.7387
+            ],
+            "gap_mm": 0.312386966,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              44.369,
+              66.5837,
+              1.7143
+            ],
+            "gap_mm": 0.312386976,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -67.9559,
+              68.7715,
+              1.6426
+            ],
+            "gap_mm": 0.312387348,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              5.4477,
+              63.5588,
+              1.8084
+            ],
+            "gap_mm": 0.312387352,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              18.1255,
+              39.3717,
+              1.6121
+            ],
+            "gap_mm": 0.312403081,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              22.2164,
+              -24.9167,
+              1.6361
+            ],
+            "gap_mm": 0.312406141,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              31.4439,
+              66.5834,
+              1.7375
+            ],
+            "gap_mm": 0.312408396,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              59.8301,
+              14.5118,
+              1.8
+            ],
+            "gap_mm": 0.32421875,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              -60.8063,
+              -27.893,
+              1.7343
+            ],
+            "gap_mm": 0.327778792,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              3.6215,
+              42.428,
+              1.619
+            ],
+            "gap_mm": 0.327787407,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -64.7266,
+              42.8028,
+              1.6
+            ],
+            "gap_mm": 0.328125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              67.3623,
+              64.3028,
+              1.8
+            ],
+            "gap_mm": 0.328125,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              27.1802,
+              66.5594,
+              1.8501
+            ],
+            "gap_mm": 0.32837644,
+            "samples": 4
+          },
+          {
+            "xyz": [
+              -10.4631,
+              68.7335,
+              1.5154
+            ],
+            "gap_mm": 0.328379866,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              -60.499,
+              15.7359,
+              1.669
+            ],
+            "gap_mm": 0.331524254,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              15.7173,
+              -25.2484,
+              1.4206
+            ],
+            "gap_mm": 0.33171819,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -46.7422,
+              42.4472,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -39.4759,
+              42.1153,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -17.5645,
+              42.1153,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              33.6143,
+              41.6993,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              49.7725,
+              42.0311,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              66.3975,
+              42.0311,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              70.2139,
+              42.0311,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              70.7516,
+              63.6153,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              54.0742,
+              -27.8847,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              60.1699,
+              -25.3007,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 3
+          },
+          {
+            "xyz": [
+              -21.7676,
+              13.4472,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              -16.166,
+              13.4472,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 5
+          },
+          {
+            "xyz": [
+              16.2324,
+              13.4472,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              22.4355,
+              13.1153,
+              1.6
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              53.457,
+              13.1153,
+              1.8
+            ],
+            "gap_mm": 0.33203125,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              -27.9319,
+              67.1288,
+              1.4002
+            ],
+            "gap_mm": 0.335901332,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -22.261,
+              -26.6364,
+              1.4011
+            ],
+            "gap_mm": 0.33590322,
+            "samples": 6
+          },
+          {
+            "xyz": [
+              -24.9442,
+              44.5452,
+              1.4115
+            ],
+            "gap_mm": 0.352358599,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -68.9442,
+              44.5452,
+              1.6115
+            ],
+            "gap_mm": 0.352358599,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              18.8642,
+              66.1991,
+              1.8
+            ],
+            "gap_mm": 0.383910124,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -45.8331,
+              68.1699,
+              1.6
+            ],
+            "gap_mm": 0.390625,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              54.2235,
+              63.8444,
+              1.8
+            ],
+            "gap_mm": 0.392578125,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              0.996,
+              42.3444,
+              1.8
+            ],
+            "gap_mm": 0.392578125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -21.004,
+              43.7643,
+              1.8
+            ],
+            "gap_mm": 0.392578125,
+            "samples": 2
+          },
+          {
+            "xyz": [
+              -65.796,
+              66.2806,
+              1.8
+            ],
+            "gap_mm": 0.412109375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              68.204,
+              39.2806,
+              1.8
+            ],
+            "gap_mm": 0.412109375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -12.2079,
+              66.2806,
+              1.6
+            ],
+            "gap_mm": 0.412109375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              16.4294,
+              63.6153,
+              1.8
+            ],
+            "gap_mm": 0.49609375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -17.7982,
+              13.1153,
+              1.8
+            ],
+            "gap_mm": 0.49609375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              58.2018,
+              13.6112,
+              1.6
+            ],
+            "gap_mm": 0.49609375,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -24.9569,
+              42.3366,
+              1.8
+            ],
+            "gap_mm": 1.6796875,
+            "samples": 1
+          },
+          {
+            "xyz": [
+              -10.9,
+              29.9999,
+              2.9496
+            ],
+            "gap_mm": 1.750335299,
+            "samples": 37
+          },
+          {
+            "xyz": [
+              -22.4016,
+              56.6519,
+              4.0
+            ],
+            "gap_mm": 2.755596494,
+            "samples": 7
+          },
+          {
+            "xyz": [
+              63.4504,
+              56.5631,
+              3.0
+            ],
+            "gap_mm": 2.952144085,
+            "samples": 3
+          }
+        ],
+        "count": 75,
+        "reported_below_mm": 3.0,
+        "min_mm": 0.231107597,
+        "overlap": null,
+        "defect_below_mm": 0.05,
+        "method": "a ray out of the material from every triangle to a wall of the same body that looks back (within 45 deg), not a face beside its own, one item a slot: the faces its rays join, its narrowest refined to the least about it; a gap whose rays cross a round hole is a hole (holes), no gap; under 0.05 mm, faces lying on faces: the mesh's defect (overlap), no gap"
+      },
+      "clearances": {
+        "items": [],
+        "count": 0,
+        "body_count": 1,
+        "reported_below_mm": 5.0,
+        "min_mm": null,
+        "budget": {
+          "distances_per_pair": 3000000,
+          "exact_below_mm": 1.5
+        },
+        "method": "each body's corners and points across its triangles; a point's nearest of the other body's points bounds its distance to that body, and the points that could hold the least are measured against the triangles near them exactly (where the bodies may come within exact_below_mm; distances_per_pair at most each way: past it exact is false and uncertainty_mm says how much less the distance may be); bodies that pass through each other, or one inside another, are overlap"
+      },
+      "build_volume": {
+        "largest_volume_mm": null,
+        "largest_fill_ratio": null,
+        "fits_largest": null,
+        "volume_mm": [
+          220.0,
+          220.0,
+          250.0
+        ],
+        "volume_origin": "given",
+        "bbox_mm": [
+          158.0,
+          140.0,
+          7.0
+        ],
+        "tight_box_mm": [
+          158.0,
+          140.0,
+          7.0
+        ],
+        "fill_ratio": 0.56,
+        "fits": true,
+        "as_placed_fill_ratio": 0.7182,
+        "upright": "y",
+        "turn_deg": 45.0,
+        "volume_upright": "z",
+        "max_dimension_mm": 158.0,
+        "location": "build_volume",
+        "xyz": [
+          0.0,
+          0.0,
+          3.5
+        ]
+      },
+      "bed": {
+        "items": [
+          {
+            "xyz": [
+              -3.7758,
+              36.9249,
+              0.0
+            ],
+            "area_mm2": 19009.681,
+            "length_mm": 158.0
+          }
+        ],
+        "count": 1,
+        "contact_area_mm2": 19009.681,
+        "footprint_mm": [
+          158.0,
+          140.0
+        ],
+        "footprint_area_mm2": 22120.0,
+        "contact_ratio": 0.8594,
+        "contact_length_mm": 158.0,
+        "holes_on_plate": null
+      },
+      "knife_edges": {
+        "items": [
+          {
+            "xyz": [
+              14.9424,
+              65.1875,
+              1.7
+            ],
+            "angle_deg": 28.04,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6019,
+            "thin_area_mm2": 0.9612
+          },
+          {
+            "xyz": [
+              27.9424,
+              65.1875,
+              1.7
+            ],
+            "angle_deg": 28.04,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6019,
+            "thin_area_mm2": 0.9612
+          },
+          {
+            "xyz": [
+              40.9424,
+              65.1875,
+              1.7
+            ],
+            "angle_deg": 28.04,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6019,
+            "thin_area_mm2": 0.9612
+          },
+          {
+            "xyz": [
+              -9.7412,
+              67.6875,
+              1.7
+            ],
+            "angle_deg": 28.04,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6019,
+            "thin_area_mm2": 0.9612
+          },
+          {
+            "xyz": [
+              1.9424,
+              65.1875,
+              1.7
+            ],
+            "angle_deg": 28.04,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6019,
+            "thin_area_mm2": 0.9612
+          },
+          {
+            "xyz": [
+              -59.8301,
+              -26.3125,
+              1.7
+            ],
+            "angle_deg": 28.046,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6016,
+            "thin_area_mm2": 0.9609
+          },
+          {
+            "xyz": [
+              60.5312,
+              14.6875,
+              1.7
+            ],
+            "angle_deg": 28.046,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6016,
+            "thin_area_mm2": 0.9609
+          },
+          {
+            "xyz": [
+              4.5312,
+              43.6875,
+              1.7
+            ],
+            "angle_deg": 28.046,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.6016,
+            "thin_area_mm2": 0.9609
+          },
+          {
+            "xyz": [
+              53.5127,
+              40.668,
+              1.7
+            ],
+            "angle_deg": 28.81,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5573,
+            "thin_area_mm2": 0.9344
+          },
+          {
+            "xyz": [
+              31.0127,
+              65.168,
+              1.7
+            ],
+            "angle_deg": 28.81,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5573,
+            "thin_area_mm2": 0.9344
+          },
+          {
+            "xyz": [
+              21.7852,
+              -26.332,
+              1.7
+            ],
+            "angle_deg": 28.81,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5573,
+            "thin_area_mm2": 0.9344
+          },
+          {
+            "xyz": [
+              17.6963,
+              40.668,
+              1.7
+            ],
+            "angle_deg": 28.81,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5573,
+            "thin_area_mm2": 0.9344
+          },
+          {
+            "xyz": [
+              54.3037,
+              40.668,
+              1.7
+            ],
+            "angle_deg": 28.919,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5512,
+            "thin_area_mm2": 0.9307
+          },
+          {
+            "xyz": [
+              31.8037,
+              65.168,
+              1.7
+            ],
+            "angle_deg": 28.919,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5512,
+            "thin_area_mm2": 0.9307
+          },
+          {
+            "xyz": [
+              22.5762,
+              -26.332,
+              1.7
+            ],
+            "angle_deg": 28.919,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5512,
+            "thin_area_mm2": 0.9307
+          },
+          {
+            "xyz": [
+              18.4873,
+              40.668,
+              1.7
+            ],
+            "angle_deg": 28.919,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.5512,
+            "thin_area_mm2": 0.9307
+          },
+          {
+            "xyz": [
+              -67.3096,
+              67.4512,
+              1.7
+            ],
+            "angle_deg": 31.65,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4112,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              38.5068,
+              40.4512,
+              1.7
+            ],
+            "angle_deg": 31.652,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              -19.0371,
+              -26.5488,
+              1.7
+            ],
+            "angle_deg": 31.652,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              -15.2207,
+              -26.5488,
+              1.7
+            ],
+            "angle_deg": 31.652,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              18.9629,
+              -26.5488,
+              1.7
+            ],
+            "angle_deg": 31.652,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              56.9629,
+              -26.5488,
+              1.7
+            ],
+            "angle_deg": 31.652,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              45.0068,
+              64.9512,
+              1.7
+            ],
+            "angle_deg": 31.653,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              -49.3096,
+              67.4512,
+              1.7
+            ],
+            "angle_deg": 31.653,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              -31.3096,
+              67.4512,
+              1.7
+            ],
+            "angle_deg": 31.653,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              -13.3096,
+              67.4512,
+              1.7
+            ],
+            "angle_deg": 31.653,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4111,
+            "thin_area_mm2": 0.8467
+          },
+          {
+            "xyz": [
+              4.8076,
+              65.1914,
+              1.7
+            ],
+            "angle_deg": 31.76,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.4061,
+            "thin_area_mm2": 0.8436
+          },
+          {
+            "xyz": [
+              55.7637,
+              14.6914,
+              1.7
+            ],
+            "angle_deg": 31.761,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.406,
+            "thin_area_mm2": 0.8436
+          },
+          {
+            "xyz": [
+              -58.2363,
+              14.6914,
+              1.7
+            ],
+            "angle_deg": 31.761,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.406,
+            "thin_area_mm2": 0.8436
+          },
+          {
+            "xyz": [
+              -20.2363,
+              14.6914,
+              1.7
+            ],
+            "angle_deg": 31.761,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.406,
+            "thin_area_mm2": 0.8436
+          },
+          {
+            "xyz": [
+              17.7637,
+              14.6914,
+              1.7
+            ],
+            "angle_deg": 31.761,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.406,
+            "thin_area_mm2": 0.8436
+          },
+          {
+            "xyz": [
+              -65.3965,
+              44.6875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          },
+          {
+            "xyz": [
+              -43.3965,
+              44.6875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          },
+          {
+            "xyz": [
+              -21.3965,
+              44.6875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          },
+          {
+            "xyz": [
+              0.6035,
+              44.6875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          },
+          {
+            "xyz": [
+              53.8311,
+              66.1875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          },
+          {
+            "xyz": [
+              66.8311,
+              66.1875,
+              1.7
+            ],
+            "angle_deg": 32.615,
+            "length_mm": 0.6,
+            "thickness_mm": 0.0,
+            "thin_depth_mm": 1.3672,
+            "thin_area_mm2": 0.8203
+          }
+        ],
+        "count": 37,
+        "knife_below_deg": 45.0,
+        "min_wall_mm": 0.8,
+        "fold_below_deg": 2.0,
+        "length_mm": 22.2,
+        "at_limit_count": 0,
+        "at_limit_length_mm": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "convex creases between triangles of material under 60 deg, chained by shared corners, a chain a knife where its angle (its creases' median by length) is under knife_below_deg, however short; a crease under fold_below_deg is a fold of the tessellation, no knife"
+      },
+      "stair_stepping": {
+        "items": [],
+        "count": 0,
+        "layer_height_mm": 0.2,
+        "shallow_below_deg": 20.0,
+        "area_by_angle_mm2": {
+          "0.5-5deg": 0.0,
+          "5-10deg": 0.0,
+          "10-15deg": 0.0,
+          "15-20deg": 0.0
+        },
+        "area_mm2": 0.0
+      },
+      "support_volume": {
+        "angle_limit_used_deg": 45.0,
+        "estimated_support_volume_mm3": 0.0,
+        "part_volume_mm3": 60663.3,
+        "support_to_part_ratio_pct": 0.0,
+        "support_contact_mm2": 0.0,
+        "pitch_mm": 0.5267,
+        "method": "column fill under every down-facing surface under the angle limit, down to the part or the plate, from a raster of the mesh along Z"
+      },
+      "bridges": {
+        "items": [],
+        "count": 0,
+        "flat_within_deg": 5.0,
+        "bridge_count": 0,
+        "longest_bridge_mm": null,
+        "method": "regions of down-facing triangles under the angle limit; carried where the triangle across their edge descends (a wall below); span from the region's points to those edges"
+      },
+      "holes": {
+        "items": [],
+        "count": 0,
+        "read_below_mm": 3.0,
+        "method": "the gaps whose rays cross a round hole: all as long (within 5 %), from all round one axis (no arc of 110 deg without one) and meeting on it; the diameter the rays', with the sag of the hole's chords given back. Holes over read_below_mm across are not read as holes: their crowns are overhangs and bridges"
+      },
+      "trapped_volumes": {
+        "items": [],
+        "count": 0,
+        "sealed_count": 0,
+        "trapped_volume_mm3": 0.0,
+        "pitch_mm": 0.79,
+        "ball_radius_mm": 2.37,
+        "method": "sealed voids exactly, from their own shells; from a voxel field, air wider than its way out (a ball fits in it that cannot leave), whatever its shape; each opening's throat measured on the surface (exact: true), or read off the voxels to two voxels"
+      },
+      "sections": {
+        "items": [
+          {
+            "xyz": [
+              -68.335,
+              -49.855,
+              3.555
+            ],
+            "thickness_mm": 7.11,
+            "at_least": false,
+            "pitch_mm": 0.79
+          }
+        ],
+        "count": 1,
+        "max_thickness_mm": 7.11,
+        "measured_up_to_mm": 12.0,
+        "method": "the largest ball the material holds, from the voxel field (to a voxel)",
+        "max_cross_section_mm2": 18984.5,
+        "max_cross_section_z_mm": 0.395,
+        "largest_section_change_mm2": 13236.54
+      },
+      "not_measured": {
+        "pins": "a mesh holds no axis or face to read them by",
+        "details": "a mesh holds no axis or face to read them by"
+      },
+      "partial": false,
+      "rules": {
+        "title": "cad general rules",
+        "version": "2026-11-10",
+        "note": "general practice: per technology the first published design guide's figure (Hubs, then Protolabs, then Xometry); the build volume the printer's given, else a typical machine (Hubs's: a desktop FDM or SLA printer), assumed; no printer's or shop's own limits",
+        "context": {
+          "technology": "fdm",
+          "nozzle": 0.4,
+          "nozzle_given": true,
+          "material": "pla",
+          "beyond_largest": false,
+          "largest": null,
+          "material_class": "plastic",
+          "angle_limit": 45.0,
+          "angle_given": false,
+          "layer_height": 0.2,
+          "machine_given": true,
+          "machine": "220 x 220 x 250",
+          "machine_said": "the 220 x 220 x 250 mm machine given"
+        },
+        "evaluated": 13,
+        "none_found": [
+          "printing.wall_unsupported",
+          "printing.hole_diameter",
+          "printing.overhang_angle",
+          "printing.bridge_length",
+          "printing.horizontal_hole",
+          "printing.clearance"
+        ],
+        "partial": [],
+        "failed": [
+          "printing.wall_supported",
+          "printing.gap",
+          "printing.knife_edge"
+        ],
+        "failing": {
+          "error": {
+            "printing.wall_supported": 3
+          },
+          "warning": {
+            "printing.gap": 71,
+            "printing.knife_edge": 37
+          }
+        },
+        "not_measured": {
+          "pins": [
+            "printing.pin_diameter"
+          ],
+          "details": [
+            "printing.emboss_height"
+          ]
+        },
+        "absent": {},
+        "outcomes": [
+          {
+            "rule": "printing.wall_supported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "failed",
+            "evaluated": 3,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.724609375,
+                "location": "21.2011, 13.3608, 1.4938",
+                "xyz": [
+                  21.2011,
+                  13.3608,
+                  1.4938
+                ],
+                "item": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.750410564,
+                "location": "29.7041, 64.1093, 1.8442",
+                "xyz": [
+                  29.7041,
+                  64.1093,
+                  1.8442
+                ],
+                "item": 1
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "value": 0.78044828,
+                "location": "-20.6163, 14.8302, 1.8606",
+                "xyz": [
+                  -20.6163,
+                  14.8302,
+                  1.8606
+                ],
+                "item": 2
+              }
+            ],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "failed",
+                "failed": 3
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.wall_unsupported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.wall",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 43,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.skin_layer",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.2,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 35,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.skin_layers",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.4,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 35,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.pin_diameter",
+            "family": "pins",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm-tips",
+            "status": "not_evaluated",
+            "reason": "pins was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.pin_aspect",
+            "family": "pins",
+            "field": "aspect_ratio",
+            "op": "max",
+            "unit": "ratio",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.overhang_angle",
+            "family": "overhangs",
+            "field": "angle_deg",
+            "op": "min",
+            "limit": 45.0,
+            "unit": "deg",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.bridge_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "limit": 5.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.cantilever_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "limit": 10.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.clearance",
+            "family": "clearances",
+            "field": "distance_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.gap",
+            "family": "gaps",
+            "field": "gap_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "failed",
+            "evaluated": 75,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "value": 0.231107597,
+                "location": "53.5126, 40.668, 1.8876",
+                "xyz": [
+                  53.5126,
+                  40.668,
+                  1.8876
+                ],
+                "item": 0
+              },
+              {
+                "value": 0.23608503,
+                "location": "14.8433, 65.4015, 1.4001",
+                "xyz": [
+                  14.8433,
+                  65.4015,
+                  1.4001
+                ],
+                "item": 1
+              },
+              {
+                "value": 0.236155809,
+                "location": "1.8419, 65.4008, 1.6125",
+                "xyz": [
+                  1.8419,
+                  65.4008,
+                  1.6125
+                ],
+                "item": 2
+              },
+              {
+                "value": 0.241024803,
+                "location": "40.9426, 65.1875, 1.9251",
+                "xyz": [
+                  40.9426,
+                  65.1875,
+                  1.9251
+                ],
+                "item": 3
+              },
+              {
+                "value": 0.265076107,
+                "location": "18.7524, -26.3877, 1.8627",
+                "xyz": [
+                  18.7524,
+                  -26.3877,
+                  1.8627
+                ],
+                "item": 4
+              },
+              {
+                "value": 0.265078165,
+                "location": "-13.5201, 67.6122, 1.9106",
+                "xyz": [
+                  -13.5201,
+                  67.6122,
+                  1.9106
+                ],
+                "item": 5
+              },
+              {
+                "value": 0.265083868,
+                "location": "-31.5202, 67.6121, 1.5939",
+                "xyz": [
+                  -31.5202,
+                  67.6121,
+                  1.5939
+                ],
+                "item": 6
+              },
+              {
+                "value": 0.265351742,
+                "location": "-19.0371, -26.5488, 1.5742",
+                "xyz": [
+                  -19.0371,
+                  -26.5488,
+                  1.5742
+                ],
+                "item": 7
+              },
+              {
+                "value": 0.265357579,
+                "location": "-49.3096, 67.4511, 1.8006",
+                "xyz": [
+                  -49.3096,
+                  67.4511,
+                  1.8006
+                ],
+                "item": 8
+              },
+              {
+                "value": 0.265362573,
+                "location": "56.9628, -26.549, 1.8902",
+                "xyz": [
+                  56.9628,
+                  -26.549,
+                  1.8902
+                ],
+                "item": 9
+              },
+              {
+                "value": 0.265364219,
+                "location": "-15.2208, -26.549, 1.6736",
+                "xyz": [
+                  -15.2208,
+                  -26.549,
+                  1.6736
+                ],
+                "item": 10
+              },
+              {
+                "value": 0.266847724,
+                "location": "-58.2362, 14.6916, 1.725",
+                "xyz": [
+                  -58.2362,
+                  14.6916,
+                  1.725
+                ],
+                "item": 11
+              },
+              {
+                "value": 0.275177854,
+                "location": "0.3734, 44.8384, 1.4301",
+                "xyz": [
+                  0.3734,
+                  44.8384,
+                  1.4301
+                ],
+                "item": 12
+              },
+              {
+                "value": 0.275178158,
+                "location": "53.6009, 66.3384, 1.7246",
+                "xyz": [
+                  53.6009,
+                  66.3384,
+                  1.7246
+                ],
+                "item": 13
+              },
+              {
+                "value": 0.275178158,
+                "location": "66.6009, 66.3384, 1.5246",
+                "xyz": [
+                  66.6009,
+                  66.3384,
+                  1.5246
+                ],
+                "item": 14
+              },
+              {
+                "value": 0.275195993,
+                "location": "-43.3965, 44.6874, 1.4492",
+                "xyz": [
+                  -43.3965,
+                  44.6874,
+                  1.4492
+                ],
+                "item": 15
+              },
+              {
+                "value": 0.312213553,
+                "location": "57.441, 66.5831, 1.7287",
+                "xyz": [
+                  57.441,
+                  66.5831,
+                  1.7287
+                ],
+                "item": 16
+              },
+              {
+                "value": 0.312215588,
+                "location": "-53.7866, -24.9169, 1.7405",
+                "xyz": [
+                  -53.7866,
+                  -24.9169,
+                  1.7405
+                ],
+                "item": 17
+              },
+              {
+                "value": 0.312218268,
+                "location": "-61.854, 45.0831, 1.6746",
+                "xyz": [
+                  -61.854,
+                  45.0831,
+                  1.6746
+                ],
+                "item": 18
+              },
+              {
+                "value": 0.312219024,
+                "location": "21.8738, 42.0831, 1.6778",
+                "xyz": [
+                  21.8738,
+                  42.0831,
+                  1.6778
+                ],
+                "item": 19
+              },
+              {
+                "value": 0.312220397,
+                "location": "-53.8538, 16.0831, 1.7652",
+                "xyz": [
+                  -53.8538,
+                  16.0831,
+                  1.7652
+                ],
+                "item": 20
+              },
+              {
+                "value": 0.312220662,
+                "location": "-57.6702, -24.9169, 1.8066",
+                "xyz": [
+                  -57.6702,
+                  -24.9169,
+                  1.8066
+                ],
+                "item": 21
+              },
+              {
+                "value": 0.312224553,
+                "location": "-64.1179, 68.771, 1.6001",
+                "xyz": [
+                  -64.1179,
+                  68.771,
+                  1.6001
+                ],
+                "item": 22
+              },
+              {
+                "value": 0.312241659,
+                "location": "56.379, 13.3718, 1.4412",
+                "xyz": [
+                  56.379,
+                  13.3718,
+                  1.4412
+                ],
+                "item": 23
+              },
+              {
+                "value": 0.312386881,
+                "location": "-19.5963, 13.0588, 1.6792",
+                "xyz": [
+                  -19.5963,
+                  13.0588,
+                  1.6792
+                ],
+                "item": 24
+              },
+              {
+                "value": 0.312386966,
+                "location": "18.4036, 13.0588, 1.7387",
+                "xyz": [
+                  18.4036,
+                  13.0588,
+                  1.7387
+                ],
+                "item": 25
+              },
+              {
+                "value": 0.312386976,
+                "location": "44.369, 66.5837, 1.7143",
+                "xyz": [
+                  44.369,
+                  66.5837,
+                  1.7143
+                ],
+                "item": 26
+              },
+              {
+                "value": 0.312387348,
+                "location": "-67.9559, 68.7715, 1.6426",
+                "xyz": [
+                  -67.9559,
+                  68.7715,
+                  1.6426
+                ],
+                "item": 27
+              },
+              {
+                "value": 0.312387352,
+                "location": "5.4477, 63.5588, 1.8084",
+                "xyz": [
+                  5.4477,
+                  63.5588,
+                  1.8084
+                ],
+                "item": 28
+              },
+              {
+                "value": 0.312403081,
+                "location": "18.1255, 39.3717, 1.6121",
+                "xyz": [
+                  18.1255,
+                  39.3717,
+                  1.6121
+                ],
+                "item": 29
+              },
+              {
+                "value": 0.312406141,
+                "location": "22.2164, -24.9167, 1.6361",
+                "xyz": [
+                  22.2164,
+                  -24.9167,
+                  1.6361
+                ],
+                "item": 30
+              },
+              {
+                "value": 0.312408396,
+                "location": "31.4439, 66.5834, 1.7375",
+                "xyz": [
+                  31.4439,
+                  66.5834,
+                  1.7375
+                ],
+                "item": 31
+              },
+              {
+                "value": 0.32421875,
+                "location": "59.8301, 14.5118, 1.8",
+                "xyz": [
+                  59.8301,
+                  14.5118,
+                  1.8
+                ],
+                "item": 32
+              },
+              {
+                "value": 0.327778792,
+                "location": "-60.8063, -27.893, 1.7343",
+                "xyz": [
+                  -60.8063,
+                  -27.893,
+                  1.7343
+                ],
+                "item": 33
+              },
+              {
+                "value": 0.327787407,
+                "location": "3.6215, 42.428, 1.619",
+                "xyz": [
+                  3.6215,
+                  42.428,
+                  1.619
+                ],
+                "item": 34
+              },
+              {
+                "value": 0.328125,
+                "location": "-64.7266, 42.8028, 1.6",
+                "xyz": [
+                  -64.7266,
+                  42.8028,
+                  1.6
+                ],
+                "item": 35
+              },
+              {
+                "value": 0.328125,
+                "location": "67.3623, 64.3028, 1.8",
+                "xyz": [
+                  67.3623,
+                  64.3028,
+                  1.8
+                ],
+                "item": 36
+              },
+              {
+                "value": 0.32837644,
+                "location": "27.1802, 66.5594, 1.8501",
+                "xyz": [
+                  27.1802,
+                  66.5594,
+                  1.8501
+                ],
+                "item": 37
+              },
+              {
+                "value": 0.328379866,
+                "location": "-10.4631, 68.7335, 1.5154",
+                "xyz": [
+                  -10.4631,
+                  68.7335,
+                  1.5154
+                ],
+                "item": 38
+              },
+              {
+                "value": 0.331524254,
+                "location": "-60.499, 15.7359, 1.669",
+                "xyz": [
+                  -60.499,
+                  15.7359,
+                  1.669
+                ],
+                "item": 39
+              },
+              {
+                "value": 0.33171819,
+                "location": "15.7173, -25.2484, 1.4206",
+                "xyz": [
+                  15.7173,
+                  -25.2484,
+                  1.4206
+                ],
+                "item": 40
+              },
+              {
+                "value": 0.33203125,
+                "location": "-46.7422, 42.4472, 1.6",
+                "xyz": [
+                  -46.7422,
+                  42.4472,
+                  1.6
+                ],
+                "item": 41
+              },
+              {
+                "value": 0.33203125,
+                "location": "-39.4759, 42.1153, 1.6",
+                "xyz": [
+                  -39.4759,
+                  42.1153,
+                  1.6
+                ],
+                "item": 42
+              },
+              {
+                "value": 0.33203125,
+                "location": "-17.5645, 42.1153, 1.6",
+                "xyz": [
+                  -17.5645,
+                  42.1153,
+                  1.6
+                ],
+                "item": 43
+              },
+              {
+                "value": 0.33203125,
+                "location": "33.6143, 41.6993, 1.8",
+                "xyz": [
+                  33.6143,
+                  41.6993,
+                  1.8
+                ],
+                "item": 44
+              },
+              {
+                "value": 0.33203125,
+                "location": "49.7725, 42.0311, 1.6",
+                "xyz": [
+                  49.7725,
+                  42.0311,
+                  1.6
+                ],
+                "item": 45
+              },
+              {
+                "value": 0.33203125,
+                "location": "66.3975, 42.0311, 1.8",
+                "xyz": [
+                  66.3975,
+                  42.0311,
+                  1.8
+                ],
+                "item": 46
+              },
+              {
+                "value": 0.33203125,
+                "location": "70.2139, 42.0311, 1.8",
+                "xyz": [
+                  70.2139,
+                  42.0311,
+                  1.8
+                ],
+                "item": 47
+              },
+              {
+                "value": 0.33203125,
+                "location": "70.7516, 63.6153, 1.6",
+                "xyz": [
+                  70.7516,
+                  63.6153,
+                  1.6
+                ],
+                "item": 48
+              },
+              {
+                "value": 0.33203125,
+                "location": "54.0742, -27.8847, 1.6",
+                "xyz": [
+                  54.0742,
+                  -27.8847,
+                  1.6
+                ],
+                "item": 49
+              },
+              {
+                "value": 0.33203125,
+                "location": "60.1699, -25.3007, 1.6",
+                "xyz": [
+                  60.1699,
+                  -25.3007,
+                  1.6
+                ],
+                "item": 50
+              },
+              {
+                "value": 0.33203125,
+                "location": "-21.7676, 13.4472, 1.8",
+                "xyz": [
+                  -21.7676,
+                  13.4472,
+                  1.8
+                ],
+                "item": 51
+              },
+              {
+                "value": 0.33203125,
+                "location": "-16.166, 13.4472, 1.8",
+                "xyz": [
+                  -16.166,
+                  13.4472,
+                  1.8
+                ],
+                "item": 52
+              },
+              {
+                "value": 0.33203125,
+                "location": "16.2324, 13.4472, 1.8",
+                "xyz": [
+                  16.2324,
+                  13.4472,
+                  1.8
+                ],
+                "item": 53
+              },
+              {
+                "value": 0.33203125,
+                "location": "22.4355, 13.1153, 1.6",
+                "xyz": [
+                  22.4355,
+                  13.1153,
+                  1.6
+                ],
+                "item": 54
+              },
+              {
+                "value": 0.33203125,
+                "location": "53.457, 13.1153, 1.8",
+                "xyz": [
+                  53.457,
+                  13.1153,
+                  1.8
+                ],
+                "item": 55
+              },
+              {
+                "value": 0.335901332,
+                "location": "-27.9319, 67.1288, 1.4002",
+                "xyz": [
+                  -27.9319,
+                  67.1288,
+                  1.4002
+                ],
+                "item": 56
+              },
+              {
+                "value": 0.33590322,
+                "location": "-22.261, -26.6364, 1.4011",
+                "xyz": [
+                  -22.261,
+                  -26.6364,
+                  1.4011
+                ],
+                "item": 57
+              },
+              {
+                "value": 0.352358599,
+                "location": "-24.9442, 44.5452, 1.4115",
+                "xyz": [
+                  -24.9442,
+                  44.5452,
+                  1.4115
+                ],
+                "item": 58
+              },
+              {
+                "value": 0.352358599,
+                "location": "-68.9442, 44.5452, 1.6115",
+                "xyz": [
+                  -68.9442,
+                  44.5452,
+                  1.6115
+                ],
+                "item": 59
+              },
+              {
+                "value": 0.383910124,
+                "location": "18.8642, 66.1991, 1.8",
+                "xyz": [
+                  18.8642,
+                  66.1991,
+                  1.8
+                ],
+                "item": 60
+              },
+              {
+                "value": 0.390625,
+                "location": "-45.8331, 68.1699, 1.6",
+                "xyz": [
+                  -45.8331,
+                  68.1699,
+                  1.6
+                ],
+                "item": 61
+              },
+              {
+                "value": 0.392578125,
+                "location": "54.2235, 63.8444, 1.8",
+                "xyz": [
+                  54.2235,
+                  63.8444,
+                  1.8
+                ],
+                "item": 62
+              },
+              {
+                "value": 0.392578125,
+                "location": "0.996, 42.3444, 1.8",
+                "xyz": [
+                  0.996,
+                  42.3444,
+                  1.8
+                ],
+                "item": 63
+              },
+              {
+                "value": 0.392578125,
+                "location": "-21.004, 43.7643, 1.8",
+                "xyz": [
+                  -21.004,
+                  43.7643,
+                  1.8
+                ],
+                "item": 64
+              },
+              {
+                "value": 0.412109375,
+                "location": "-65.796, 66.2806, 1.8",
+                "xyz": [
+                  -65.796,
+                  66.2806,
+                  1.8
+                ],
+                "item": 65
+              },
+              {
+                "value": 0.412109375,
+                "location": "68.204, 39.2806, 1.8",
+                "xyz": [
+                  68.204,
+                  39.2806,
+                  1.8
+                ],
+                "item": 66
+              },
+              {
+                "value": 0.412109375,
+                "location": "-12.2079, 66.2806, 1.6",
+                "xyz": [
+                  -12.2079,
+                  66.2806,
+                  1.6
+                ],
+                "item": 67
+              },
+              {
+                "value": 0.49609375,
+                "location": "16.4294, 63.6153, 1.8",
+                "xyz": [
+                  16.4294,
+                  63.6153,
+                  1.8
+                ],
+                "item": 68
+              },
+              {
+                "value": 0.49609375,
+                "location": "-17.7982, 13.1153, 1.8",
+                "xyz": [
+                  -17.7982,
+                  13.1153,
+                  1.8
+                ],
+                "item": 69
+              },
+              {
+                "value": 0.49609375,
+                "location": "58.2018, 13.6112, 1.6",
+                "xyz": [
+                  58.2018,
+                  13.6112,
+                  1.6
+                ],
+                "item": 70
+              }
+            ]
+          },
+          {
+            "rule": "printing.escape_holes",
+            "family": "trapped_volumes",
+            "field": "escape_holes",
+            "op": "min",
+            "unit": "count",
+            "severity": "error",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.escape_hole_diameter",
+            "family": "trapped_volumes",
+            "field": "min_escape_hole_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.hollow_wall",
+            "family": "trapped_volumes",
+            "field": "min_wall_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.build_volume",
+            "family": "build_volume",
+            "field": "fill_ratio",
+            "op": "max",
+            "limit": 1.0,
+            "unit": "ratio",
+            "severity": "error",
+            "source": "hubs-geometry",
+            "status": "passed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.emboss_height",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "not_evaluated",
+            "reason": "details was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.engrave_depth",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.engrave_width",
+            "family": "details",
+            "field": "width_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.warp_length",
+            "family": "build_volume",
+            "field": "max_dimension_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-7mistakes",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.knife_edge",
+            "family": "knife_edges",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "failed",
+            "evaluated": 37,
+            "unmeasured": 0,
+            "failures": [
+              {
+                "value": 0.0,
+                "location": "14.9424, 65.1875, 1.7",
+                "xyz": [
+                  14.9424,
+                  65.1875,
+                  1.7
+                ],
+                "item": 0
+              },
+              {
+                "value": 0.0,
+                "location": "27.9424, 65.1875, 1.7",
+                "xyz": [
+                  27.9424,
+                  65.1875,
+                  1.7
+                ],
+                "item": 1
+              },
+              {
+                "value": 0.0,
+                "location": "40.9424, 65.1875, 1.7",
+                "xyz": [
+                  40.9424,
+                  65.1875,
+                  1.7
+                ],
+                "item": 2
+              },
+              {
+                "value": 0.0,
+                "location": "-9.7412, 67.6875, 1.7",
+                "xyz": [
+                  -9.7412,
+                  67.6875,
+                  1.7
+                ],
+                "item": 3
+              },
+              {
+                "value": 0.0,
+                "location": "1.9424, 65.1875, 1.7",
+                "xyz": [
+                  1.9424,
+                  65.1875,
+                  1.7
+                ],
+                "item": 4
+              },
+              {
+                "value": 0.0,
+                "location": "-59.8301, -26.3125, 1.7",
+                "xyz": [
+                  -59.8301,
+                  -26.3125,
+                  1.7
+                ],
+                "item": 5
+              },
+              {
+                "value": 0.0,
+                "location": "60.5312, 14.6875, 1.7",
+                "xyz": [
+                  60.5312,
+                  14.6875,
+                  1.7
+                ],
+                "item": 6
+              },
+              {
+                "value": 0.0,
+                "location": "4.5312, 43.6875, 1.7",
+                "xyz": [
+                  4.5312,
+                  43.6875,
+                  1.7
+                ],
+                "item": 7
+              },
+              {
+                "value": 0.0,
+                "location": "53.5127, 40.668, 1.7",
+                "xyz": [
+                  53.5127,
+                  40.668,
+                  1.7
+                ],
+                "item": 8
+              },
+              {
+                "value": 0.0,
+                "location": "31.0127, 65.168, 1.7",
+                "xyz": [
+                  31.0127,
+                  65.168,
+                  1.7
+                ],
+                "item": 9
+              },
+              {
+                "value": 0.0,
+                "location": "21.7852, -26.332, 1.7",
+                "xyz": [
+                  21.7852,
+                  -26.332,
+                  1.7
+                ],
+                "item": 10
+              },
+              {
+                "value": 0.0,
+                "location": "17.6963, 40.668, 1.7",
+                "xyz": [
+                  17.6963,
+                  40.668,
+                  1.7
+                ],
+                "item": 11
+              },
+              {
+                "value": 0.0,
+                "location": "54.3037, 40.668, 1.7",
+                "xyz": [
+                  54.3037,
+                  40.668,
+                  1.7
+                ],
+                "item": 12
+              },
+              {
+                "value": 0.0,
+                "location": "31.8037, 65.168, 1.7",
+                "xyz": [
+                  31.8037,
+                  65.168,
+                  1.7
+                ],
+                "item": 13
+              },
+              {
+                "value": 0.0,
+                "location": "22.5762, -26.332, 1.7",
+                "xyz": [
+                  22.5762,
+                  -26.332,
+                  1.7
+                ],
+                "item": 14
+              },
+              {
+                "value": 0.0,
+                "location": "18.4873, 40.668, 1.7",
+                "xyz": [
+                  18.4873,
+                  40.668,
+                  1.7
+                ],
+                "item": 15
+              },
+              {
+                "value": 0.0,
+                "location": "-67.3096, 67.4512, 1.7",
+                "xyz": [
+                  -67.3096,
+                  67.4512,
+                  1.7
+                ],
+                "item": 16
+              },
+              {
+                "value": 0.0,
+                "location": "38.5068, 40.4512, 1.7",
+                "xyz": [
+                  38.5068,
+                  40.4512,
+                  1.7
+                ],
+                "item": 17
+              },
+              {
+                "value": 0.0,
+                "location": "-19.0371, -26.5488, 1.7",
+                "xyz": [
+                  -19.0371,
+                  -26.5488,
+                  1.7
+                ],
+                "item": 18
+              },
+              {
+                "value": 0.0,
+                "location": "-15.2207, -26.5488, 1.7",
+                "xyz": [
+                  -15.2207,
+                  -26.5488,
+                  1.7
+                ],
+                "item": 19
+              },
+              {
+                "value": 0.0,
+                "location": "18.9629, -26.5488, 1.7",
+                "xyz": [
+                  18.9629,
+                  -26.5488,
+                  1.7
+                ],
+                "item": 20
+              },
+              {
+                "value": 0.0,
+                "location": "56.9629, -26.5488, 1.7",
+                "xyz": [
+                  56.9629,
+                  -26.5488,
+                  1.7
+                ],
+                "item": 21
+              },
+              {
+                "value": 0.0,
+                "location": "45.0068, 64.9512, 1.7",
+                "xyz": [
+                  45.0068,
+                  64.9512,
+                  1.7
+                ],
+                "item": 22
+              },
+              {
+                "value": 0.0,
+                "location": "-49.3096, 67.4512, 1.7",
+                "xyz": [
+                  -49.3096,
+                  67.4512,
+                  1.7
+                ],
+                "item": 23
+              },
+              {
+                "value": 0.0,
+                "location": "-31.3096, 67.4512, 1.7",
+                "xyz": [
+                  -31.3096,
+                  67.4512,
+                  1.7
+                ],
+                "item": 24
+              },
+              {
+                "value": 0.0,
+                "location": "-13.3096, 67.4512, 1.7",
+                "xyz": [
+                  -13.3096,
+                  67.4512,
+                  1.7
+                ],
+                "item": 25
+              },
+              {
+                "value": 0.0,
+                "location": "4.8076, 65.1914, 1.7",
+                "xyz": [
+                  4.8076,
+                  65.1914,
+                  1.7
+                ],
+                "item": 26
+              },
+              {
+                "value": 0.0,
+                "location": "55.7637, 14.6914, 1.7",
+                "xyz": [
+                  55.7637,
+                  14.6914,
+                  1.7
+                ],
+                "item": 27
+              },
+              {
+                "value": 0.0,
+                "location": "-58.2363, 14.6914, 1.7",
+                "xyz": [
+                  -58.2363,
+                  14.6914,
+                  1.7
+                ],
+                "item": 28
+              },
+              {
+                "value": 0.0,
+                "location": "-20.2363, 14.6914, 1.7",
+                "xyz": [
+                  -20.2363,
+                  14.6914,
+                  1.7
+                ],
+                "item": 29
+              },
+              {
+                "value": 0.0,
+                "location": "17.7637, 14.6914, 1.7",
+                "xyz": [
+                  17.7637,
+                  14.6914,
+                  1.7
+                ],
+                "item": 30
+              },
+              {
+                "value": 0.0,
+                "location": "-65.3965, 44.6875, 1.7",
+                "xyz": [
+                  -65.3965,
+                  44.6875,
+                  1.7
+                ],
+                "item": 31
+              },
+              {
+                "value": 0.0,
+                "location": "-43.3965, 44.6875, 1.7",
+                "xyz": [
+                  -43.3965,
+                  44.6875,
+                  1.7
+                ],
+                "item": 32
+              },
+              {
+                "value": 0.0,
+                "location": "-21.3965, 44.6875, 1.7",
+                "xyz": [
+                  -21.3965,
+                  44.6875,
+                  1.7
+                ],
+                "item": 33
+              },
+              {
+                "value": 0.0,
+                "location": "0.6035, 44.6875, 1.7",
+                "xyz": [
+                  0.6035,
+                  44.6875,
+                  1.7
+                ],
+                "item": 34
+              },
+              {
+                "value": 0.0,
+                "location": "53.8311, 66.1875, 1.7",
+                "xyz": [
+                  53.8311,
+                  66.1875,
+                  1.7
+                ],
+                "item": 35
+              },
+              {
+                "value": 0.0,
+                "location": "66.8311, 66.1875, 1.7",
+                "xyz": [
+                  66.8311,
+                  66.1875,
+                  1.7
+                ],
+                "item": 36
+              }
+            ]
+          },
+          {
+            "rule": "printing.section_thickness",
+            "family": "sections",
+            "field": "thickness_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          }
+        ],
+        "sources": [
+          {
+            "id": "cad",
+            "publisher": "cad",
+            "title": "its own figure: no published guide states one",
+            "url": "https://github.com/earthtojake/text-to-cad",
+            "accessed": ""
+          },
+          {
+            "id": "hubs-fdm",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for FDM 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-geometry",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "3D printing geometry restrictions",
+            "url": "https://www.hubs.com/knowledge-base/3d-printing-geometry-restrictions/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-metal",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "Metal 3D printing design guide",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-metal-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-mjf",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for MJF 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-to-design-parts-for-mjf/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sla",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLA 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sla-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLS 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sls-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-thin-walls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "DFM tips for 3D printed parts with thin walls",
+            "url": "https://www.hubs.com/knowledge-base/dfm-tips-for-3d-printed-parts-with-thin-walls/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-7mistakes",
+            "publisher": "Protolabs",
+            "title": "7 mistakes to avoid when designing 3D-printed parts",
+            "url": "https://www.protolabs.com/resources/design-tips/7-mistakes-to-avoid-when-designing-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-metal",
+            "publisher": "Protolabs",
+            "title": "Getting started with metal additive manufacturing",
+            "url": "https://www.protolabs.com/resources/design-tips/how-to-design-and-manufacture-metal-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-toolkit",
+            "publisher": "Protolabs",
+            "title": "Design for 3D printing toolkit",
+            "url": "https://www.protolabs.com/resources/design-for-3d-printing-toolkit/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-3dp",
+            "publisher": "Xometry",
+            "title": "3D printing service: general guidelines",
+            "url": "https://www.xometry.com/capabilities/3d-printing-service/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm",
+            "publisher": "Xometry",
+            "title": "FDM 3D printing mini guide",
+            "url": "https://www.xometry.com/resources/3d-printing/mini-guide-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm-tips",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "FDM 3D printing design tips: best practices and techniques for stronger prints",
+            "url": "https://xometry.pro/en/articles/fdm-design-tips/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-sla",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "Quick design reference for SLA",
+            "url": "https://xometry.pro/en/3d-printing-design-guide/quick-guide/stereolithography/",
+            "accessed": "2026-11-10"
+          }
+        ]
+      }
+    },
+    "status": "failed",
+    "reason": null
+  }
+}

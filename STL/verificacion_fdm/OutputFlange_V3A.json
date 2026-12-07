@@ -1,0 +1,1617 @@
+{
+  "comando": [
+    "cad",
+    "stl",
+    "dfm",
+    "/home/erno/humanoid/STL/actuadores/Hombro/SinEncoder/OutputFlange_V3A.stl",
+    "--technology",
+    "fdm",
+    "--material",
+    "pla",
+    "--build-volume",
+    "220x220x250",
+    "--nozzle",
+    "0.4",
+    "--layer-height",
+    "0.2",
+    "--json"
+  ],
+  "codigo_salida": 0,
+  "resultado": {
+    "ok": true,
+    "path": "/home/erno/humanoid/STL/actuadores/Hombro/SinEncoder/OutputFlange_V3A.stl",
+    "findings": [
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ],
+    "summary": "OK STL/actuadores/Hombro/SinEncoder/OutputFlange_V3A.stl: printing fdm: 22392.4 mm3, 1 body(ies); overhangs under 45 deg 0 mm2; walls min 1.9, p05 3.9, median 8 mm; support ~685.3 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them)",
+    "measurements": {
+      "process": "printing",
+      "source": {
+        "type": "stl",
+        "measured_as": "mesh"
+      },
+      "technology": "fdm",
+      "mesh": {
+        "bbox_mm": [
+          62.0,
+          62.0,
+          9.0
+        ],
+        "surface_area_mm2": 9009.6,
+        "triangle_count": 26996,
+        "watertight": true,
+        "volume_mm3": 22392.4,
+        "euler_number": -18,
+        "body_count": 1
+      },
+      "scale": {
+        "bbox_diagonal_mm": 88.141,
+        "units_suspect": false,
+        "note": "read as mm, it is 88.14 mm across: a plausible size"
+      },
+      "overhangs": {
+        "items": [
+          {
+            "xyz": [
+              -8.7894,
+              8.7702,
+              5.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 34.36,
+            "area_below_limit_mm2": 34.36,
+            "height_mm": 5.0,
+            "max_height_mm": 5.0,
+            "kind": "bridge",
+            "flat": true,
+            "length_mm": 3.499903132,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "counted": true
+          },
+          {
+            "xyz": [
+              -8.3716,
+              -4.3647,
+              5.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 34.36,
+            "area_below_limit_mm2": 34.36,
+            "height_mm": 5.0,
+            "max_height_mm": 5.0,
+            "kind": "bridge",
+            "flat": true,
+            "length_mm": 3.499903132,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "counted": true
+          },
+          {
+            "xyz": [
+              3.9306,
+              8.7622,
+              5.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 34.36,
+            "area_below_limit_mm2": 34.36,
+            "height_mm": 5.0,
+            "max_height_mm": 5.0,
+            "kind": "bridge",
+            "flat": true,
+            "length_mm": 3.499903224,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "counted": true
+          },
+          {
+            "xyz": [
+              3.9306,
+              -3.9657,
+              5.0
+            ],
+            "angle_deg": 0.0,
+            "area_mm2": 34.36,
+            "area_below_limit_mm2": 34.36,
+            "height_mm": 5.0,
+            "max_height_mm": 5.0,
+            "kind": "bridge",
+            "flat": true,
+            "length_mm": 3.499903224,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "counted": true
+          }
+        ],
+        "count": 4,
+        "angle_limit_used_deg": 45.0,
+        "supported_area_excluded_mm2": 137.44,
+        "down_facing_area_below_limit_mm2": 0.0,
+        "down_facing_area_below_limit_pct": 0.0,
+        "face_count_below_limit": 0,
+        "down_facing_angle_histogram_mm2": {
+          "0-10deg": 137.44
+        },
+        "largest_faces_below_limit": [],
+        "area_floor_mm2": 1.0,
+        "reach_floor_mm": 0.4,
+        "at_limit_area_mm2": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "regions of down-facing triangles under the angle limit off the plate (but a region none of whose triangles is under it by more than the mesh's chords turn from the surface there: at the limit), those within 3 down-facing triangles of each other one region; one under area_floor_mm2, or a cantilever reaching under reach_floor_mm (the nozzle given, else one bead), is listed with counted false and judged by no rule: cad's own floors, no guide states them; the down-facing area counts the regions that need support (bridges and plate-edge rounds aside), as on exact geometry"
+      },
+      "wall_thickness": {
+        "samples_valid": 1855,
+        "min_mm": 1.9,
+        "p05_mm": 3.9,
+        "p25_mm": 8.0,
+        "median_mm": 8.0,
+        "max_mm": 61.999,
+        "thinnest_samples": [
+          {
+            "location_xyz": [
+              15.4,
+              -26.91,
+              7.22
+            ],
+            "thickness_mm": 1.9
+          },
+          {
+            "location_xyz": [
+              15.22,
+              -27.01,
+              5.71
+            ],
+            "thickness_mm": 2.015
+          },
+          {
+            "location_xyz": [
+              31.0,
+              -0.33,
+              5.56
+            ],
+            "thickness_mm": 2.021
+          },
+          {
+            "location_xyz": [
+              15.21,
+              27.01,
+              5.89
+            ],
+            "thickness_mm": 2.021
+          },
+          {
+            "location_xyz": [
+              15.21,
+              -27.01,
+              5.62
+            ],
+            "thickness_mm": 2.023
+          },
+          {
+            "location_xyz": [
+              -15.83,
+              26.65,
+              6.09
+            ],
+            "thickness_mm": 2.044
+          },
+          {
+            "location_xyz": [
+              -14.96,
+              -27.15,
+              6.12
+            ],
+            "thickness_mm": 2.174
+          },
+          {
+            "location_xyz": [
+              14.66,
+              -25.11,
+              6.87
+            ],
+            "thickness_mm": 2.19
+          }
+        ],
+        "items": [
+          {
+            "xyz": [
+              15.3978,
+              -26.9051,
+              7.2199
+            ],
+            "thickness_mm": 1.89967159,
+            "samples": 288,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000282,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              14.6575,
+              -25.1139,
+              6.8741
+            ],
+            "thickness_mm": 2.190489622,
+            "samples": 6,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000525,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              14.4144,
+              25.2507,
+              5.3856
+            ],
+            "thickness_mm": 2.193332132,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000688,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              29.0652,
+              -0.1591,
+              5.892
+            ],
+            "thickness_mm": 2.203787532,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000631,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -29.0287,
+              0.2222,
+              6.8944
+            ],
+            "thickness_mm": 2.241744975,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000875,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -14.9883,
+              -24.5409,
+              7.2034
+            ],
+            "thickness_mm": 2.528426595,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000264,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              28.6303,
+              0.9123,
+              4.6264
+            ],
+            "thickness_mm": 2.642686759,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000415,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.428,
+              -25.2507,
+              7.3514
+            ],
+            "thickness_mm": 2.689272686,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000786,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              15.5631,
+              23.5455,
+              7.4013
+            ],
+            "thickness_mm": 3.068523325,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000444,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -28.0373,
+              -1.9394,
+              7.5789
+            ],
+            "thickness_mm": 3.187447833,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000364,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.0219,
+              25.2507,
+              6.318
+            ],
+            "thickness_mm": 3.322587132,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000672,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -16.246,
+              22.3625,
+              6.8852
+            ],
+            "thickness_mm": 3.6379982,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000409,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              13.602,
+              23.6123,
+              3.7707
+            ],
+            "thickness_mm": 3.750240661,
+            "samples": 17,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 3.1e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              13.7504,
+              -23.5212,
+              4.2532
+            ],
+            "thickness_mm": 3.760332937,
+            "samples": 17,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 2.7e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              27.2144,
+              -0.3989,
+              2.1195
+            ],
+            "thickness_mm": 3.823757626,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000584,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -13.2056,
+              23.7872,
+              3.2196
+            ],
+            "thickness_mm": 3.847798388,
+            "samples": 10,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000157,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -27.1885,
+              0.5229,
+              2.8098
+            ],
+            "thickness_mm": 3.888413953,
+            "samples": 8,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000666,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -14.1445,
+              -23.1863,
+              0.2939
+            ],
+            "thickness_mm": 3.967801298,
+            "samples": 10,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000766,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -7.7251,
+              -8.546,
+              5.0001
+            ],
+            "thickness_mm": 4.0,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              8.6855,
+              6.5282,
+              5.0001
+            ],
+            "thickness_mm": 4.0,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -3.2654,
+              8.0912,
+              5.0001
+            ],
+            "thickness_mm": 4.0,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              5.8675,
+              -3.5371,
+              5.0001
+            ],
+            "thickness_mm": 4.0,
+            "samples": 4,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              25.6062,
+              -2.8335,
+              4.5999
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 8,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -10.6078,
+              19.0251,
+              4.5999
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -24.1296,
+              -2.2212,
+              4.5999
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 7,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              11.4438,
+              -23.8625,
+              0.0001
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 608,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.5287,
+              -24.4204,
+              4.5999
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              11.1961,
+              23.6243,
+              4.5999
+            ],
+            "thickness_mm": 4.599999905,
+            "samples": 9,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              6.51,
+              -2.3666,
+              0.8931
+            ],
+            "thickness_mm": 4.745216211,
+            "samples": 23,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000198,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              2.3681,
+              6.1833,
+              0.4362
+            ],
+            "thickness_mm": 4.756548605,
+            "samples": 28,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000214,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -6.1593,
+              2.3692,
+              2.5849
+            ],
+            "thickness_mm": 4.762939184,
+            "samples": 34,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000176,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -2.4255,
+              -5.6648,
+              4.1313
+            ],
+            "thickness_mm": 5.196710376,
+            "samples": 22,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.00014,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -12.3257,
+              -10.9692,
+              8.9338
+            ],
+            "thickness_mm": 5.318003119,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.5e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              7.6347,
+              8.2208,
+              8.4263
+            ],
+            "thickness_mm": 5.318629946,
+            "samples": 14,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 5.3e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              8.2409,
+              -7.605,
+              8.3874
+            ],
+            "thickness_mm": 5.337175258,
+            "samples": 12,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000124,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -9.3695,
+              17.4819,
+              7.9999
+            ],
+            "thickness_mm": 8.0,
+            "samples": 405,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": true,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -6.4441,
+              4.1153,
+              6.3897
+            ],
+            "thickness_mm": 8.276258188,
+            "samples": 13,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 6.4e-05,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -21.1794,
+              -0.5828,
+              4.6672
+            ],
+            "thickness_mm": 12.522199614,
+            "samples": 2,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.000102,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              10.0813,
+              -18.6398,
+              4.9927
+            ],
+            "thickness_mm": 17.186452242,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 7e-06,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -10.5865,
+              18.0505,
+              6.1025
+            ],
+            "thickness_mm": 36.101268768,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              12.2962,
+              18.0505,
+              6.4816
+            ],
+            "thickness_mm": 36.101268768,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -8.4478,
+              21.469,
+              6.5428
+            ],
+            "thickness_mm": 36.101269992,
+            "samples": 5,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -8.7819,
+              -20.8903,
+              6.6395
+            ],
+            "thickness_mm": 36.101270087,
+            "samples": 3,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          },
+          {
+            "xyz": [
+              -22.3949,
+              2.688,
+              6.9797
+            ],
+            "thickness_mm": 36.101270112,
+            "samples": 1,
+            "supported": null,
+            "sampled": true,
+            "chord_mm": 0.0,
+            "lying": false,
+            "between_minima": false,
+            "at_limit": false
+          }
+        ],
+        "cover": false,
+        "method": "2000 rays into the material from points drawn at random over the surface; no ray from every triangle (the mesh has more than 5000 triangles), per body: each ray's length to a face turned toward it (within 45 deg); none within a knife edge's thin depth that starts or lands on its flanks"
+      },
+      "gaps": {
+        "items": [],
+        "count": 0,
+        "reported_below_mm": 3.0,
+        "min_mm": null,
+        "overlap": null,
+        "defect_below_mm": 0.05,
+        "method": "a ray out of the material from every triangle to a wall of the same body that looks back (within 45 deg), not a face beside its own, one item a slot: the faces its rays join, its narrowest refined to the least about it; a gap whose rays cross a round hole is a hole (holes), no gap; under 0.05 mm, faces lying on faces: the mesh's defect (overlap), no gap"
+      },
+      "clearances": {
+        "items": [],
+        "count": 0,
+        "body_count": 1,
+        "reported_below_mm": 5.0,
+        "min_mm": null,
+        "budget": {
+          "distances_per_pair": 3000000,
+          "exact_below_mm": 1.5
+        },
+        "method": "each body's corners and points across its triangles; a point's nearest of the other body's points bounds its distance to that body, and the points that could hold the least are measured against the triangles near them exactly (where the bodies may come within exact_below_mm; distances_per_pair at most each way: past it exact is false and uncertainty_mm says how much less the distance may be); bodies that pass through each other, or one inside another, are overlap"
+      },
+      "build_volume": {
+        "largest_volume_mm": null,
+        "largest_fill_ratio": null,
+        "fits_largest": null,
+        "volume_mm": [
+          220.0,
+          220.0,
+          250.0
+        ],
+        "volume_origin": "given",
+        "bbox_mm": [
+          61.9991,
+          61.9996,
+          9.0
+        ],
+        "tight_box_mm": [
+          61.9996,
+          61.9991,
+          9.0
+        ],
+        "fill_ratio": 0.247996513,
+        "fits": true,
+        "as_placed_fill_ratio": 0.2818,
+        "upright": "x",
+        "turn_deg": 45.0,
+        "volume_upright": "z",
+        "max_dimension_mm": 61.999562872,
+        "location": "build_volume",
+        "xyz": [
+          0.0004,
+          0.0,
+          4.5
+        ]
+      },
+      "bed": {
+        "items": [
+          {
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "area_mm2": 2722.481,
+            "length_mm": 61.9996
+          }
+        ],
+        "count": 1,
+        "contact_area_mm2": 2722.481,
+        "footprint_mm": [
+          61.9991,
+          61.9996
+        ],
+        "footprint_area_mm2": 3843.919,
+        "contact_ratio": 0.7083,
+        "contact_length_mm": 61.9996,
+        "holes_on_plate": null
+      },
+      "knife_edges": {
+        "items": [],
+        "count": 0,
+        "knife_below_deg": 45.0,
+        "min_wall_mm": 0.8,
+        "fold_below_deg": 2.0,
+        "length_mm": 0.0,
+        "at_limit_count": 0,
+        "at_limit_length_mm": 0.0,
+        "at_limit_tolerance_deg": 0.0,
+        "method": "convex creases between triangles of material under 60 deg, chained by shared corners, a chain a knife where its angle (its creases' median by length) is under knife_below_deg, however short; a crease under fold_below_deg is a fold of the tessellation, no knife"
+      },
+      "stair_stepping": {
+        "items": [],
+        "count": 0,
+        "layer_height_mm": 0.2,
+        "shallow_below_deg": 20.0,
+        "area_by_angle_mm2": {
+          "0.5-5deg": 0.0,
+          "5-10deg": 0.0,
+          "10-15deg": 0.0,
+          "15-20deg": 0.0
+        },
+        "area_mm2": 0.0
+      },
+      "support_volume": {
+        "angle_limit_used_deg": 45.0,
+        "estimated_support_volume_mm3": 685.3,
+        "part_volume_mm3": 22392.4,
+        "support_to_part_ratio_pct": 3.1,
+        "support_contact_mm2": 137.06,
+        "pitch_mm": 0.2067,
+        "method": "column fill under every down-facing surface under the angle limit, down to the part or the plate, from a raster of the mesh along Z"
+      },
+      "bridges": {
+        "items": [
+          {
+            "xyz": [
+              3.9306,
+              8.7622,
+              5.0
+            ],
+            "kind": "bridge",
+            "length_mm": 3.499903224,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "area_mm2": 34.36,
+            "height_mm": 5.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              3.9306,
+              -3.9657,
+              5.0
+            ],
+            "kind": "bridge",
+            "length_mm": 3.499903224,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "area_mm2": 34.36,
+            "height_mm": 5.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -8.7894,
+              8.7702,
+              5.0
+            ],
+            "kind": "bridge",
+            "length_mm": 3.499903132,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "area_mm2": 34.36,
+            "height_mm": 5.0,
+            "angle_deg": 0.0
+          },
+          {
+            "xyz": [
+              -8.3716,
+              -4.3647,
+              5.0
+            ],
+            "kind": "bridge",
+            "length_mm": 3.499903132,
+            "reach_mm": 1.75,
+            "supporting_edges": 419,
+            "area_mm2": 34.36,
+            "height_mm": 5.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "count": 4,
+        "flat_within_deg": 5.0,
+        "bridge_count": 4,
+        "longest_bridge_mm": 3.499903224,
+        "method": "regions of down-facing triangles under the angle limit; carried where the triangle across their edge descends (a wall below); span from the region's points to those edges"
+      },
+      "holes": {
+        "items": [],
+        "count": 0,
+        "read_below_mm": 3.0,
+        "method": "the gaps whose rays cross a round hole: all as long (within 5 %), from all round one axis (no arc of 110 deg without one) and meeting on it; the diameter the rays', with the sag of the hole's chords given back. Holes over read_below_mm across are not read as holes: their crowns are overhangs and bridges"
+      },
+      "trapped_volumes": {
+        "items": [],
+        "count": 0,
+        "sealed_count": 0,
+        "trapped_volume_mm3": 0.0,
+        "pitch_mm": 0.31,
+        "ball_radius_mm": 1.8,
+        "method": "sealed voids exactly, from their own shells; from a voxel field, air wider than its way out (a ball fits in it that cannot leave), whatever its shape; each opening's throat measured on the surface (exact: true), or read off the voxels to two voxels"
+      },
+      "sections": {
+        "items": [
+          {
+            "xyz": [
+              -13.4843,
+              -0.465,
+              4.495
+            ],
+            "thickness_mm": 8.989936943,
+            "at_least": false,
+            "pitch_mm": 0.31
+          }
+        ],
+        "count": 1,
+        "max_thickness_mm": 8.989936943,
+        "measured_up_to_mm": 12.0,
+        "method": "the largest ball the material holds, from the voxel field (to a voxel)",
+        "max_cross_section_mm2": 2726.13,
+        "max_cross_section_z_mm": 0.155,
+        "largest_section_change_mm2": 1894.68
+      },
+      "not_measured": {
+        "pins": "a mesh holds no axis or face to read them by",
+        "details": "a mesh holds no axis or face to read them by"
+      },
+      "partial": false,
+      "rules": {
+        "title": "cad general rules",
+        "version": "2026-11-10",
+        "note": "general practice: per technology the first published design guide's figure (Hubs, then Protolabs, then Xometry); the build volume the printer's given, else a typical machine (Hubs's: a desktop FDM or SLA printer), assumed; no printer's or shop's own limits",
+        "context": {
+          "technology": "fdm",
+          "nozzle": 0.4,
+          "nozzle_given": true,
+          "material": "pla",
+          "beyond_largest": false,
+          "largest": null,
+          "material_class": "plastic",
+          "angle_limit": 45.0,
+          "angle_given": false,
+          "layer_height": 0.2,
+          "machine_given": true,
+          "machine": "220 x 220 x 250",
+          "machine_said": "the 220 x 220 x 250 mm machine given"
+        },
+        "evaluated": 11,
+        "none_found": [
+          "printing.hole_diameter",
+          "printing.overhang_angle",
+          "printing.horizontal_hole",
+          "printing.clearance",
+          "printing.gap",
+          "printing.knife_edge"
+        ],
+        "partial": [],
+        "failed": [],
+        "failing": {
+          "error": {},
+          "warning": {}
+        },
+        "not_measured": {
+          "pins": [
+            "printing.pin_diameter"
+          ],
+          "details": [
+            "printing.emboss_height"
+          ]
+        },
+        "absent": {},
+        "outcomes": [
+          {
+            "rule": "printing.wall_supported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "error",
+            "source": "hubs-thin-walls",
+            "status": "not_applicable",
+            "reason": "applies only where technology is ('sla', 'sls', 'mjf', 'pbf'), nozzle_given is False; or applies only where technology is ('fdm',), nozzle_given is False; or this source's wall_thickness do not say supported, at_limit, lying: another rule judges them"
+          },
+          {
+            "rule": "printing.wall_unsupported",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "error",
+            "source": "hubs-thin-walls",
+            "status": "not_applicable",
+            "reason": "applies only where technology is ('sla', 'sls', 'mjf', 'pbf'), nozzle_given is False; or applies only where technology is ('fdm',), nozzle_given is False; or this source's wall_thickness do not say supported, at_limit, lying: another rule judges them"
+          },
+          {
+            "rule": "printing.wall",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 33,
+            "unmeasured": 0,
+            "failures": [],
+            "variants": [
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "error",
+                "status": "passed",
+                "failed": 0
+              },
+              {
+                "op": "min",
+                "limit": 0.8,
+                "severity": "warning",
+                "status": "passed",
+                "failed": 0
+              }
+            ]
+          },
+          {
+            "rule": "printing.skin_layer",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.2,
+            "unit": "mm",
+            "severity": "error",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 11,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.skin_layers",
+            "family": "wall_thickness",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.4,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 11,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.pin_diameter",
+            "family": "pins",
+            "field": "diameter_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm-tips",
+            "status": "not_evaluated",
+            "reason": "pins was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.pin_aspect",
+            "family": "pins",
+            "field": "aspect_ratio",
+            "op": "max",
+            "unit": "ratio",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.overhang_angle",
+            "family": "overhangs",
+            "field": "angle_deg",
+            "op": "min",
+            "limit": 45.0,
+            "unit": "deg",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.bridge_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "limit": 5.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-fdm",
+            "status": "passed",
+            "evaluated": 4,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.cantilever_length",
+            "family": "bridges",
+            "field": "length_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole_diameter",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.horizontal_hole",
+            "family": "holes",
+            "field": "diameter_mm",
+            "op": "max",
+            "limit": 10.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.clearance",
+            "family": "clearances",
+            "field": "distance_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.gap",
+            "family": "gaps",
+            "field": "gap_mm",
+            "op": "min",
+            "limit": 0.762,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-3dp",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.escape_holes",
+            "family": "trapped_volumes",
+            "field": "escape_holes",
+            "op": "min",
+            "unit": "count",
+            "severity": "error",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.escape_hole_diameter",
+            "family": "trapped_volumes",
+            "field": "min_escape_hole_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.hollow_wall",
+            "family": "trapped_volumes",
+            "field": "min_wall_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.build_volume",
+            "family": "build_volume",
+            "field": "fill_ratio",
+            "op": "max",
+            "limit": 1.0,
+            "unit": "ratio",
+            "severity": "error",
+            "source": "hubs-geometry",
+            "status": "passed",
+            "evaluated": 1,
+            "unmeasured": 0,
+            "failures": []
+          },
+          {
+            "rule": "printing.emboss_height",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "limit": 1.0,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "xometry-fdm",
+            "status": "not_evaluated",
+            "reason": "details was not measured: a mesh holds no axis or face to read them by"
+          },
+          {
+            "rule": "printing.engrave_depth",
+            "family": "details",
+            "field": "height_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.engrave_width",
+            "family": "details",
+            "field": "width_mm",
+            "op": "min",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-sla",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.warp_length",
+            "family": "build_volume",
+            "field": "max_dimension_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "protolabs-7mistakes",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          },
+          {
+            "rule": "printing.knife_edge",
+            "family": "knife_edges",
+            "field": "thickness_mm",
+            "op": "min",
+            "limit": 0.8,
+            "unit": "mm",
+            "severity": "warning",
+            "source": "cad",
+            "status": "passed",
+            "evaluated": 0,
+            "unmeasured": 0,
+            "failures": [],
+            "reason": "none found: no feature it applies to"
+          },
+          {
+            "rule": "printing.section_thickness",
+            "family": "sections",
+            "field": "thickness_mm",
+            "op": "max",
+            "unit": "mm",
+            "severity": "warning",
+            "source": "hubs-metal",
+            "status": "not_evaluated",
+            "reason": "the rules give no limit for technology fdm"
+          }
+        ],
+        "sources": [
+          {
+            "id": "cad",
+            "publisher": "cad",
+            "title": "its own figure: no published guide states one",
+            "url": "https://github.com/earthtojake/text-to-cad",
+            "accessed": ""
+          },
+          {
+            "id": "hubs-fdm",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for FDM 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-geometry",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "3D printing geometry restrictions",
+            "url": "https://www.hubs.com/knowledge-base/3d-printing-geometry-restrictions/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-metal",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "Metal 3D printing design guide",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-metal-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-mjf",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for MJF 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-to-design-parts-for-mjf/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sla",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLA 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sla-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-sls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "How to design parts for SLS 3D printing",
+            "url": "https://www.hubs.com/knowledge-base/how-design-parts-sls-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "hubs-thin-walls",
+            "publisher": "Protolabs Network (Hubs)",
+            "title": "DFM tips for 3D printed parts with thin walls",
+            "url": "https://www.hubs.com/knowledge-base/dfm-tips-for-3d-printed-parts-with-thin-walls/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-7mistakes",
+            "publisher": "Protolabs",
+            "title": "7 mistakes to avoid when designing 3D-printed parts",
+            "url": "https://www.protolabs.com/resources/design-tips/7-mistakes-to-avoid-when-designing-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-metal",
+            "publisher": "Protolabs",
+            "title": "Getting started with metal additive manufacturing",
+            "url": "https://www.protolabs.com/resources/design-tips/how-to-design-and-manufacture-metal-3d-printed-parts/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "protolabs-toolkit",
+            "publisher": "Protolabs",
+            "title": "Design for 3D printing toolkit",
+            "url": "https://www.protolabs.com/resources/design-for-3d-printing-toolkit/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-3dp",
+            "publisher": "Xometry",
+            "title": "3D printing service: general guidelines",
+            "url": "https://www.xometry.com/capabilities/3d-printing-service/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm",
+            "publisher": "Xometry",
+            "title": "FDM 3D printing mini guide",
+            "url": "https://www.xometry.com/resources/3d-printing/mini-guide-fdm-3d-printing/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-fdm-tips",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "FDM 3D printing design tips: best practices and techniques for stronger prints",
+            "url": "https://xometry.pro/en/articles/fdm-design-tips/",
+            "accessed": "2026-11-10"
+          },
+          {
+            "id": "xometry-sla",
+            "publisher": "Xometry (Xometry Pro)",
+            "title": "Quick design reference for SLA",
+            "url": "https://xometry.pro/en/3d-printing-design-guide/quick-guide/stereolithography/",
+            "accessed": "2026-11-10"
+          }
+        ]
+      }
+    },
+    "status": "ok",
+    "reason": null
+  }
+}

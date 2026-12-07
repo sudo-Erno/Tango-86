@@ -1,0 +1,11 @@
+Archivo,Cantidad,Tipo,Descripcion,Material_sugerido,Orientacion_exportada,Dimensiones_XYZ_mm
+AnilloPines30E_V3A.stl,1,Impresa,Anillo inferior de los pines de salida (agujeros D3.8: taladrar a 4.0),PLA (prototipo),Base sobre la cama; eje Z vertical,44.999 x 45.0 x 2.7
+BearingHousing_V3A.stl,1,Impresa,Alojamiento de rodamientos de salida,PLA (prototipo),Base sobre la cama; eje Z vertical,82.12 x 82.12 x 18.0
+BearingSpacer_V3A.stl,1,Impresa,Separador de aros interiores,PLA (prototipo),Base sobre la cama; eje Z vertical,33.0 x 33.0 x 3.0
+CycloidalGear30_V3A.stl,2,Impresa,"Disco cicloidal, 30 lobulos",PLA (prototipo),Base sobre la cama; eje Z vertical,52.722 x 52.889 x 8.0
+MotorAdapter_V3A.stl,1,Impresa,Adaptador NEMA 17 (PETG o ABS),PETG,Base sobre la cama; eje Z vertical,82.12 x 82.12 x 5.0
+OutputCarrier30E_V3A.stl,1,Impresa,Porta-pines D51 para 6 pines de acero (agujeros D3.8: taladrar a 4.0),PLA (prototipo),Plato sobre la cama; cubo hacia arriba,50.999 x 51.0 x 20.5
+OutputFlange_V3A.stl,1,Impresa,Brida de salida D62,PLA (prototipo),Cara ancha sobre la cama; resalte hacia arriba,61.999 x 62.0 x 9.0
+ShaftCam30_V3A.stl,1,Impresa,Leva con excentricidad 0.65 y agujero en D,PLA (prototipo),Base sobre la cama; eje Z vertical,13.0 x 13.0 x 23.0
+Stator30E_V3A.stl,1,Impresa,Carcasa 30:1 con ranura para el anillo de pines,PLA (prototipo),Base sobre la cama; eje Z vertical,77.114 x 77.114 x 27.0
+TapaMotor_V3A.stl,1,Impresa,Tapa de motor con abrazadera (PETG),PETG,Fondo sobre la cama; abertura hacia arriba,75.5 x 67.0 x 47.7

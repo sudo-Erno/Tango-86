@@ -5,3 +5,5 @@
 # STEP: texto pero enorme, sin diff
 *.STEP -diff linguist-generated
 *.step -diff linguist-generated
+# STL: mallas binarias generadas desde los STEP
+*.stl binary linguist-generated
